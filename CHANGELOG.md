@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
-**Source complète de la VWF** (`XXXXXXX`)
+**Source complète de la VWF** (`65aafa3`)
 
 - Ajout de `outils/vwf/vwf_full.asm`, la source complète générée par `build_vwf.py` (moteur, police et tables), pour consultation. (demandé par Hiei- ; Claude)
 - README : `build_vwf.py` lit la police directement dans la ROM *Chrono Trigger (FR)* ; les fichiers de police extraits ne sont plus utilisés et ont été effacés en local. (demandé par Hiei- ; Claude)
