@@ -11,6 +11,11 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
+**Police japonaise d'origine ajoutée** (`XXXXXXX`)
+
+- La police d'origine du jeu, `blocs/police_1E400.bin` et son aperçu `.bmp`, est maintenant dans le dépôt. (demandé par Hiei- ; Claude)
+- *Technique* : ROM `0x1E400` (`$03:E400`), `0x1800` octets = 384 tuiles 8×8 2bpp, non compressée ; retirée du `.gitignore`.
+
 **Dossier `scripts/` pour les textes à traduire** (`103cb37`)
 
 - Nouveau dossier `scripts/` qui regroupera tous les textes à traduire ; `dictionnaire_jp.txt` y est déplacé. (demandé par Hiei- ; Claude)
