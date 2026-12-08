@@ -1,0 +1,10 @@
+# ROM et fichiers dérivés : jamais dans le dépôt
+rom/
+*.sfc
+*.smc
+*.srm
+*.sav
+*.mss
+*.state
+# Outils binaires (agent Mesen)
+outils/
