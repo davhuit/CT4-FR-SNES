@@ -38,7 +38,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 - Nouvelle police française à largeur variable (8×12, avec accents) : chaque lettre prend sa vraie largeur au lieu d'une case de 8 pixels. Elle s'applique partout : dialogues, menus, vestiaire, formation, commentaire et panneaux en match. (demandé par Hiei- : « VWF partout » ; Claude)
 - Table de caractères française `outils/vwf/ct4_fr.tbl` : a-z, è é ê à ù â î ç ï û ô, A-Z, chiffres et ponctuation ; codes de contrôle inchangés. (Claude)
-- Script `outils/vwf/build_vwf.py` qui construit une ROM de test avec quelques textes français (intro, vestiaire, formation, commentaire, panneau d'action) ; testé sur la ROM par Hiei-. (Claude ; tests : Hiei-)
+- Script `outils/vwf/build_vwf.py` qui construit une ROM de test avec quelques textes français (intro, vestiaire, formation, commentaire, panneau d'action) ; testé dans l'émulateur par Claude (captures montrées à Hiei-). (Claude)
 - Restent à régler : titres collés au cadre coupés en haut, noms limités à 7 lettres dans la formation, petite police 8×8 sans accents, écran de saisie du nom. (Claude)
 - *Technique* : ROM étendue à 2 Mo, code en `$30:8000`, glyphes en `$31:8000`. Crochets en `$00:8141` (paquet NMI), `$00:8459` (boucle principale), `$00:88A2` (code → tuile) et `$00:81B8` (file DMA). Les paquets de tilemap BG3 sont convertis en suites de texte, dessinées dans un réservoir de tuiles (01-32, 3F-6E, puis 33-3E, 6F-9A, 100-17F hors match), avec ramasse-miettes par relecture de la tilemap, rafraîchissement quand le jeu recharge sa police (tuile témoin 9E) et envoi en NMI limité par la ligne de balayage avec reprise. Variables en `$7F:8000`-`$FFFF`. Assembleur maison `outils/asm65816.py`.
 
