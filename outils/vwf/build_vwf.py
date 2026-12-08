@@ -3,7 +3,8 @@
 CT4-FR : construit une ROM de test avec le moteur VWF.
 A lancer depuis C:\\CT4-Claude :   python outils\\vwf\\build_vwf.py
 Entrées : rom\\Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc
-          rom\\Chrono Trigger (FR).sfc        (police VWF et largeurs)
+          blocs\\police_vwf_fr.bin           (police VWF : 512 glyphes 8x12 2bpp, 24 o, index = code CT4 ; +256 = moitié droite)
+          blocs\\largeurs_vwf_fr.bin         (256 o largeurs + 256 o drapeau « moitié droite »)
           blocs\\police_fr_1E400.bin          (police 8x8 de base, lettres/chiffres)
           outils\\vwf\\ct4_fr.tbl             (encodage français)
 Sortie  : rom\\CT4_FR_vwf_test.sfc  (+ outils\\vwf\\vwf_full.asm)
@@ -17,7 +18,6 @@ import asm65816
 
 def chemin(*p): return os.path.join(RACINE, *p)
 rom = bytearray(open(chemin('rom','Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc'),'rb').read())
-ct  = open(chemin('rom','Chrono Trigger (FR).sfc'),'rb').read()
 enc = {}
 for l in open(os.path.join(ICI,'ct4_fr.tbl'),encoding='utf-8'):
     k,v = l.rstrip('\r\n').split('=',1)
@@ -30,26 +30,10 @@ old = open(chemin('blocs','police_fr_1E400.bin'),'rb').read()
 for t in list(range(0x01,0x1B)) + list(range(0x33,0x3D)) + list(range(0x81,0x9B)) + [0x78,0x79]:
     rom[0x1E400+t*16:0x1E400+t*16+16] = old[t*16:t*16+16]
 
-# --- police VWF (Chrono Trigger FR) : glyphes 8x12 2bpp + moitiés droites + largeurs
-CTB, CTW = 0x3F2000, 0x260E2
-ctchars = "    ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?/“”:&()'.,=-+%♪ ♡… #èéêàùâîçïûô"
-ctcode = {}
-for i,c in enumerate(ctchars):
-    if c != ' ' and c not in ctcode: ctcode[c] = 0xA0 + i
-RIGHT = {'M':0x15A,'W':0x15F,'m':0x167,'w':0x16C,'&':0x176,'%':0x17A,'♡':0x17C}
-glyph = lambda cc: ct[CTB+cc*24:CTB+cc*24+24]
-font = bytearray(512*24); widths = bytearray(256); wide = bytearray(256)
-qg = glyph(ctcode['?']); qw = ct[CTW + ctcode['?'] - 0xA0]
-for code in range(256):
-    if code == 0 or code >= 0xA0: widths[code] = 4; continue
-    font[code*24:code*24+24] = qg; widths[code] = min(qw, 8)
-for ch, code in enc.items():
-    if ch == ' ' or ch not in ctcode: continue
-    cc = ctcode[ch]; w = ct[CTW + cc - 0xA0]
-    font[code*24:code*24+24] = glyph(cc); widths[code] = w
-    if ch in RIGHT:
-        font[0x1800+code*24:0x1800+code*24+24] = glyph(RIGHT[ch]); wide[code] = 1
-    elif w > 8: widths[code] = 8
+# --- police VWF : glyphes 8x12 2bpp (index = code CT4, moitiés droites à +256) + largeurs
+font = open(chemin('blocs','police_vwf_fr.bin'),'rb').read()
+lw = open(chemin('blocs','largeurs_vwf_fr.bin'),'rb').read()
+widths, wide = lw[:256], lw[256:512]
 # réservoir de tuiles : en match, 01-32 et 3F-6E seulement ; hors match, tout
 pool = list(range(0x01,0x33)) + list(range(0x3F,0x6F)) + list(range(0x33,0x3F)) + list(range(0x6F,0x9B)) + list(range(0x100,0x180))
 NSLOTS1 = 0x32 + 0x30

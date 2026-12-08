@@ -11,17 +11,22 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
+**Police VWF ajoutée au dépôt** (`XXXXXXX`)
+
+- La police VWF française est maintenant un fichier du projet : `blocs/police_vwf_fr.bin` (avec son aperçu `.bmp`) et `blocs/largeurs_vwf_fr.bin`. La police 8×8 de base `blocs/police_fr_1E400.bin` est ajoutée aussi. (demandé par Hiei- ; Claude)
+- `build_vwf.py` lit ces fichiers : seule la ROM japonaise est nécessaire pour construire la ROM de test, qui reste identique octet pour octet. (Claude)
+- *Technique* : police extraite de `$31:8000` de la ROM VWF : `0x3000` octets (512 glyphes × 24 octets, index = code CT4, +256 = moitié droite), puis 256 largeurs et 256 drapeaux `WIDE`. `.gitignore` : `blocs/` suivi sauf la police japonaise `police_1E400.*`.
+
 **Source complète de la VWF** (`65aafa3`)
 
 - Ajout de `outils/vwf/vwf_full.asm`, la source complète générée par `build_vwf.py` (moteur, police et tables), pour consultation. (demandé par Hiei- ; Claude)
-- README : `build_vwf.py` lit la police directement dans la ROM *Chrono Trigger (FR)* ; les fichiers de police extraits ne sont plus utilisés et ont été effacés en local. (demandé par Hiei- ; Claude)
 - *Technique* : `vwf_full.asm` = `vwf.asm` précédé de `FONT` (`$31:8000`, glyphes 8×12 décalés de 4 lignes), `WIDTHS`, `WIDE`, `SLOTTILE`/`TILE2SLOT` et des constantes (`NSLOTS1`…).
 
 ## 8 décembre 2026
 
 **Police à largeur variable (VWF) dans tout le jeu** (`15f1476`)
 
-- Nouvelle police française à largeur variable, reprise de la police de Chrono Trigger FR (8×12, avec accents) : chaque lettre prend sa vraie largeur au lieu d'une case de 8 pixels. Elle s'applique partout : dialogues, menus, vestiaire, formation, commentaire et panneaux en match. (demandé par Hiei- : « VWF partout » ; Claude)
+- Nouvelle police française à largeur variable (8×12, avec accents) : chaque lettre prend sa vraie largeur au lieu d'une case de 8 pixels. Elle s'applique partout : dialogues, menus, vestiaire, formation, commentaire et panneaux en match. (demandé par Hiei- : « VWF partout » ; Claude)
 - Table de caractères française `outils/vwf/ct4_fr.tbl` : a-z, è é ê à ù â î ç ï û ô, A-Z, chiffres et ponctuation ; codes de contrôle inchangés. (Claude)
 - Script `outils/vwf/build_vwf.py` qui construit une ROM de test avec quelques textes français (intro, vestiaire, formation, commentaire, panneau d'action) ; testé sur la ROM par Hiei-. (Claude ; tests : Hiei-)
 - Restent à régler : titres collés au cadre coupés en haut, noms limités à 7 lettres dans la formation, petite police 8×8 sans accents, écran de saisie du nom. (Claude)

@@ -10,8 +10,8 @@ rom/
 outils/mesen/
 outils/*.tar.gz
 __pycache__/
-# Données extraites des ROM (polices…)
-blocs/
+# Police japonaise d'origine extraite de la ROM
+blocs/police_1E400.*
 
 # Notes de contexte locales (changement de conversation)
 readme.txt
