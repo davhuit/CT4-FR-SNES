@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
-**Dossier `scripts/` pour les textes à traduire** (`XXXXXXX`)
+**Dossier `scripts/` pour les textes à traduire** (`103cb37`)
 
 - Nouveau dossier `scripts/` qui regroupera tous les textes à traduire ; `dictionnaire_jp.txt` y est déplacé. (demandé par Hiei- ; Claude)
 - *Technique* : `dictionnaire_jp.txt` → `scripts/dictionnaire_jp.txt`, chemin mis à jour dans le README ; aucun outil ne lit ce fichier.
