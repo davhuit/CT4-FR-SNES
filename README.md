@@ -12,6 +12,7 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 | Fichier | Description |
 |---|---|
 | `ct4_jp.tbl` | Table de caractères japonaise du jeu (UTF-8). Associe chaque octet du texte à son caractère : kana, chiffres, lettres, ponctuation, plus les variables (`<JOUEUR_1>`, `<EQUIPE>`…) et les codes de contrôle (`[LIGNE]`, `[PORTRAIT]`…). |
+| `dictionnaire_jp.txt` | Dictionnaire du jeu extrait de la ROM (`$00:B000`, 23 tables) : noms des joueurs, des équipes, des techniques et quelques mots courants. Ces mots sont insérés dans les dialogues par les variables ; ils devront être traduits aussi. |
 | `readme.txt` | Notes techniques compactes du projet (format du texte, routine d'affichage, rôle et paramètres de chaque code, journal). Sert à retrouver le contexte d'une séance à l'autre. |
 | `CHANGELOG.md` | Journal des modifications, une entrée par mise à jour du dépôt. |
 | `.gitignore` | Exclut la ROM, les sauvegardes, les savestates et les outils binaires. |
@@ -20,6 +21,7 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 
 - [x] Table de caractères japonaise (`ct4_jp.tbl`)
 - [x] Routine d'affichage du texte et codes de contrôle identifiés
+- [x] Dictionnaire (noms, équipes, techniques) extrait
 - [ ] Table des pointeurs des dialogues
 - [ ] Script d'extraction / réinsertion
 - [ ] Police française (accents)
