@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 8 décembre 2026
 
-**Police à largeur variable (VWF) dans tout le jeu** (`XXXXXXX`)
+**Police à largeur variable (VWF) dans tout le jeu** (`15f1476`)
 
 - Nouvelle police française à largeur variable, reprise de la police de Chrono Trigger FR (8×12, avec accents) : chaque lettre prend sa vraie largeur au lieu d'une case de 8 pixels. Elle s'applique partout : dialogues, menus, vestiaire, formation, commentaire et panneaux en match. (demandé par Hiei- : « VWF partout » ; Claude)
 - Table de caractères française `outils/vwf/ct4_fr.tbl` : a-z, è é ê à ù â î ç ï û ô, A-Z, chiffres et ponctuation ; codes de contrôle inchangés. (Claude)
