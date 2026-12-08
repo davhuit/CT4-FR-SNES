@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 8 décembre 2026
 
-**`readme.txt` retiré du dépôt** (`d08e82a`)
+**`readme.txt` retiré du dépôt** (`2e79c83`)
 
 - Les notes de contexte `readme.txt` restent en local et ne sont plus envoyées sur GitHub (ajoutées au `.gitignore`). (demandé par Hiei- ; Claude)
 
