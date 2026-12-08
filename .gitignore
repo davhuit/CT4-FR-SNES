@@ -6,8 +6,13 @@ rom/
 *.sav
 *.mss
 *.state
-# Outils binaires (agent Mesen)
-outils/
+# Outils binaires (agent Mesen) et fichiers générés
+outils/mesen/
+outils/*.tar.gz
+__pycache__/
+outils/vwf/vwf_full.asm
+# Données extraites des ROM (polices…)
+blocs/
 
 # Notes de contexte locales (changement de conversation)
 readme.txt
