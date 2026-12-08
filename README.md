@@ -12,7 +12,7 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 | Fichier | Description |
 |---|---|
 | `ct4_jp.tbl` | Table de caractères japonaise du jeu (UTF-8). Associe chaque octet du texte à son caractère : kana, chiffres, lettres, ponctuation, plus les variables (`<JOUEUR_1>`, `<EQUIPE>`…) et les codes de contrôle (`[LIGNE]`, `[PORTRAIT]`…). |
-| `dictionnaire_jp.txt` | Dictionnaire du jeu extrait de la ROM (`$00:B000`, 23 tables) : noms des joueurs, des équipes, des techniques et quelques mots courants. Ces mots sont insérés dans les dialogues par les variables ; ils devront être traduits aussi. |
+| `scripts/dictionnaire_jp.txt` | Dictionnaire du jeu extrait de la ROM (`$00:B000`, 23 tables) : noms des joueurs, des équipes, des techniques et quelques mots courants. Ces mots sont insérés dans les dialogues par les variables ; ils devront être traduits aussi. Le dossier `scripts/` regroupe tous les textes à traduire. |
 | `outils/vwf/vwf.asm` | Moteur VWF (police à largeur variable, 8×12) pour tous les textes du jeu : dialogues, menus, commentaire, match. Code en `$30:8000`, police en `$31:8000` (ROM étendue à 2 Mo). |
 | `blocs/police_vwf_fr.bin` / `.bmp` | Police VWF française : 512 glyphes 8×12 2bpp (24 octets), rangés par code de `ct4_fr.tbl` ; +256 = moitié droite des lettres larges (M, W, m, w…). |
 | `blocs/largeurs_vwf_fr.bin` | 256 octets de largeurs (en pixels) puis 256 drapeaux « moitié droite ». |

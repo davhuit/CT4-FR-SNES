@@ -11,6 +11,11 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
+**Dossier `scripts/` pour les textes à traduire** (`XXXXXXX`)
+
+- Nouveau dossier `scripts/` qui regroupera tous les textes à traduire ; `dictionnaire_jp.txt` y est déplacé. (demandé par Hiei- ; Claude)
+- *Technique* : `dictionnaire_jp.txt` → `scripts/dictionnaire_jp.txt`, chemin mis à jour dans le README ; aucun outil ne lit ce fichier.
+
 **Police VWF ajoutée au dépôt** (`3cb03d8`)
 
 - La police VWF française est maintenant un fichier du projet : `blocs/police_vwf_fr.bin` (avec son aperçu `.bmp`) et `blocs/largeurs_vwf_fr.bin`. La police 8×8 de base `blocs/police_fr_1E400.bin` est ajoutée aussi. (demandé par Hiei- ; Claude)
