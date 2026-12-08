@@ -8,3 +8,6 @@ rom/
 *.state
 # Outils binaires (agent Mesen)
 outils/
+
+# Notes de contexte locales (changement de conversation)
+readme.txt

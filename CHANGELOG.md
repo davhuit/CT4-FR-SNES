@@ -11,6 +11,10 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 8 décembre 2026
 
+**`readme.txt` retiré du dépôt** (`d08e82a`)
+
+- Les notes de contexte `readme.txt` restent en local et ne sont plus envoyées sur GitHub (ajoutées au `.gitignore`). (demandé par Hiei- ; Claude)
+
 **Table complétée et dictionnaire du jeu** (`641edc6`)
 
 - Les caractères douteux ont été affichés en jeu pour vérification : ◎, petit carré, □ et une icône de ballon ajoutés à la table ; `D2`, `3E`, `80` et `9B` ne sont pas de vrais caractères et sont retirés. (demandé par Hiei- ; Claude)
