@@ -14,7 +14,8 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 | `ct4_jp.tbl` | Table de caractères japonaise du jeu (UTF-8). Associe chaque octet du texte à son caractère : kana, chiffres, lettres, ponctuation, plus les variables (`<JOUEUR_1>`, `<EQUIPE>`…) et les codes de contrôle (`[LIGNE]`, `[PORTRAIT]`…). |
 | `dictionnaire_jp.txt` | Dictionnaire du jeu extrait de la ROM (`$00:B000`, 23 tables) : noms des joueurs, des équipes, des techniques et quelques mots courants. Ces mots sont insérés dans les dialogues par les variables ; ils devront être traduits aussi. |
 | `outils/vwf/vwf.asm` | Moteur VWF (police à largeur variable, 8×12) pour tous les textes du jeu : dialogues, menus, commentaire, match. Code en `$30:8000`, police en `$31:8000` (ROM étendue à 2 Mo). |
-| `outils/vwf/build_vwf.py` | Construit la ROM de test : `python outils\vwf\build_vwf.py` depuis la racine (option `--sans-textes`). Demande la ROM japonaise dans `rom\` et les polices extraites dans `blocs\` (non fournies). |
+| `outils/vwf/build_vwf.py` | Construit la ROM de test : `python outils\vwf\build_vwf.py` depuis la racine (option `--sans-textes`). Demande dans `rom\` la ROM japonaise et *Chrono Trigger (FR).sfc* (patch Chrono Team, d'où la police VWF est lue), plus `blocs\police_fr_1E400.bin` (non fournis). |
+| `outils/vwf/vwf_full.asm` | Source complète générée par `build_vwf.py` : moteur + police + tables, telle qu'assemblée dans la ROM. |
 | `outils/vwf/ct4_fr.tbl` | Table de caractères française (a-z, accents, A-Z, ponctuation, mêmes codes de contrôle). |
 | `outils/asm65816.py` | Petit assembleur 65816 utilisé par `build_vwf.py`. |
 | `CHANGELOG.md` | Journal des modifications, une entrée par mise à jour du dépôt. |

@@ -10,7 +10,6 @@ rom/
 outils/mesen/
 outils/*.tar.gz
 __pycache__/
-outils/vwf/vwf_full.asm
 # Données extraites des ROM (polices…)
 blocs/
 
