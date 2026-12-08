@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 9 décembre 2026
 
-**Police VWF ajoutée au dépôt** (`XXXXXXX`)
+**Police VWF ajoutée au dépôt** (`3cb03d8`)
 
 - La police VWF française est maintenant un fichier du projet : `blocs/police_vwf_fr.bin` (avec son aperçu `.bmp`) et `blocs/largeurs_vwf_fr.bin`. La police 8×8 de base `blocs/police_fr_1E400.bin` est ajoutée aussi. (demandé par Hiei- ; Claude)
 - `build_vwf.py` lit ces fichiers : seule la ROM japonaise est nécessaire pour construire la ROM de test, qui reste identique octet pour octet. (Claude)
