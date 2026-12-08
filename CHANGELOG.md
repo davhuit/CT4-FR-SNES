@@ -11,6 +11,13 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 8 décembre 2026
 
+**Table complétée et dictionnaire du jeu** (`641edc6`)
+
+- Les caractères douteux ont été affichés en jeu pour vérification : ◎, petit carré, □ et une icône de ballon ajoutés à la table ; `D2`, `3E`, `80` et `9B` ne sont pas de vrais caractères et sont retirés. (demandé par Hiei- ; Claude)
+- `E1` affiche l'action du gardien (キャッチ, パンチング…), comme le pensait Hiei-. `F4` et `F6` identifiés (portrait et fenêtre). (Hiei- ; Claude)
+- Extraction du dictionnaire du jeu dans `dictionnaire_jp.txt` : noms des joueurs, des équipes, des techniques et quelques mots courants, à traduire en plus des dialogues. (Claude)
+- *Technique* : dictionnaire en `$00:B000` (23 pointeurs vers des tables de pointeurs 16 bits, mots terminés par un octet ≥ `E0`), lu par `$00:88D5` ; test d'affichage fait en remplaçant le texte de l'intro (offset `0x8FA77`) dans une copie de la ROM.
+
 **Table de caractères japonaise** (`bf02a63`)
 
 - Création de la table `ct4_jp.tbl` : tous les caractères du jeu (hiragana, katakana, avec et sans (han)dakuten, chiffres, lettres, ponctuation). (Claude)
