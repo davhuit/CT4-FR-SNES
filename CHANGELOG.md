@@ -9,6 +9,14 @@ Qui fait quoi :
 
 La ROM n'est jamais stockée dans ce dépôt.
 
+## 10 décembre 2026
+
+**Correctif : portraits qui clignotaient pendant les dialogues** (`XXXXXXX`)
+
+- Partout où le texte s'écrit lettre par lettre (intro, scènes), le portrait et l'image devenaient noirs une image sur deux. Corrigé et vérifié dans l'émulateur sur toute l'intro. (signalé par Hiei- ; Claude)
+- La piste d'un moteur trop lent pendant le retour vertical était fausse : les deux essais faits dans ce sens ont été retirés. (Claude)
+- *Technique* : le moteur VWF faisait ses DMA sur le canal 0, alors que le jeu utilise les canaux 0 et 1 en HDMA (fenêtres, réglées une seule fois en `$00:81F2`, `$420C` = `$02A1` = `$03`). Chaque DMA du moteur écrasait les registres `$4300`-`$4307` et cassait le HDMA. Le moteur passe sur le canal 5 (`$4350`, `$420B` = `$20`) ; les canaux 6 et 7 servent au jeu au démarrage (`$00:A12F`, `$00:A192`).
+
 ## 9 décembre 2026
 
 **Police japonaise d'origine ajoutée** (`55fdbd2`)

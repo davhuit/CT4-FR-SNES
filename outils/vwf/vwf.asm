@@ -1619,6 +1619,7 @@ gc:                     ; relecture de la tilemap BG3 et reconstruction
 ; =====================================================================
 ;  NMI : remplace le début de $00:8141 (DB = $00)
 ; =====================================================================
+; DMA du moteur sur le canal 5 ($4350) : les canaux 0 et 1 sont réservés au HDMA du jeu (fenêtres, réglés une seule fois)
 vwf_nmi:
         sep #$30
         lda.l L_INIT
@@ -1677,18 +1678,18 @@ vwf_nmi:
         sta $2116
         sep #$20
         lda #$81
-        sta $4300
+        sta $4350
         lda #$39
-        sta $4301
+        sta $4351
         rep #$20
         lda.w #GCBUF
-        sta $4302
+        sta $4352
         lda.w #$0800
-        sta $4305
+        sta $4355
         sep #$20
         lda #$7F
-        sta $4304
-        lda #$01
+        sta $4354
+        lda #$20
         sta $420B
         lda #$02
         sta.l L_GCREQ
@@ -1719,19 +1720,19 @@ vwf_nmi:
         lda.l L_JOBS2+2,x
         sta $2116
         lda.l L_JOBS2,x
-        sta $4302
+        sta $4352
         lda.l L_JOBS2+4,x
-        sta $4305
+        sta $4355
         sep #$20
         lda #$80
         sta $2115
         lda #$01
-        sta $4300
+        sta $4350
         lda #$18
-        sta $4301
+        sta $4351
         lda #$7F
-        sta $4304
-        lda #$01
+        sta $4354
+        lda #$20
         sta $420B
         rep #$20
         txa
@@ -1808,19 +1809,19 @@ vwf_nmi:
         lda.l L_JOBS+2,x
         sta $2116
         lda.l L_JOBS,x
-        sta $4302
+        sta $4352
         lda.l L_JOBS+4,x
-        sta $4305
+        sta $4355
         sep #$20
         lda #$80
         sta $2115
         lda #$01
-        sta $4300
+        sta $4350
         lda #$18
-        sta $4301
+        sta $4351
         lda #$7F
-        sta $4304
-        lda #$01
+        sta $4354
+        lda #$20
         sta $420B
         rep #$20
 .jnext:
