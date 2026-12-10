@@ -1211,11 +1211,8 @@ refresh:                ; prépare un lot de 48 tuiles VWF à renvoyer (M=8 à l
         rep #$20
         and.w #$00FF
         beq .dl
-        lda T9
-        xba
-        eor.w #$00FF
-        and.w #$00FF
-        eor T9
+        lda T9                  ; mode menu : plan 0 plein (fond = couleur 1), plan 1 = corps de la lettre (couleur 3) ;
+        ora.w #$00FF            ; l'ombre (couleur 1 du glyphe) devient du fond au lieu d'être transparente
         bra .st
 .dl:
         lda T9
@@ -1528,11 +1525,8 @@ convert:
         rep #$20
         and.w #$00FF
         beq .dlg
-        lda T9
-        xba
-        eor.w #$00FF
-        and.w #$00FF
-        eor T9
+        lda T9                  ; mode menu : plan 0 plein (fond = couleur 1), plan 1 = corps de la lettre (couleur 3) ;
+        ora.w #$00FF            ; l'ombre (couleur 1 du glyphe) devient du fond au lieu d'être transparente
         bra .st
 .dlg:
         lda T9

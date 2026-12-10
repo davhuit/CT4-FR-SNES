@@ -11,6 +11,21 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Écran-titre : couleurs et position des choix** (`XXXXXXX`)
+
+- Les lettres des menus avaient un contour aux couleurs bizarres (« ALL STAR »). Corrigé : l'ombre des lettres prend maintenant la couleur du fond, comme les lettres d'origine du jeu. (signalé par Hiei- ; Claude)
+- « KICK OFF » était coupé en haut parce que collé au cadre de la fenêtre : il est descendu d'une rangée. (signalé par Hiei- ; Claude)
+- Menu à trois choix (quand une sauvegarde existe) : « CONTINUE » était coupé de la même façon. La fenêtre est agrandie d'une rangée et les choix sont espacés. Vérifié avec une sauvegarde fournie par Hiei-, curseur compris. (sauvegarde : Hiei- ; Claude)
+
+![Avant / après : couleurs et position de « KICK OFF »](captures/titre_couleurs_avant_apres.png)
+
+![Avant / après : menu à trois choix](captures/titre_3choix_avant_apres.png)
+
+- *Technique* :
+  - Couleurs : en mode menu, la conversion des tuiles (`p0 ^ ~p1`) rendait transparente l'ombre du glyphe (couleur 1), et le décor derrière apparaissait. Nouvelle conversion : plan 0 plein (fond = couleur 1), plan 1 = corps de la lettre (couleur 3), dans `refresh` et dans la passe 3 de `convert`.
+  - Fenêtres de menu : table de pointeurs en `$01:A000` (2 octets par fenêtre ; `$60`/`$61` → `$01:AD65`, menu à 2 choix ; `$62` → `$01:AD74`, menu à 3 choix). Chaque fenêtre : 6 octets d'en-tête (dont hauteur d'effacement en +1 et hauteur du cadre en +5), le nombre de choix, puis rangée / colonne / pointeur pour chaque choix.
+  - `build_vwf.py` : « KICK OFF » en rangée 2 (`0xAD6C`) ; menu à 3 choix en hauteur 7 (`0xAD75`, `0xAD79`) avec les choix en rangées 2, 4 et 6 (`0xAD7B`, `0xAD7F`, `0xAD83`).
+
 **Correctif : lettres abîmées et menu de l'écran-titre** (`6b7804e`)
 
 - Après une espace, certaines lettres s'affichaient mélangées à un morceau d'un texte précédent (le M de « JUN MISUGI », le n et le r de « De nouveaux rivaux »). Corrigé. (signalé par Hiei- ; Claude)

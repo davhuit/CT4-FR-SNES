@@ -84,6 +84,11 @@ if '--sans-textes' not in sys.argv:
         b = e(s)+b'\xfc'; rom[a:a+len(b)] = b; setptr(tp, a); a += len(b); tp += 4
     put(0xC67D,'Onze',4); put(0xC6AE,'Banc',6)
 
+# --- mise en page : textes collés au cadre descendus d'une rangée (la moitié haute des lettres VWF doit avoir de la place)
+# écran-titre avec sauvegarde ($01:AD74, CONTINUE / KICK OFF / ALL STAR) : fenêtre plus haute d'une rangée, choix en rangées 2, 4, 6
+for o, b in ((0xAD75, 7), (0xAD79, 7), (0xAD7B, 2), (0xAD7F, 4), (0xAD83, 6)): rom[o] = b
+rom[0xAD6C] = 0x02                               # écran-titre ($01:AD6A : 06, nb de choix, puis rangée/colonne/pointeur) : « KICK OFF » rangée 1 -> 2
+
 src = tables + open(os.path.join(ICI,'vwf.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
