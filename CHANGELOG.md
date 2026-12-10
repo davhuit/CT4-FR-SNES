@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Écran-titre extrait, BMP éditables pour le logo et le sous-titre** (`XXXXXXX`)
+**Écran-titre extrait, BMP éditables pour le logo et le sous-titre** (`99f460b`)
 
 - L'écran-titre n'est pas compressé : ses graphismes sont copiés tels quels de la ROM. Il est extrait dans `blocs/` (tuiles, tilemaps, palette, rendu de chaque plan) avec toutes les adresses dans `blocs/titre_infos.txt`. (demandé par Hiei- ; Claude)
 - Deux BMP en couleurs indexées, prêts à être redessinés : `titre_logo_edit.bmp` pour « Captain Tsubasa IV » et `titre_soustitre_edit.bmp` pour « Pro no Rival-tachi ». Les règles de dessin (couleurs, nombre de tuiles, zones affichées) sont dans `titre_infos.txt`. (demandé par Hiei- ; Claude)
