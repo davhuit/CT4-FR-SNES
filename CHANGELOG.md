@@ -11,6 +11,20 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Écran-titre extrait, BMP éditables pour le logo et le sous-titre** (`XXXXXXX`)
+
+- L'écran-titre n'est pas compressé : ses graphismes sont copiés tels quels de la ROM. Il est extrait dans `blocs/` (tuiles, tilemaps, palette, rendu de chaque plan) avec toutes les adresses dans `blocs/titre_infos.txt`. (demandé par Hiei- ; Claude)
+- Deux BMP en couleurs indexées, prêts à être redessinés : `titre_logo_edit.bmp` pour « Captain Tsubasa IV » et `titre_soustitre_edit.bmp` pour « Pro no Rival-tachi ». Les règles de dessin (couleurs, nombre de tuiles, zones affichées) sont dans `titre_infos.txt`. (demandé par Hiei- ; Claude)
+
+![L'écran-titre décomposé : écran complet, logo, décor, sprites](captures/titre_couches.png)
+
+![Les deux BMP à éditer (agrandis) : en jaune, le transparent du logo où passe le dégradé ; en magenta, les zones sans sprite](captures/titre_bmp_editables.png)
+
+- *Technique* :
+  - Mode 1. BG1 = logo (tuiles ROM `0x176400`-`0x1773FF`, VRAM `$6000`, palette 6, décalé de 6 lignes par le scroll) ; les lettres sont transparentes et laissent voir le dégradé du plan de derrière. BG2 = décor (ROM `0x16C800`, `0x150000`, `0x177400`, `0x155000` → VRAM `$2000`). Sprites (sous-titre, Tsubasa, ballon) : tuiles à partir de ROM `0x13D460` ; sous-titre = OAM 0 à 14, palette 2.
+  - Les tilemaps ne sont pas en clair dans la ROM : `$03:ADE0` les construit en `$7E:7000` à partir de métatuiles 16×16.
+  - Logo : 128 tuiles 8×8 au maximum, toutes utilisées par l'original. La réinjection (découpe, dédoublonnage avec les miroirs, nouvelles métatuiles) reste à écrire.
+
 **Écran-titre : couleurs et position des choix** (`38fe134`)
 
 - Les lettres des menus avaient un contour aux couleurs bizarres (« ALL STAR »). Corrigé : l'ombre des lettres prend maintenant la couleur du fond, comme les lettres d'origine du jeu. (signalé par Hiei- ; Claude)

@@ -1,0 +1,44 @@
+Écran-titre de Captain Tsubasa IV (ROM japonaise) : extraction du 10/12/2026
+================================================================
+
+PAS COMPRESSÉ. Les graphismes sont copiés tels quels de la ROM vers la VRAM par DMA (vérifié octet par octet).
+Les tilemaps sont construites en RAM ($7E:7000) par la routine $03:ADE0-AE4x à partir de tables de métatuiles 16x16
+(index de métatuile [$23] + palette dans les bits hauts ; 4 octets par métatuile en $xx:8000+idx*4, bit 7 = miroir horizontal).
+Elles ne sont donc pas en clair dans la ROM : les fichiers *_tilemap.bin ci-dessous sont la tilemap finale lue en VRAM.
+
+Affichage : mode 1. BG1 = logo « キャプテン翼IV », BG2 = décor (ciel, stade, pelouse, copyright),
+BG3 = texte (menu), sprites = sous-titre « プロのライバルたち », Tsubasa, ballon, une partie du copyright.
+Le dégradé de couleurs du logo est fait par changement de palette pendant l'image (HDMA) : les .bmp utilisent
+la palette du moment de la capture, d'où les couleurs différentes de l'écran.
+
+Fichiers (4bpp sauf mention) :
+  titre_logo.bin           VRAM mot $6000-$67FF (0x1000 o) = ROM 0x176400-0x1773FF ($2E:E400-$2E:F3FF), contigu
+  titre_logo.bmp           planche des tuiles du logo (16 par ligne)
+  titre_logo_tilemap.bin   tilemap BG1 (VRAM mot $3800, 32x32 mots)
+  titre_logo_ecran.bmp     rendu du plan BG1 seul
+  titre_fond.bin           VRAM mot $2000-$2FFF (0x2000 o) = ROM 0x16C800 (0xC00) + 0x150000 (0x400)
+                           + 0x177400 (0xC00) + 0x155000 (0x400), dans cet ordre
+  titre_fond.bmp / titre_fond_ecran.bmp / titre_fond_tilemap.bin   idem pour le décor (BG2, tilemap VRAM $3000)
+  titre_sprites.bin        VRAM mot $0000-$12FF (tuiles des sprites, OBSEL=0 : 8x8 / 16x16)
+                           = ROM à partir de 0x13D460 (copie par blocs de 0x280 : 0x13D6E0 -> mot $0140, +0x280 -> +$0140 ...)
+  titre_sprites.bmp        planche des tuiles de sprites (palette du sous-titre)
+  titre_sprites_ecran.bmp  rendu des sprites seuls (OAM au moment de la capture)
+  titre_palette.bin        CGRAM complète (256 couleurs BGR555)
+  titre_ecran.bmp          capture de l'écran complet
+
+Réinsertion : remplacer les tuiles aux adresses ROM ci-dessus (même taille). Pour un logo plus grand ou placé
+autrement, il faudra aussi modifier les tables de métatuiles lues par $03:ADE0.
+
+FICHIERS À ÉDITER (BMP en couleurs indexées : garder la palette, ne pas convertir en couleurs réelles)
+-----------------------------------------------------------------------------------------------------
+titre_logo_edit.bmp (256 x 64) : le logo « キャプテン翼IV » (plan BG1, palette 6 du jeu).
+  Couleur 0 (affichée en JAUNE) = transparent : c'est là que le dégradé rouge/jaune/vert de l'écran apparaît.
+    Pour remplir une lettre avec le dégradé, la peindre en couleur 0.
+  Couleur 1 = noir (contour), couleur 2 = bleu ciel (fond autour du logo), couleurs 3 et 4 = bleus foncés (ombres).
+  Couleurs 5 à 15 : présentes dans la palette du jeu mais pas utilisées par le logo (à éviter).
+  Limite : 128 tuiles 8x8 différentes au maximum (l'original les utilise toutes ; une tuile et son miroir comptent pour une).
+  Une grande zone de couleur unie ne coûte qu'une tuile.
+titre_soustitre_edit.bmp (144 x 24) : le sous-titre « プロのライバルたち » (sprites, palette 2 des sprites).
+  Couleur 0 (noir) = transparent. Couleur 16 (MAGENTA) = zone où il n'y a pas de sprite : ce qu'on y dessine ne s'affichera pas.
+  Les sprites sont : une rangée de 9 sprites 16x16 (y 8 à 23 dans l'image) + 6 petits sprites 8x8 au-dessus (accents des kana).
+  Pour un texte plus large ou placé autrement, il faudra changer la liste des sprites (position dans la ROM à chercher).
