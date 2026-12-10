@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Écran-titre : couleurs et position des choix** (`XXXXXXX`)
+**Écran-titre : couleurs et position des choix** (`38fe134`)
 
 - Les lettres des menus avaient un contour aux couleurs bizarres (« ALL STAR »). Corrigé : l'ombre des lettres prend maintenant la couleur du fond, comme les lettres d'origine du jeu. (signalé par Hiei- ; Claude)
 - « KICK OFF » était coupé en haut parce que collé au cadre de la fenêtre : il est descendu d'une rangée. (signalé par Hiei- ; Claude)
