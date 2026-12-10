@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Logo latin provisoire « CAPTAIN TSUBASA IV »** (`XXXXXXX`)
+**Logo latin provisoire « CAPTAIN TSUBASA IV »** (`c7ef932`)
 
 - BMP provisoire `blocs/titre_logo_edit_latin.bmp`, en attendant le logo définitif que Hiei- redessinera. Il occupe la même place que le logo japonais. Il n'est pas encore réinséré dans la ROM. (demandé par Hiei- ; Claude)
 
