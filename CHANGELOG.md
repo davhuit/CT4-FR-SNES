@@ -11,6 +11,14 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Logo latin provisoire « CAPTAIN TSUBASA IV »** (`XXXXXXX`)
+
+- BMP provisoire `blocs/titre_logo_edit_latin.bmp`, en attendant le logo définitif que Hiei- redessinera. Il occupe la même place que le logo japonais. Il n'est pas encore réinséré dans la ROM. (demandé par Hiei- ; Claude)
+
+![En haut le logo japonais, en bas le provisoire latin](captures/titre_logo_latin_provisoire.png)
+
+- *Technique* : 244×56 px, 126 tuiles 8×8 sur les 128 du logo. Les lettres sont droites et sans ombre : en italique ou avec l'ombre, on dépassait les 128 tuiles, car un trait vertical se répète d'une tuile à l'autre alors qu'un trait penché ne se répète pas. Lettres en couleur 0 (transparentes, le dégradé passe dedans), contour en couleur 1, fond en couleur 2. Pistes pour la réinsertion : carte des métatuiles du logo en `$1C:C000`, définitions 2×2 en `$1C:8000` + n × 4.
+
 **Écran-titre extrait, BMP éditables pour le logo et le sous-titre** (`99f460b`)
 
 - L'écran-titre n'est pas compressé : ses graphismes sont copiés tels quels de la ROM. Il est extrait dans `blocs/` (tuiles, tilemaps, palette, rendu de chaque plan) avec toutes les adresses dans `blocs/titre_infos.txt`. (demandé par Hiei- ; Claude)
