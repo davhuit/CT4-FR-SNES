@@ -21,6 +21,7 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 | `outils/vwf/build_vwf.py` | Construit la ROM de test : `python outils\vwf\build_vwf.py` depuis la racine (option `--sans-textes`). Seule la ROM japonaise est à fournir, dans `rom\` ; tout le reste est dans le dépôt. |
 | `outils/vwf/vwf_full.asm` | Source complète générée par `build_vwf.py` : moteur + police + tables, telle qu'assemblée dans la ROM. |
 | `outils/vwf/ct4_fr.tbl` | Table de caractères française (a-z, accents, A-Z, ponctuation, mêmes codes de contrôle). |
+| `outils/titre/titre.py` | Réinsère le logo et le sous-titre de l'écran-titre depuis `blocs/titre_logo_edit_latin.bmp` et `blocs/titre_soustitre_edit_latin.bmp` (appelé par `build_vwf.py`). |
 | `outils/asm65816.py` | Petit assembleur 65816 utilisé par `build_vwf.py`. |
 | `blocs/titre_*` | Écran-titre extrait (tuiles, tilemaps, palette, rendus) et BMP éditables du logo et du sous-titre ; détails dans `blocs/titre_infos.txt`. |
 | `captures/` | Captures d'écran utilisées dans le CHANGELOG (avant / après des corrections). |

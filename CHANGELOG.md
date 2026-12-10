@@ -11,6 +11,18 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Écran-titre : logo et sous-titre latins réinsérés** (`XXXXXXX`)
+
+- Le logo provisoire « CAPTAIN TSUBASA IV » et le sous-titre provisoire « LES RIVAUX PROFESSIONNELS » sont dans la ROM. Le dégradé du jeu passe dans les lettres du logo. Ce sont des versions provisoires pour les tests, à remplacer par les versions définitives de Hiei-. (demandé et validé par Hiei- ; Claude)
+- Le logo a dû être refait avant d'être réinséré : le jeu ne sait retourner les tuiles qu'horizontalement, et la première version dépassait alors les 128 tuiles. Chaque lettre est maintenant calée sur une case de 16 px de large (8 px pour I et l'espace), avec contour et ombre : 86 tuiles. (Claude)
+- La réinsertion est refaite à chaque lancement de `build_vwf.py` à partir des deux BMP latins de `blocs/`. (Claude)
+
+![Avant / après : l'écran-titre en jeu](captures/titre_reinsere_avant_apres.png)
+
+- *Technique* : nouveau script `outils/titre/titre.py`.
+  - Logo : tuiles 4bpp en ROM `0x176400` (128 au maximum ; tuile 0 = transparente, tuile 1 = ciel). Métatuiles 2×2 en `$1C:8000` + n × 4 (octet = tuile sur 7 bits, bit 7 = miroir horizontal), écrites dans les numéros `$5A0`-`$5D8` du logo d'origine puis `$914` et suivants (inutilisés par le jeu). Super-blocs du logo en `$1C:DEE0` (24 × [haut gauche, haut droite, bas gauche, bas droite], entrée = `$C000` + n° de métatuile, palette 6) ; 41 métatuiles utilisées.
+  - Sous-titre : tuiles des sprites OAM 0 à 14 réécrites en ROM `0x13D460` + tuile × 32 ; les petits sprites 8×8 du dessus sont vidés.
+
 **Sous-titre latin provisoire « LES RIVAUX PROFESSIONNELS »** (`c9ea0be`)
 
 - BMP provisoire `blocs/titre_soustitre_edit_latin.bmp`, en attendant le sous-titre définitif de Hiei-. (demandé par Hiei- ; Claude)
