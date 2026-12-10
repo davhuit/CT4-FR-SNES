@@ -11,6 +11,14 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Sous-titre latin provisoire « LES RIVAUX PROFESSIONNELS »** (`XXXXXXX`)
+
+- BMP provisoire `blocs/titre_soustitre_edit_latin.bmp`, en attendant le sous-titre définitif de Hiei-. (demandé par Hiei- ; Claude)
+
+![En haut le sous-titre japonais, en bas le provisoire](captures/titre_soustitre_latin_provisoire.png)
+
+- *Technique* : police pixel en majuscules de 4×9 dessinée à la main (une police réduite devenait illisible à cette taille), 116 px de large. Le texte tient dans la rangée des 9 sprites 16×16 (palette 2 des sprites : 7 et 6 pour le remplissage, 1 pour le contour, 2 pour le halo bleu) ; les petits sprites 8×8 du dessus ne sont pas utilisés.
+
 **Logo latin provisoire « CAPTAIN TSUBASA IV »** (`c7ef932`)
 
 - BMP provisoire `blocs/titre_logo_edit_latin.bmp`, en attendant le logo définitif que Hiei- redessinera. Il occupe la même place que le logo japonais. Il n'est pas encore réinséré dans la ROM. (demandé par Hiei- ; Claude)
