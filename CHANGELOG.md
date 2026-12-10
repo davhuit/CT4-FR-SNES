@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Écran-titre : logo et sous-titre latins réinsérés** (`XXXXXXX`)
+**Écran-titre : logo et sous-titre latins réinsérés** (`1db6b29`)
 
 - Le logo provisoire « CAPTAIN TSUBASA IV » et le sous-titre provisoire « LES RIVAUX PROFESSIONNELS » sont dans la ROM. Le dégradé du jeu passe dans les lettres du logo. Ce sont des versions provisoires pour les tests, à remplacer par les versions définitives de Hiei-. (demandé et validé par Hiei- ; Claude)
 - Le logo a dû être refait avant d'être réinséré : le jeu ne sait retourner les tuiles qu'horizontalement, et la première version dépassait alors les 128 tuiles. Chaque lettre est maintenant calée sur une case de 16 px de large (8 px pour I et l'espace), avec contour et ombre : 86 tuiles. (Claude)
