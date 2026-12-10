@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Correctif : portraits qui clignotaient pendant les dialogues** (`XXXXXXX`)
+**Correctif : portraits qui clignotaient pendant les dialogues** (`4b5b67c`)
 
 - Partout où le texte s'écrit lettre par lettre (intro, scènes), le portrait et l'image devenaient noirs une image sur deux. Corrigé et vérifié dans l'émulateur sur toute l'intro. (signalé par Hiei- ; Claude)
 - La piste d'un moteur trop lent pendant le retour vertical était fausse : les deux essais faits dans ce sens ont été retirés. (Claude)
