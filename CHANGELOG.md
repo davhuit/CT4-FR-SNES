@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Sous-titre latin provisoire « LES RIVAUX PROFESSIONNELS »** (`XXXXXXX`)
+**Sous-titre latin provisoire « LES RIVAUX PROFESSIONNELS »** (`c9ea0be`)
 
 - BMP provisoire `blocs/titre_soustitre_edit_latin.bmp`, en attendant le sous-titre définitif de Hiei-. (demandé par Hiei- ; Claude)
 
