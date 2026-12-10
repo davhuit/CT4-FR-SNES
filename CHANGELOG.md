@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
-**Correctif : lettres abîmées et menu de l'écran-titre** (`XXXXXXX`)
+**Correctif : lettres abîmées et menu de l'écran-titre** (`6b7804e`)
 
 - Après une espace, certaines lettres s'affichaient mélangées à un morceau d'un texte précédent (le M de « JUN MISUGI », le n et le r de « De nouveaux rivaux »). Corrigé. (signalé par Hiei- ; Claude)
 - Un grand blanc apparaissait au milieu de « nouveaux » pendant l'écriture. Corrigé. (signalé par Hiei- ; Claude)
