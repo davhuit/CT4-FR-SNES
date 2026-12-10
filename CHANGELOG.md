@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Ménage : « latin » devient « français », fichiers intermédiaires retirés** (`XXXXXXX`)
+**Ménage : « latin » devient « français », fichiers intermédiaires retirés** (`3123a64`)
 
 - Les fichiers et les textes disent maintenant « français » au lieu de « latin » : `blocs/titre_logo_edit_fr.bmp`, `blocs/titre_soustitre_edit_fr.bmp`, et les captures du CHANGELOG. (demandé par Hiei- ; Claude)
 - Les fichiers intermédiaires de l'extraction de l'écran-titre (tuiles, tilemaps, palette, rendus) sont retirés de `blocs/`. Les BMP éditables et `titre.py` les remplacent, et ils restent dans l'historique du dépôt. `blocs/titre_infos.txt` est réécrit et garde les adresses. (demandé par Hiei- ; Claude)
