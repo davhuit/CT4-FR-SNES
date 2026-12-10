@@ -52,6 +52,7 @@ T7      = $8054
 T8      = $8056
 T9      = $8058
 T6A     = $8090
+LASTCP  = $80A4   ; position de la dernière colonne dessinée par la suite précédente (B2/B3)
 RR      = $805A
 PLANE   = $805C
 ROWI    = $805E
@@ -192,6 +193,14 @@ vwf_main:
         jsr vwf_init
 .inited:
         sep #$20
+        lda.l $7E02A0           ; B5 : paquet « octets hauts seulement » (surlignage de menu)
+        and #$C0
+        cmp #$C0
+        bne .nofix
+        rep #$30
+        jsr fixhi
+        sep #$20
+.nofix:
         php
         sei
         lda.l $7E02A0
@@ -888,6 +897,14 @@ dorun:
         lsr
         sta HP
         sta FIRSTCOL
+        clc                     ; B2/B3 : ne reprendre la colonne que si la suite précédente l'a dessinée
+        adc ROWBASE             ; (sinon ancienne tuile d'un autre texte au même endroit -> lettres abîmées)
+        cmp LASTCP              ; colonne <= dernière colonne préparée -> déjà dessinée, on la reprend
+        beq .cont
+        bcc .cont
+        dec HP
+        bra .go
+.cont:
         jsr loadcol
         bra .go
 .fresh2:
@@ -973,6 +990,66 @@ dorun:
         sta LASTEND
         lda PX
         sta LASTPX
+        lda HP
+        clc
+        adc ROWBASE
+        sta LASTCP
+        rts
+
+; ---------------------------------------------------------------------
+fixhi:                  ; B5 : le jeu réécrit seulement les octets hauts (attributs) d'une ligne de menu ($02A0 bit 6) ;
+                        ; pour les cases VWF dont la tuile est >= $100, remettre le bit 8 du numéro de tuile (A/X/Y 16 bits)
+        ldx.w #$0000
+.pk:
+        lda.l $7E0100,x
+        and.w #$00FF
+        beq .done
+        sta T8
+        lda.l $7E0101,x
+        sec
+        sbc.w #$7C00
+        sta T9
+        txa
+        clc
+        adc T8
+        adc T8
+        adc.w #3
+        sta T6
+        inx
+        inx
+        inx
+        inx
+.w:
+        lda T9
+        cmp.w #$0400
+        bcs .nx
+        stx T7
+        jsr lookup
+        ldx T7
+        cmp.w #$8000
+        bcs .nx
+        asl
+        phx
+        tax
+        lda.l SLOTTILE,x
+        plx
+        xba
+        and.w #$0003
+        beq .nx
+        sep #$20
+        ora.l $7E0100,x
+        sta.l $7E0100,x
+        rep #$20
+.nx:
+        inx
+        inx
+        inc T9
+        dec T8
+        bne .w
+        ldx T6
+        cpx.w #$0100
+        bcc .pk
+.done:
         rts
 
 ; ---------------------------------------------------------------------
@@ -1766,9 +1843,36 @@ vwf_nmi:
         bcs .orig
 .skip:
         jml $008148
-.orig:
+.orig:                          ; paquet envoyé tel quel : ne casser la continuité du texte que s'il touche la tilemap BG3 ($7C00+)
+        php
+        rep #$30
+        ldx.w #$0000
+.ob:
+        lda.l $7E0100,x
+        and.w #$00FF
+        beq .obno
+        tay
+        lda.l $7E0101,x
+        cmp.w #$7C00
+        bcs .obyes
+        tya
+        asl
+        clc
+        adc.w #3
+        sta.l $7F80A6
+        txa
+        clc
+        adc.l $7F80A6
+        tax
+        cpx.w #$0100
+        bcc .ob
+        bra .obno
+.obyes:
+        sep #$20
         lda #$01
         sta.l L_BREAK
+.obno:
+        plp
         lda #$00
         sta.l L_DEFER
         sta.l L_TEXTF

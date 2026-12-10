@@ -11,10 +11,31 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 10 décembre 2026
 
+**Correctif : lettres abîmées et menu de l'écran-titre** (`XXXXXXX`)
+
+- Après une espace, certaines lettres s'affichaient mélangées à un morceau d'un texte précédent (le M de « JUN MISUGI », le n et le r de « De nouveaux rivaux »). Corrigé. (signalé par Hiei- ; Claude)
+- Un grand blanc apparaissait au milieu de « nouveaux » pendant l'écriture. Corrigé. (signalé par Hiei- ; Claude)
+- Le choix « KICK OFF » de l'écran-titre était illisible. Il s'affiche maintenant en VWF ; restent le haut des lettres coupé (même problème que les titres collés au cadre) et la couleur du contour du choix surligné. (signalé par Hiei- ; Claude)
+- Tout est vérifié dans l'émulateur par Claude. (Claude)
+
+![Avant / après : JUN MISUGI](captures/lettres_misugi_avant_apres.png)
+
+![Avant / après : « De nouveaux rivaux », capturé pendant l'écriture](captures/lettres_rivaux_avant_apres.png)
+
+![Avant / après : menu de l'écran-titre](captures/titre_kickoff_avant_apres.png)
+
+- *Technique* :
+  - Lettres abîmées : en reprenant une suite après une espace, le moteur rechargeait la colonne suivante (`loadcol`) même si elle n'avait jamais été dessinée ; il récupérait alors la tuile d'un ancien texte encore associée à cette case (`POSMAP`). Nouvelle variable `LASTCP` (`$7F:80A4`) = dernière colonne préparée : la colonne n'est reprise que si elle est ≤ `LASTCP`, sinon elle est préparée neuve (effacée).
+  - Blanc dans « nouveaux » : un paquet envoyé tel quel vers un autre plan (VRAM `$5800`) levait `BREAK` et cassait la continuité du texte. `BREAK` n'est plus levé que si un sous-paquet vise la tilemap BG3 (`$7C00` et plus).
+  - « KICK OFF » : le jeu surligne le choix par un paquet qui n'écrit que les octets hauts (`$02A0` bit 6), ce qui effaçait le bit 8 du numéro des tuiles VWF ≥ `$100`. Nouvelle routine `fixhi`, appelée par `vwf_main`, qui remet ce bit dans le paquet pour les cases VWF avant l'envoi.
+  - Captures dans le dossier `captures/`.
+
 **Correctif : portraits qui clignotaient pendant les dialogues** (`4b5b67c`)
 
 - Partout où le texte s'écrit lettre par lettre (intro, scènes), le portrait et l'image devenaient noirs une image sur deux. Corrigé et vérifié dans l'émulateur sur toute l'intro. (signalé par Hiei- ; Claude)
 - La piste d'un moteur trop lent pendant le retour vertical était fausse : les deux essais faits dans ce sens ont été retirés. (Claude)
+![Intro corrigée : portrait affiché pendant l'écriture du nom](captures/portraits_corriges.png)
+
 - *Technique* : le moteur VWF faisait ses DMA sur le canal 0, alors que le jeu utilise les canaux 0 et 1 en HDMA (fenêtres, réglées une seule fois en `$00:81F2`, `$420C` = `$02A1` = `$03`). Chaque DMA du moteur écrasait les registres `$4300`-`$4307` et cassait le HDMA. Le moteur passe sur le canal 5 (`$4350`, `$420B` = `$20`) ; les canaux 6 et 7 servent au jeu au démarrage (`$00:A12F`, `$00:A192`).
 
 ## 9 décembre 2026

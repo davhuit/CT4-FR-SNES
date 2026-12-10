@@ -22,6 +22,7 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 | `outils/vwf/vwf_full.asm` | Source complète générée par `build_vwf.py` : moteur + police + tables, telle qu'assemblée dans la ROM. |
 | `outils/vwf/ct4_fr.tbl` | Table de caractères française (a-z, accents, A-Z, ponctuation, mêmes codes de contrôle). |
 | `outils/asm65816.py` | Petit assembleur 65816 utilisé par `build_vwf.py`. |
+| `captures/` | Captures d'écran utilisées dans le CHANGELOG (avant / après des corrections). |
 | `CHANGELOG.md` | Journal des modifications, une entrée par mise à jour du dépôt. |
 | `.gitignore` | Exclut la ROM, les sauvegardes, les savestates, et l'émulateur. |
 
