@@ -4,30 +4,21 @@
 PAS COMPRESSÉ. Les graphismes sont copiés tels quels de la ROM vers la VRAM par DMA (vérifié octet par octet).
 Les tilemaps sont construites en RAM ($7E:7000) par la routine $03:ADE0-AE4x à partir de tables de métatuiles 16x16
 (index de métatuile [$23] + palette dans les bits hauts ; 4 octets par métatuile en $xx:8000+idx*4, bit 7 = miroir horizontal).
-Elles ne sont donc pas en clair dans la ROM : les fichiers *_tilemap.bin ci-dessous sont la tilemap finale lue en VRAM.
+Elles ne sont donc pas en clair dans la ROM : outils/titre/titre.py les réécrit pour le logo.
 
 Affichage : mode 1. BG1 = logo « キャプテン翼IV », BG2 = décor (ciel, stade, pelouse, copyright),
 BG3 = texte (menu), sprites = sous-titre « プロのライバルたち », Tsubasa, ballon, une partie du copyright.
 Le dégradé de couleurs du logo est fait par changement de palette pendant l'image (HDMA) : les .bmp utilisent
 la palette du moment de la capture, d'où les couleurs différentes de l'écran.
 
-Fichiers (4bpp sauf mention) :
-  titre_logo.bin           VRAM mot $6000-$67FF (0x1000 o) = ROM 0x176400-0x1773FF ($2E:E400-$2E:F3FF), contigu
-  titre_logo.bmp           planche des tuiles du logo (16 par ligne)
-  titre_logo_tilemap.bin   tilemap BG1 (VRAM mot $3800, 32x32 mots)
-  titre_logo_ecran.bmp     rendu du plan BG1 seul
-  titre_fond.bin           VRAM mot $2000-$2FFF (0x2000 o) = ROM 0x16C800 (0xC00) + 0x150000 (0x400)
-                           + 0x177400 (0xC00) + 0x155000 (0x400), dans cet ordre
-  titre_fond.bmp / titre_fond_ecran.bmp / titre_fond_tilemap.bin   idem pour le décor (BG2, tilemap VRAM $3000)
-  titre_sprites.bin        VRAM mot $0000-$12FF (tuiles des sprites, OBSEL=0 : 8x8 / 16x16)
-                           = ROM à partir de 0x13D460 (copie par blocs de 0x280 : 0x13D6E0 -> mot $0140, +0x280 -> +$0140 ...)
-  titre_sprites.bmp        planche des tuiles de sprites (palette du sous-titre)
-  titre_sprites_ecran.bmp  rendu des sprites seuls (OAM au moment de la capture)
-  titre_palette.bin        CGRAM complète (256 couleurs BGR555)
-  titre_ecran.bmp          capture de l'écran complet
+Emplacements dans la ROM (4bpp ; les fichiers extraits intermédiaires ont été supprimés le 11/12, ils sont dans l'historique GitHub) :
+  Logo (BG1)      : tuiles VRAM mot $6000-$67FF = ROM 0x176400-0x1773FF ($2E:E400-$2E:F3FF), contigu, 128 tuiles ; tilemap VRAM $3800
+  Décor (BG2)     : VRAM mot $2000-$2FFF = ROM 0x16C800 (0xC00) + 0x150000 (0x400) + 0x177400 (0xC00) + 0x155000 (0x400) ; tilemap VRAM $3000
+  Sprites         : VRAM mot $0000-$12FF = ROM à partir de 0x13D460 (tuile n = 0x13D460 + n*32) ; OBSEL=0 (8x8 / 16x16)
+  Métatuiles      : définitions 2x2 en $1C:8000 + n*4 ; super-blocs du logo en $1C:DEE0 (fichier 0xE5EE0)
 
-Réinsertion : remplacer les tuiles aux adresses ROM ci-dessus (même taille). Pour un logo plus grand ou placé
-autrement, il faudra aussi modifier les tables de métatuiles lues par $03:ADE0.
+Réinsertion : faite automatiquement par outils/titre/titre.py (appelé par build_vwf.py) depuis titre_logo_edit_fr.bmp
+et titre_soustitre_edit_fr.bmp. Le jeu ne retourne les tuiles du logo qu'horizontalement (pas de miroir vertical).
 
 FICHIERS À ÉDITER (BMP en couleurs indexées : garder la palette, ne pas convertir en couleurs réelles)
 -----------------------------------------------------------------------------------------------------

@@ -9,13 +9,21 @@ Qui fait quoi :
 
 La ROM n'est jamais stockée dans ce dépôt.
 
+## 11 décembre 2026
+
+**Ménage : « latin » devient « français », fichiers intermédiaires retirés** (`XXXXXXX`)
+
+- Les fichiers et les textes disent maintenant « français » au lieu de « latin » : `blocs/titre_logo_edit_fr.bmp`, `blocs/titre_soustitre_edit_fr.bmp`, et les captures du CHANGELOG. (demandé par Hiei- ; Claude)
+- Les fichiers intermédiaires de l'extraction de l'écran-titre (tuiles, tilemaps, palette, rendus) sont retirés de `blocs/`. Les BMP éditables et `titre.py` les remplacent, et ils restent dans l'historique du dépôt. `blocs/titre_infos.txt` est réécrit et garde les adresses. (demandé par Hiei- ; Claude)
+- *Technique* : `build_vwf.py` et `outils/titre/titre.py` lisent les nouveaux noms ; la ROM produite ne change pas.
+
 ## 10 décembre 2026
 
-**Écran-titre : logo et sous-titre latins réinsérés** (`1db6b29`)
+**Écran-titre : logo et sous-titre français réinsérés** (`1db6b29`)
 
 - Le logo provisoire « CAPTAIN TSUBASA IV » et le sous-titre provisoire « LES RIVAUX PROFESSIONNELS » sont dans la ROM. Le dégradé du jeu passe dans les lettres du logo. Ce sont des versions provisoires pour les tests, à remplacer par les versions définitives de Hiei-. (demandé et validé par Hiei- ; Claude)
 - Le logo a dû être refait avant d'être réinséré : le jeu ne sait retourner les tuiles qu'horizontalement, et la première version dépassait alors les 128 tuiles. Chaque lettre est maintenant calée sur une case de 16 px de large (8 px pour I et l'espace), avec contour et ombre : 86 tuiles. (Claude)
-- La réinsertion est refaite à chaque lancement de `build_vwf.py` à partir des deux BMP latins de `blocs/`. (Claude)
+- La réinsertion est refaite à chaque lancement de `build_vwf.py` à partir des deux BMP français de `blocs/`. (Claude)
 
 ![Avant / après : l'écran-titre en jeu](captures/titre_reinsere_avant_apres.png)
 
@@ -23,19 +31,19 @@ La ROM n'est jamais stockée dans ce dépôt.
   - Logo : tuiles 4bpp en ROM `0x176400` (128 au maximum ; tuile 0 = transparente, tuile 1 = ciel). Métatuiles 2×2 en `$1C:8000` + n × 4 (octet = tuile sur 7 bits, bit 7 = miroir horizontal), écrites dans les numéros `$5A0`-`$5D8` du logo d'origine puis `$914` et suivants (inutilisés par le jeu). Super-blocs du logo en `$1C:DEE0` (24 × [haut gauche, haut droite, bas gauche, bas droite], entrée = `$C000` + n° de métatuile, palette 6) ; 41 métatuiles utilisées.
   - Sous-titre : tuiles des sprites OAM 0 à 14 réécrites en ROM `0x13D460` + tuile × 32 ; les petits sprites 8×8 du dessus sont vidés.
 
-**Sous-titre latin provisoire « LES RIVAUX PROFESSIONNELS »** (`c9ea0be`)
+**Sous-titre français provisoire « LES RIVAUX PROFESSIONNELS »** (`c9ea0be`)
 
-- BMP provisoire `blocs/titre_soustitre_edit_latin.bmp`, en attendant le sous-titre définitif de Hiei-. (demandé par Hiei- ; Claude)
+- BMP provisoire `blocs/titre_soustitre_edit_fr.bmp`, en attendant le sous-titre définitif de Hiei-. (demandé par Hiei- ; Claude)
 
-![En haut le sous-titre japonais, en bas le provisoire](captures/titre_soustitre_latin_provisoire.png)
+![En haut le sous-titre japonais, en bas le provisoire](captures/titre_soustitre_fr_provisoire.png)
 
 - *Technique* : police pixel en majuscules de 4×9 dessinée à la main (une police réduite devenait illisible à cette taille), 116 px de large. Le texte tient dans la rangée des 9 sprites 16×16 (palette 2 des sprites : 7 et 6 pour le remplissage, 1 pour le contour, 2 pour le halo bleu) ; les petits sprites 8×8 du dessus ne sont pas utilisés.
 
-**Logo latin provisoire « CAPTAIN TSUBASA IV »** (`c7ef932`)
+**Logo français provisoire « CAPTAIN TSUBASA IV »** (`c7ef932`)
 
-- BMP provisoire `blocs/titre_logo_edit_latin.bmp`, en attendant le logo définitif que Hiei- redessinera. Il occupe la même place que le logo japonais. Il n'est pas encore réinséré dans la ROM. (demandé par Hiei- ; Claude)
+- BMP provisoire `blocs/titre_logo_edit_fr.bmp`, en attendant le logo définitif que Hiei- redessinera. Il occupe la même place que le logo japonais. Il n'est pas encore réinséré dans la ROM. (demandé par Hiei- ; Claude)
 
-![En haut le logo japonais, en bas le provisoire latin](captures/titre_logo_latin_provisoire.png)
+![En haut le logo japonais, en bas le provisoire français](captures/titre_logo_fr_provisoire.png)
 
 - *Technique* : 244×56 px, 126 tuiles 8×8 sur les 128 du logo. Les lettres sont droites et sans ombre : en italique ou avec l'ombre, on dépassait les 128 tuiles, car un trait vertical se répète d'une tuile à l'autre alors qu'un trait penché ne se répète pas. Lettres en couleur 0 (transparentes, le dégradé passe dedans), contour en couleur 1, fond en couleur 2. Pistes pour la réinsertion : carte des métatuiles du logo en `$1C:C000`, définitions 2×2 en `$1C:8000` + n × 4.
 

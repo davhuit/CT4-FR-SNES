@@ -7,7 +7,7 @@ Entrées : rom\\Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc
           blocs\\largeurs_vwf_fr.bin         (256 o largeurs + 256 o drapeau « moitié droite »)
           blocs\\police_fr_1E400.bin          (police 8x8 de base, lettres/chiffres)
           outils\\vwf\\ct4_fr.tbl             (encodage français)
-          blocs\\titre_logo_edit_latin.bmp, blocs\\titre_soustitre_edit_latin.bmp (écran-titre, via outils\\titre\\titre.py)
+          blocs\\titre_logo_edit_fr.bmp, blocs\\titre_soustitre_edit_fr.bmp (écran-titre, via outils\\titre\\titre.py)
 Sortie  : rom\\CT4_FR_vwf_test.sfc  (+ outils\\vwf\\vwf_full.asm)
 Option  : --sans-textes  (n'insère pas les textes de test)
 """
@@ -90,11 +90,11 @@ if '--sans-textes' not in sys.argv:
 for o, b in ((0xAD75, 7), (0xAD79, 7), (0xAD7B, 2), (0xAD7F, 4), (0xAD83, 6)): rom[o] = b
 rom[0xAD6C] = 0x02                               # écran-titre ($01:AD6A : 06, nb de choix, puis rangée/colonne/pointeur) : « KICK OFF » rangée 1 -> 2
 
-# --- écran-titre : logo et sous-titre latins (outils\titre\titre.py)
+# --- écran-titre : logo et sous-titre français (outils\titre\titre.py)
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'titre'))
 import titre
-titre.logo(rom, chemin('blocs', 'titre_logo_edit_latin.bmp'))
-titre.soustitre(rom, chemin('blocs', 'titre_soustitre_edit_latin.bmp'))
+titre.logo(rom, chemin('blocs', 'titre_logo_edit_fr.bmp'))
+titre.soustitre(rom, chemin('blocs', 'titre_soustitre_edit_fr.bmp'))
 
 src = tables + open(os.path.join(ICI,'vwf.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)

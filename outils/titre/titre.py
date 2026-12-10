@@ -3,10 +3,10 @@
 CT4-FR : réinsertion de l'écran-titre (logo BG1 + sous-titre en sprites) depuis les BMP éditables de blocs\\.
 Appelé par outils\\vwf\\build_vwf.py.  Voir blocs\\titre_infos.txt.
 
-Logo  : blocs\\titre_logo_edit_latin.bmp (256x64, palette 6, indexé) -> tuiles 4bpp ROM 0x176400 (128 tuiles max,
+Logo  : blocs\\titre_logo_edit_fr.bmp (256x64, palette 6, indexé) -> tuiles 4bpp ROM 0x176400 (128 tuiles max,
         tuile 0 = transparente, tuile 1 = ciel), métatuiles 2x2 en $1C:8000 + n*4 (octet = tuile 7 bits, bit 7 = miroir H),
         super-blocs 2x2 métatuiles du logo en $1C:DEE0 (24 x 8 octets ; entrée = $C000 | n° de métatuile, palette 6).
-Sous-titre : blocs\\titre_soustitre_edit_latin.bmp (144x24, palette 2 des sprites, 16 = hors sprite) -> tuiles des
+Sous-titre : blocs\\titre_soustitre_edit_fr.bmp (144x24, palette 2 des sprites, 16 = hors sprite) -> tuiles des
         sprites OAM 0-14 de l'écran-titre (ROM 0x13D460 + tuile*32).
 """
 from PIL import Image
