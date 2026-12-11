@@ -135,5 +135,9 @@ open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
     rom[off:off+len(data)] = data
 sortie = chemin('rom','CT4_FR_vwf_test.sfc')
+# checksum de l'en-tête (LoROM, $7FDC complément / $7FDE somme), recalculé à chaque construction
+rom[0x7FDC:0x7FE0] = b'\xff\xff\x00\x00'
+cs = sum(rom) & 0xFFFF
+rom[0x7FDC:0x7FE0] = bytes([(cs ^ 0xFFFF) & 0xFF, (cs ^ 0xFFFF) >> 8, cs & 0xFF, cs >> 8])
 open(sortie,'wb').write(rom)
 print('ROM VWF écrite :', sortie)

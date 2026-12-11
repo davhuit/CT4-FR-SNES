@@ -11,6 +11,14 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Lettre parasite devant les noms sous bsnes, checksum de la ROM** (`HASHFIX`)
+
+- Sous bsnes, un « Y » apparaissait parfois devant les noms de l'intro (« YGENZO WAKABAYASHI »), pas sous Mesen. Cause probable : quand le jeu envoyait des espaces seules ou en fin de ligne, la VWF les affichait sans effacer leurs colonnes, qui montraient alors ce qui traînait en mémoire. Mesen démarre avec une mémoire à zéro, ce qui cachait le défaut. Plus revu en 5 lancements sous bsnes, à surveiller sur la vraie console. (signalé et testé par Hiei- ; Claude)
+- Le checksum de l'en-tête de la ROM est maintenant recalculé à chaque construction. La console ne le vérifie pas, mais certains linkers, menus de cartouche et émulateurs le signalent. (demandé par Hiei- ; Claude)
+- *Technique* :
+  - `vwf8.asm` : `jsr vb_prep` sur `V_CMAX` avant d'écrire le sous-paquet, pour que toutes les colonnes envoyées soient effacées.
+  - `build_vwf.py` : somme 16 bits de la ROM (avec `$FFFF`/`$0000` provisoires) écrite en `$7FDE`, complément en `$7FDC`. La taille dans l'en-tête (`$0B`, 2 Mo) était déjà correcte.
+
 **VWF simple 8×8 pour les dialogues, menus en police fixe** (`5ebd3fa`)
 
 - Nouvelle VWF, plus simple : à chaque ligne de dialogue que le jeu écrit, elle dessine les lettres au pixel près dans une police 8×8 et n'envoie à l'écran que les tuiles touchées. Plus de balayage sur les grands menus : la saisie du nom est de nouveau rapide, et son redessin à la 6ᵉ lettre est rétabli. (décision de Hiei- ; Claude)

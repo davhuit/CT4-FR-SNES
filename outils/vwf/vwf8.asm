@@ -141,6 +141,8 @@ vwf_batch:              ; entrée : M=8, $15 empilé par le jeu, D=$1100
         lda.w #31
 .c1:
         sta V_CMAX
+        jsr vb_prep             ; espaces seules ou en fin : colonnes à effacer aussi
+        lda V_CMAX
         cmp V_CMIN
         bcc .empty
         sec
