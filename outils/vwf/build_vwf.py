@@ -108,13 +108,22 @@ cells = [r.split(' ') for r in GRILLE]
 assert all(len(r) == 9 for r in cells)
 tab = bytes(_code(cells[r][c]) for c in range(9) for r in range(10))
 rom[0x314B9:0x314B9+90] = tab; rom[0x314B9+90:0x314B9+180] = tab       # les deux pages identiques
+# cases que le curseur saute ($06:9496 page 1 : nb + index, 15 o max ; $06:94A5 page 2 : 10 o max) = cases vides « _ » (hors « Fin »)
+vides = [c*10 + r for c in range(9) for r in range(10) if cells[r][c] == '_' and (r, c) != (7, 8)]
+assert len(vides) <= 9
+for p_ in (0x31496, 0x314A5): rom[p_:p_+1+len(vides)] = bytes([len(vides)] + vides)
+# nom par défaut si « Fin » sur un nom vide ($06:94AF, copié par $06:907B) : 6 caractères au lieu de 5 (LDY #$04 -> #$05 en $06:9079 ;
+# $06:94B4, 2e copie japonaise, n'est lue nulle part)
+assert rom[0x31079:0x3107B] == b'\xa0\x04'
+rom[0x3107A] = 0x05
+rom[0x314AF:0x314AF+6] = bytes(enc[c] for c in 'Tornad')
 titre_nom = bytes(enc[c] for c in 'Ton nom ?') + b'\xfc'
 assert len(titre_nom) <= 15; rom[0xC3FD:0xC3FD+len(titre_nom)] = titre_nom
 a = 0xC40C; ptrs = []
 for r in range(10):
     b = bytearray()
     for c in range(9):
-        if r == 7 and c == 8: b += bytes(enc[x] for x in 'Fin'); break
+        if r == 7 and c == 8: b = b[:-1] + bytes(enc[x] for x in 'Fin'); break   # surbrillance = case -1 à +1 : « Fin » une tuile à gauche
         b += bytes([_code(cells[r][c])]) + (b'\x00\x00' if c < 8 else b'')
     b = bytes(b).rstrip(b'\x00') + b'\xfc'
     rom[a:a+len(b)] = b; ptrs.append(a); a += len(b)
@@ -135,9 +144,12 @@ sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'script'))
 import script
 enc['\u3000'] = 0                                # espace japonaise = espace
 script.inserer(rom, enc)
+import noms
+noms.inserer(rom, enc)                          # noms (joueurs, équipes, techniques) en banque $3E
 
 src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read() \
-      + open(os.path.join(os.path.dirname(ICI),'script','textes.asm'),encoding='utf-8').read()
+      + open(os.path.join(os.path.dirname(ICI),'script','textes.asm'),encoding='utf-8').read() \
+      + open(os.path.join(os.path.dirname(ICI),'script','noms.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
     rom[off:off+len(data)] = data

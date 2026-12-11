@@ -11,6 +11,30 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Scripts 01 à 03 en français provisoire, noms relogés, fichiers complets, saisie du nom corrigée** (`HASHGIT`)
+
+- Scripts 02 et 03 en français **provisoire** : traduction automatique fournie par Hiei-, réinsérée avec les lignes trop longues coupées net. Les 535 entrées sans branchement des trois scripts sont maintenant en français. (Hiei- ; Claude)
+- Script 01, entrées 01-00 à 01-16 : texte de l'ancienne traduction manuelle de Hiei-, remis avec exactement les codes de l'extraction japonaise. (Hiei- ; Claude)
+- Noms du jeu extraits et relogés : joueurs, équipes et villes, techniques (tirs, dribbles, tacles, passes, gardien) et mots du commentaire, soit 762 noms dans 23 tables. Adresses des tables fournies par Hiei-. 680 noms repris de ses anciens dumps ; les équipes et villes restent en japonais. Testé dans l'émulateur par Claude : la formation et l'ATH du match affichent les noms français. (Hiei- ; Claude)
+- Tous les fichiers français ont le même format que les extractions et contiennent **toutes** les entrées ; une entrée non traduite garde le japonais d'origine. Les entrées à branchements sont marquées `BRUT`. (demandé par Hiei- ; Claude)
+- Saisie du nom : le curseur sautait q, H, é, ù, û, ô, ?, 0, 6, 7, 8, % et /. Ce sont les cases qui étaient vides dans la grille japonaise. (signalé par Hiei- ; Claude)
+- Saisie du nom : « Fin » est maintenant surligné en entier. (signalé par Hiei- ; Claude)
+- Saisie du nom : le nom par défaut « トルネード » devient « Tornad ». (choix de Hiei- ; Claude)
+
+![Match avec le commentaire du script 03](captures/script03_match.png)
+
+![Formation avec les noms des anciens dumps](captures/noms_formation.png)
+
+![Intro avec la traduction du script 02](captures/intro_script02.png)
+
+- *Technique* :
+  - Noms : table des 23 tables en `$00:B000`, la banque `$00` est pleine. Toutes les lectures passent par la routine `$00:88D5` (vecteur `JSL $00FF2C`), qui renvoie l'adresse du nom dans `$C3`-`$C5`. Ses 6 appelants lisent le nom avec `LDA [$C3],Y`. Crochet `outils/script/noms.asm` (`$00:88E6` → `$30:F040`) : il cherche dans une copie des tables en banque `$3E` et renvoie `$C5` = `$3E`. Outil `outils/script/noms.py`. Les adresses de Hiei- étaient décalées de `0x180000`.
+  - Textes des scripts limités aux banques `$32` à `$3D`.
+  - Réinsertion : une entrée restée identique au japonais (comparaison octet par octet avec la ROM d'origine) garde son texte d'origine. `fusionner` écrit le fichier complet. `verifier.py` compte à part les entrées en japonais. Une phrase présente mais vide dans `textes_fr` donne une ligne vide.
+  - `ct4_jp.tbl` : `9B` = ゛ et `9C` = ゜ (les marques du dakuten), au lieu de `9C` = ▫ ; fichiers japonais réextraits.
+  - Saisie du nom : liste des cases sautées en `$06:9496` (page 1) et `$06:94A5` (page 2), réécrite à partir de la grille. Surbrillance du curseur = 3 tuiles centrées sur le caractère, d'où « Fin » décalé d'une tuile à gauche. Nom par défaut en `$06:94AF`, copié par `$06:907B` (`LDY #$04` → `#$05` en `$06:9079` pour 6 caractères).
+  - Fichiers supprimés : `script01_textes_jp.txt`, `script02_textes_jp.txt` et `script02_textes_fr.txt`, devenus inutiles.
+
 **Script 01 en français provisoire, export des textes seuls, vérificateur** (`b17097e`)
 
 - Script 01 entièrement en français **provisoire** : traduction automatique fournie par Hiei-, adaptée pour passer. Les lignes trop longues sont coupées net à la largeur de la fenêtre, quitte à finir en milieu de mot, et 12 lignes manquantes sont remplacées par « Texte provisoire ». Testé dans l'émulateur par Claude : la première scène de l'histoire s'affiche en français. La vraie traduction viendra plus tard. (Hiei- ; Claude)

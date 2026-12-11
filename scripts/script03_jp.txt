@@ -1568,7 +1568,7 @@
 [FIN]
 
 <03-199>  ; 0x93340  BRUT (branchements, pas encore réinsérable)
-[CHOIX]いカぼタぼ[CHOIX]うハぼヒぼレぼ”ぼ[CHOIX]うハぼ▫ぼばぼブぼ[FIN]
+[CHOIX]いカぼタぼ[CHOIX]うハぼヒぼレぼ”ぼ[CHOIX]うハぼ゜ぼばぼブぼ[FIN]
 
 <03-200>  ; 0x933E1  BRUT (branchements, pas encore réinsérable)
 [CHOIX]え[CHOIX]ぼまガ・ガメガ{80}ガばガ<JOUEUR_2>ガ[FENETRE_8:B4]やギトギNギブギ[PORTRAIT:B5]しグ[PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1>のリードで[LIGNE]

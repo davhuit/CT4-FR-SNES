@@ -15,7 +15,7 @@ Format des fichiers :
   [PAUSE:09]              code de contrôle avec ses octets de paramètre (hexadécimal)
   <NOM_SAISI_1>           code de nom variable (sans paramètre)
   {A3}                    octet brut
-Dans le fichier français, seules les entrées présentes et non vides sont réinsérées.
+Le fichier français contient toutes les entrées ; une entrée laissée en japonais garde le texte d'origine.
 Les entrées avec branchements (codes FB / FF) sont marquées « BRUT » : pas encore réinsérables.
 
 Réinsertion : le texte français va dans les banques $32 et suivantes ; l'entrée japonaise
@@ -34,7 +34,7 @@ SCRIPTS = [('01', 0x80008, 100, 0x80000, 0x871BC),
 PARAM = {0xD4:1, 0xD5:1, 0xEA:1, 0xF1:1, 0xF2:1, 0xF3:1, 0xF6:1, 0xFA:1, 0xF4:2, 0xF5:2, 0xFB:2}
 FIN = (0xF8, 0xFE)
 DEBUT_FR = 0x190000          # banque $32
-FIN_FR   = 0x200000
+FIN_FR   = 0x1F0000          # banques $32-$3D (banque $3E = noms, voir noms.py)
 
 def lire_tbl(p, maxi=0x100):
     t = {}
@@ -119,9 +119,19 @@ def lire_fr(p):
         ent[cle].append(l)
     return {k: '\n'.join(v).strip() for k, v in ent.items() if '\n'.join(v).strip()}
 
+INV_JP = {}
+for _k, _v in sorted(TBL_JP.items()):
+    if _k < 0xD3 and len(_v) == 1 and _v not in INV_JP: INV_JP[_v] = _k
+
+def _pareil(txt, octets):
+    """Le texte est-il resté le japonais d'origine (comparaison octet par octet) ?"""
+    try: return encoder(txt, INV_JP) == bytes(octets)
+    except (ValueError, AssertionError): return False
+
 def inserer(rom, enc):
     """Insère scripts\\scriptNN_fr.txt dans rom (bytearray). enc : caractère -> code (ct4_fr.tbl)."""
     pos = DEBUT_FR; n = 0
+    orig = open(chemin('rom', 'Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc'), 'rb').read()
     for s in SCRIPTS:
         p = chemin('scripts', 'script%s_fr.txt' % s[0])
         if not os.path.exists(p): continue
@@ -129,6 +139,7 @@ def inserer(rom, enc):
         for (num, i), txt in sorted(fr.items()):
             if num != s[0]: continue
             a, f, brut = ent[i]
+            if _pareil(txt, orig[a:f]): continue      # resté en japonais : texte d'origine
             if brut: raise ValueError('<%s-%02d> : entrée à branchements, pas encore gérée' % (num, i))
             b = encoder(txt, enc)
             if b[-1:] not in (b'\xf8', b'\xfe'): b += b'\xf8'
@@ -158,7 +169,7 @@ def _vide(m): return m.strip(' \u3000') == ''
 def textes():
     rom = open(chemin('rom', 'Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc'), 'rb').read()
     for s in SCRIPTS:
-        out = ['; Script %s : textes seuls. Garder « NN-EE.SS| » ; traduire après la barre. Lignes vides = non traduites.' % s[0]]
+        out = ['; Script %s : textes seuls. Garder « NN-EE.SS| » ; traduire après la barre. Ligne supprimée = non traduite ; texte vide = ligne vide à l\'écran.' % s[0]]
         for i, a, f, brut in entrees(rom, s):
             if brut: continue
             k = 0; bloc = []
@@ -177,11 +188,13 @@ def fusionner():
         tr = {}
         for l in open(p, encoding='utf-8'):
             l = l.rstrip('\r\n'); m = re.match(r'^(\d\d)-(\d+)\.(\d+)\|(.*)$', l)
-            if m and m.group(4).strip(): tr[(int(m.group(2)), int(m.group(3)))] = m.group(4)
+            if m: tr[(int(m.group(2)), int(m.group(3)))] = m.group(4)      # présente mais vide = ligne vide
         out = ['; Script %s - français, généré par « script.py fusionner » depuis %s' % (s[0], os.path.basename(p))]
         manque = []; n = 0
         for i, a, f, brut in entrees(rom, s):
-            if brut or not any(e == i for e, _ in tr): continue
+            if brut or not any(e == i and tr[(e, k)].strip() for e, k in tr):
+                out += ['', '<%s-%02d>%s' % (s[0], i, '  ; BRUT (branchements)' if brut else ''), decoder(rom[a:f], TBL_JP).rstrip('\n')]
+                continue
             k = 0; morceaux = []
             for est, m in segments(decoder(rom[a:f], TBL_JP)):
                 if est and not _vide(m):

@@ -1,0 +1,2542 @@
+; Script 03 - français (vérifié/corrigé par outils\script\verifier.py)
+; Toutes les entrées sont présentes ; une entrée laissée en japonais garde le texte d'origine (BRUT = branchements, pas encore traduisible).
+
+<03-00>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Dégagez, bande de limaces ![LIGNE]
+Arrêtez de vous traîner com[LIGNE]
+[FIN]
+
+<03-01>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]C'est quoi ton problème, toi ![LIGNE]
+Tu crois qu'il suffit de reste[LIGNE]
+dans le but pour être gardie[LIGNE]
+[PAUSE:5A][VITESSE:00][PORTRAIT:04]Un poteau serait encore plu[LIGNE]
+[PAUSE:3C][ATTENTE][PORTRAIT:04][LIGNE]
+        Quoi ?![LIGNE]
+[FIN]
+
+<03-02>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+tente le tacle !![LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Oups ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Esquivé ![LIGNE]
+[FIN]
+
+<03-03>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+        Allez ! C'est parti ![LIGNE]
+[FIN]
+
+<03-04>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Doutor[LIGNE]
+tente le tacle !![LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Aïe ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+est envoyé valser !![LIGNE]
+[FIN]
+
+<03-05>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Hiii ![LIGNE]
+[FIN]
+
+<03-06>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+tente le tacle !![LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Grr ! J-je n'y arrive décidé[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oooooh ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon est relâché !![LIGNE]
+[FIN]
+
+<03-07>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Hé, Tsubasa ![LIGNE]
+Arrête de jouer les héros ![LIGNE]
+[ATTENTE][PORTRAIT:03]Stratto ![LIGNE]
+[ATTENTE][PORTRAIT:04]Je ne te céderai pas le numé[LIGNE]
+[ATTENTE][PORTRAIT:03]Stratto…[LIGNE]
+[PAUSE:1E][PAUSE:1E][PORTRAIT:03]…Tu as la technique.[LIGNE]
+Tu as aussi le physique.[LIGNE]
+[PAUSE:5A][PORTRAIT:03]Mais il te manque l'essentiel ![LIGNE]
+[PAUSE:1E][ATTENTE][PORTRAIT:04]Quoi ?!…[LIGNE]
+[ATTENTE][PORTRAIT:03]Ce qui te manque, c'est…[LIGNE]
+[PAUSE:5A][PORTRAIT:04]le coeur ![LIGNE]
+[PAUSE:5A][PORTRAIT:03]Ton jeu n'a aucune âme ![LIGNE]
+[LIGNE]
+[PAUSE:5A][ATTENTE][PORTRAIT:03]Du coeur, tu dis…[LIGNE]
+[PAUSE:1E][ATTENTE][PORTRAIT:03]Et pourquoi as-tu peur des [LIGNE]
+Pourquoi un joueur de ton c[LIGNE]
+[ATTENTE][PORTRAIT:04]L-la ferme ![LIGNE]
+[ATTENTE][PORTRAIT:03]Stratto…[LIGNE]
+[ATTENTE][FIN]
+
+<03-08>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Je manque de coeur, hein…[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Un tacle violent[LIGNE]
+s'abat sur Stratto ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Bambino ! Pardonne-moi ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+est projeté dans les airs ![LIGNE]
+[ATTENTE][PORTRAIT:03]Bambino ? Qui est-ce ?[LIGNE]
+[ATTENTE][FIN]
+
+<03-09>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Stratto ! Ne regarde pas en[LIGNE]
+Regarde droit devant toi ![LIGNE]
+[ATTENTE][PORTRAIT:03]Tsubasa…[LIGNE]
+[ATTENTE][PORTRAIT:03]Allons-y ![LIGNE]
+[FIN]
+
+<03-10>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Viens, Tsubasa ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Meon ![LIGNE]
+[ATTENTE][PORTRAIT:04]Tsubasa ! Laisse-moi faire ![LIGNE]
+J'ai une revanche de l'an der[LIGNE]
+[ATTENTE][PORTRAIT:04]Compris ![LIGNE]
+A toi, Stratto ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+Drive Pass !![LIGNE]
+[PAUSE:1E][ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+contrôle le ballon ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Prends ça ! Megalo Zone Sho[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà !![LIGNE]
+Megalo Zone Shot !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Meon[LIGNE]
+plonge de toutes ses forces[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Meon[LIGNE]
+est balayé ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Incroyable !![LIGNE]
+Le ballon transperce les file[LIGNE]
+[ATTENTE][FIN]
+
+<03-11>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Un chat ne pourra jamais m'a[LIGNE]
+Stratto ![LIGNE]
+[ATTENTE][PORTRAIT:04]Vérifie de tes propres yeux [LIGNE]
+si je ne suis qu'un chat !![LIGNE]
+[FIN]
+
+<03-12>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Chez les pros, je ne perdrai [LIGNE]
+Regarde bien, Tsubasa ![LIGNE]
+[FIN]
+
+<03-13>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Stratto ![LIGNE]
+J'ai perdu l'an dernier, mais p[LIGNE]
+[ATTENTE][PORTRAIT:04]Je n'ai plus peur de rien ![LIGNE]
+Je vais gagner, aussi pour B[LIGNE]
+[FIN]
+
+<03-14>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Miata… Je vais y arriver ![LIGNE]
+Je vais remporter ce tourno[LIGNE]
+et retourner en Italie !![LIGNE]
+[FIN]
+
+<03-15>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Te voilà, Tsubasa ! Goûte un [LIGNE]
+à la terreur du monde pro ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Prends ça, Tacle Nanahan ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Miltibic[LIGNE]
+lance le Tacle Nanahan !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Hein !?[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+est envoyé valser ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Tsubasa ![LIGNE]
+[FIN]
+
+<03-16>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Te voilà, Sonofabitch ! Dégag[LIGNE]
+[ATTENTE][PORTRAIT:04]Je ne m'appelle pas Sonofabi[LIGNE]
+mais Miltibic ![LIGNE]
+Ne te trompe pas, minable ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Miltibic[LIGNE]
+Tacle Nanahan !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+tente de passer ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Stratto[LIGNE]
+est envoyé valser ![LIGNE]
+[ATTENTE][FIN]
+
+<03-17>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Le tacle de Miltibic est dang[LIGNE]
+Je ne dois pas me le prendre [LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:03]Même avec un Heel Lift, il ris[LIGNE]
+de toucher mes jambes…[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Dans ce cas… Voici ![LIGNE]
+[ATTENTE][PORTRAIT:03]Alors le bleu, tu me fais enco[LIGNE]
+cadeau du ballon ?[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Miltibic[LIGNE]
+encore un Tacle Nanahan ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Q-q-qu'est-ce que c'est ?![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+C'est le Clip Jump !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi ?![LIGNE]
+[FIN]
+
+<03-18>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Content de t'affronter, Tsu[LIGNE]
+[ATTENTE][PORTRAIT:04]Même en match amical,[LIGNE]
+je ne retiendrai pas mes cou[LIGNE]
+Jouons à fond, Matsuyama ![LIGNE]
+[FIN]
+
+<03-19>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Qu'est-ce que tu fiches à Sa[LIGNE]
+Ishizaki ![LIGNE]
+[ATTENTE][PORTRAIT:04]Moi aussi je vais devenir pro[LIGNE]
+Niveau cran, personne ne me [LIGNE]
+[FIN]
+
+<03-20>
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:03]Tsubasa ! Ca fait 2 ans qu'o[LIGNE]
+pas affrontés. Nous voilà pr[LIGNE]
+[PAUSE:5A][PAUSE:01][VITESSE:00][PORTRAIT:03]tous les deux… La Coupe du [LIGNE]
+approche à grands pas[LIGNE]
+[PAUSE:5A][ATTENTE][PORTRAIT:03]Misaki ![LIGNE]
+Ce jour-là, reformons notre[LIGNE]
+[FIN]
+
+<03-21>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Maudit Japonais ![LIGNE]
+Un type pareil est mieux con[LIGNE]
+que moi au Brésil !?[LIGNE]
+[ATTENTE][PORTRAIT:03]Pobulsen.[LIGNE]
+La joie du football est la mê[LIGNE]
+qu'en Europe ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      !! Cause toujours ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Pobulsen[LIGNE]
+Flame Dribble ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+est violemment repoussé ![LIGNE]
+[FIN]
+
+<03-22>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          I-impossible !?[LIGNE]
+[FIN]
+
+<03-23>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Sao Paulo a refusé de me re[LIGNE]
+Je vais briser leur vedette[LIGNE]
+pour qu'ils le regrettent !![LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:04]Ne joue pas au football avec[LIGNE]
+une mentalité aussi mesquine[LIGNE]
+[PAUSE:46][PAUSE:01][VITESSE:00][PORTRAIT:04]Je ne peux pas perdre contr[LIGNE]
+quelqu'un comme toi ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Pobulsen[LIGNE]
+Tacle !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+Le Heel Lift[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]de Tsubasa !![LIGNE]
+[FIN]
+
+<03-24>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Bambino…[LIGNE]
+[ATTENTE][PORTRAIT:03]Stratto.[LIGNE]
+Montre-moi ce que tu as app[LIGNE]
+[FIN]
+
+<03-25>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+  En avant, Shotgun Dribble[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+                  ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Bambino[LIGNE]
+Shotgun Dribble !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Bambino[LIGNE]
+efface Stratto[LIGNE]
+avec brio !![LIGNE]
+[ATTENTE][PORTRAIT:04]Stratto ![LIGNE]
+Pourquoi n'as-tu pas taclé ?[LIGNE]
+[PAUSE:46][PORTRAIT:04]Avec ton tacle, tu aurais pu[LIGNE]
+me reprendre le ballon ![LIGNE]
+[ATTENTE][PORTRAIT:03]B-Bambino…[LIGNE]
+[ATTENTE][PORTRAIT:04]Pendant que je souffrais en[LIGNE]
+qu'est-ce que tu as fichu ?![LIGNE]
+[FIN]
+
+<03-26>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Dégagez ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi ?![LIGNE]
+[FIN]
+
+<03-27>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Tsubasa ![LIGNE]
+Je suis ravi de pouvoir enco[LIGNE]
+t'affronter ainsi ![LIGNE]
+[FIN]
+
+<03-28>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+  Bien, sortons-le face à Tsu[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+          On essaie ?[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              C'est parti ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+                  ?[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Triangle Attack ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh !![LIGNE]
+C'est…[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Triangle[LIGNE]
+Attack ![LIGNE]
+[PAUSE:3C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Frappe de plein fouet[LIGNE]
+Tsubasa !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon est dévié[LIGNE]
+et reste libre ![LIGNE]
+[FIN]
+
+<03-29>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      On le fait, Tachibana !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Ce coup n'est pas encor[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Tentons le coup ! Allez !![LIGNE]
+[FIN]
+
+<03-30>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa ![LIGNE]
+Vous m'avez battu bien trop [LIGNE]
+Mais tout s'arrête aujourd'h[LIGNE]
+[ATTENTE][PORTRAIT:04]Dès ce jour, la gloire[LIGNE]
+du prodige Diaz[LIGNE]
+reprend son envol ![LIGNE]
+[ATTENTE][PORTRAIT:04]Nous ne perdrons pas ![LIGNE]
+L'avenir du football japonais[LIGNE]
+repose sur nos épaules !![LIGNE]
+[FIN]
+
+<03-31>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa ! Tout ce que tu sai[LIGNE]
+je peux le faire aussi ![LIGNE]
+[PAUSE:5A][PORTRAIT:04]Regarde ! Voici le Cyclone Sh[LIGNE]
+du prodige Diaz !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi !?[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Diaz[LIGNE]
+Cyclone Shot ![LIGNE]
+[FIN]
+
+<03-32>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Gamin, passe le ballon au jou[LIGNE]
+à 3,5 milliards que je suis ![LIGNE]
+[FIN]
+
+<03-33>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Holà, petit singe.[LIGNE]
+Ne va pas abîmer mes jambes[LIGNE]
+à 3,5 milliards ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+        C'est qui ce type !?[LIGNE]
+[FIN]
+
+<03-34>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa, si j'en suis là aujou[LIGNE]
+c'est grâce à toi ![LIGNE]
+En avant !![LIGNE]
+[FIN]
+
+<03-35>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+  Le ballon est mon ami, n'aie [LIGNE]
+[ATTENTE][PORTRAIT:03]Si j'ai pu tenir comme gardie[LIGNE]
+c'est grâce à Tsubasa.[LIGNE]
+J'arrêterai ce tir ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Morisaki ![LIGNE]
+Plongeon !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Aïe ![LIGNE]
+Il est envoyé valser !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Au péril de son corps,[LIGNE]
+il sauve son but !![LIGNE]
+[FIN]
+
+<03-36>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Si seulement j'avais moi auss[LIGNE]
+un tir spécial…[LIGNE]
+[FIN]
+
+<03-37>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+  Je vais te montrer le nivea[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Moi aussi je suis numéro 1 uni[LIGNE]
+[FIN]
+
+<03-38>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]…Cet homme est[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+mon objectif ![LIGNE]
+[FIN]
+
+<03-39>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      A nous deux, Ishizaki ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Ishizaki[LIGNE]
+Tacle rageur !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Kisugi aussi[LIGNE]
+fonce en dribble !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Kisugi[LIGNE]
+esquive avec agilité !![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+      Mince…[LIGNE]
+[FIN]
+
+<03-40>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      A nous deux, Tsubasa ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Kisugi[LIGNE]
+Tacle tranchant !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+Dribble !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01][LIGNE]
+      Esquivé ![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+              Raté !?[LIGNE]
+[FIN]
+
+<03-41>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa ![LIGNE]
+Voici mon tir spécial ![LIGNE]
+[PAUSE:3C][PORTRAIT:04]En avant, Moon Slider ![LIGNE]
+[FIN]
+
+<03-42>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Je tire d'ici ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Nitta[LIGNE]
+arme sa frappe ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est parti ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien[LIGNE]
+plonge de toutes ses forces[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Arrêté ![LIGNE]
+[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Ce n'était pas le Falcon Shot[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Ce tir serait-il…[LIGNE]
+[FIN]
+
+<03-43>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Cette fois, c'est la bonn[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Nitta[LIGNE]
+tente encore sa chance !!![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Frappe ![LIGNE]
+[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien[LIGNE]
+sort !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mais[LIGNE]
+trop court !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Oui, ça rentre !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Pas question d'encaisser[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+intervient en couverture !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+Dégagement !![LIGNE]
+[FIN]
+
+<03-44>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      A nous deux, Ishizaki ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Ishizaki[LIGNE]
+Tacle !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Kisugi[LIGNE]
+va-t-il passer ?![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Ishizaki[LIGNE]
+récupère le ballon !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+  C'est ma revanche de l'autr[LIGNE]
+[FIN]
+
+<03-45>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]  OK ! Laissez-moi faire ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Big Hand[LIGNE]
+Catch !!![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Bamora[LIGNE]
+sauve son but ![LIGNE]
+[FIN]
+
+<03-46>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Hum, pas mal comme mouvemen[LIGNE]
+Mais…[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Nelson[LIGNE]
+lance un tacle ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il passe[LIGNE]
+en force ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Superbe !![LIGNE]
+Nelson récupère le ballon !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Quel jeu plein d'expérience ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le dribble[LIGNE]
+intelligent de Nelson !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Nelson[LIGNE]
+arme sa frappe !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+Envelope Shot ![LIGNE]
+[FIN]
+
+<03-47>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Bien, c'est le moment de l[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+tente de passer en dribble ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tacle tranchant ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa ![LIGNE]
+Esquive d'un Clip Jump ![LIGNE]
+[FIN]
+
+<03-48>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Je joue ma carrière pro sur [LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Prends ça, Dragon Tiger !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le Dragon Tiger[LIGNE]
+de Hyuga ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il balaye[LIGNE]
+le gardien ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh !![LIGNE]
+Il troue les filets et se plan[LIGNE]
+dans le mur ![LIGNE]
+[FIN]
+
+<03-49>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+  Désolé de l'attente ! Rose [LIGNE]
+[FIN]
+
+<03-50>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Attention, voici ma nouvelle t[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Rose Tackle !![LIGNE]
+[FIN]
+
+<03-51>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Voici le vrai clou[LIGNE]
+du spectacle ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Rose Smash ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+Rose Smash !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien[LIGNE]
+plonge de toutes ses forces[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il repousse le ballon[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]qui reste libre !![LIGNE]
+[ATTENTE][PORTRAIT:03]Clins d'oeil,[LIGNE]
+baisers envoyés…[LIGNE]
+Décidément insupportable, ce[LIGNE]
+[FIN]
+
+<03-52>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Grr, pas le choix.[LIGNE]
+Je vais devoir le sortir…[LIGNE]
+[FIN]
+
+<03-53>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]      Tsubasa ! Regarde ça ![LIGNE]
+        Neo Cyclone !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Diaz[LIGNE]
+Neo Cyclone ![LIGNE]
+[ATTENTE][PORTRAIT:03]Pas mal, Diaz.[LIGNE]
+Mais ça ne me surprend plus[LIGNE]
+[FIN]
+
+<03-54>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa, tente ton Neo Cycl[LIGNE]
+Je vais l'arrêter !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Très bien, allons-y ! Neo Cycl[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+Neo Cyclone ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Argh…[LIGNE]
+[FIN]
+
+<03-55>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Ne nous oubliez pas ![LIGNE]
+En avant, Napoléon !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Ouais, Pierre !![LIGNE]
+[FIN]
+
+<03-56>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Tsubasa ! Je vais faire regr[LIGNE]
+aux Brésiliens de t'avoir choi[LIGNE]
+plutôt que moi ![LIGNE]
+[PAUSE:78][PAUSE:01][VITESSE:00][PORTRAIT:04]Crève, Tsubasa !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Pobulsen[LIGNE]
+Murder Shot ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa[LIGNE]
+est envoyé valser !![LIGNE]
+[ATTENTE][EFFACER:00]
+[FIN]
+
+<03-57>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Pas question de laisser le bal[LIGNE]
+Crève, Tsubasa !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Pobulsen !![LIGNE]
+Flame Dribble ![LIGNE]
+[PAUSE:3C][ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tsubasa tente un tacle ![LIGNE]
+Choc frontal !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Grr !![LIGNE]
+[ATTENTE][PORTRAIT:03]Pff, quel naïf ![LIGNE]
+Au football,[LIGNE]
+seule la victoire compte !![LIGNE]
+[FIN]
+
+<03-58>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Je t'ai eu, Wakabayashi !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Schneider[LIGNE]
+arme sa frappe !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà !![LIGNE]
+Neo Fire ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Arrêté !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Wakabayashi !![LIGNE]
+Quel réflexe fulgurant !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il l'a arrêté ![LIGNE]
+Bien joué, Wakabayashi[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi ?![LIGNE]
+[FIN]
+
+<03-59>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Bien, c'est le moment !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112]Oooooh ![LIGNE]
+Tsubasa tente un Heel Lif…[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Non, ce n'est pas ça[LIGNE]
+Q-qu'est-ce que c'est !?[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh, incroyable, c'est[LIGNE]
+le Cyclone ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Q-qu'est-ce que c'est !?[LIGNE]
+Logi est pris totalement par[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est impossible ![LIGNE]
+Logi est balayé[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]BUUUUUT !![LIGNE]
+Quelle puissance phénoménale[LIGNE]
+[ATTENTE][FIN]
+
+<03-60>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Ma force[LIGNE]
+va-t-elle fonctionner contr[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      En garde, Tsubasa ![LIGNE]
+[FIN]
+
+<03-61>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Abandonne, Tsubasa ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Je n'abandonnerai jamais av[LIGNE]
+[FIN]
+
+<03-62>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Sa détermination à arracher[LIGNE]
+est vraiment hors norme.[LIGNE]
+[ATTENTE][VITESSE:00][PORTRAIT:03]Oui, la chose la plus importan[LIGNE]
+c'est…[LIGNE]
+[ATTENTE][PORTRAIT:04]        l'obsession[LIGNE]
+        de la victoire !![LIGNE]
+[FIN]
+
+<03-63>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      On le fait, Tachibana !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Ouais ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              C'est parti ![LIGNE]
+[FIN]
+
+<03-64>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Bien ! Allons-y ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+          Triangle[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+          Attack !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà !![LIGNE]
+Triangle Attack !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Ils récupèrent le ballon[LIGNE]
+avec brio ![LIGNE]
+[FIN]
+
+<03-65>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Te voilà !![LIGNE]
+[FIN]
+
+<03-66>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Tsubasa, montre-moi à quel p[LIGNE]
+tu as progressé depuis la de[LIGNE]
+[FIN]
+
+<03-67>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Schumacher, deviens ma proi[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Dragon Tiger !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà !![LIGNE]
+Hyuga[LIGNE]
+arme sa frappe[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le dragon danse ![LIGNE]
+Le tigre rugit ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]BUUUUUT !![LIGNE]
+Une puissance terrifiante !![LIGNE]
+[FIN]
+
+<03-68>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Wakabayashi, tu n'arrêteras [LIGNE]
+mon Neo Fire ! Prends ça !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà !![LIGNE]
+Neo Fire Shot ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Un véritable coup[LIGNE]
+enflammé !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Arrêté !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Wakabayashi plonge ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]I-il l'a arrêté ![LIGNE]
+Bien joué, Wakabayashi,[LIGNE]
+le gardien prodige d'Orient ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi ?![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+          Wakabayashi ![LIGNE]
+[FIN]
+
+<03-69>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Allons-y ! Dégagez !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Jack ![LIGNE]
+Un dribble dévastateur comm[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il balaie les joueurs[LIGNE]
+du Japon sur son passage !![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Où est le côté gentleman de [LIGNE]
+[ATTENTE][FIN]
+
+<03-70>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Tu ne marqueras pas deux fo[LIGNE]
+[PAUSE:3C][EFFACER:FF]
+[ATTENTE][FIN]
+
+<03-71>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Contemple ma puissance ![LIGNE]
+[FIN]
+
+<03-72>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Pluie, prête-moi ta force ![LIGNE]
+Washer Drive ![LIGNE]
+[FIN]
+
+<03-73>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+La pluie a cessé, mais l'Allema[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+A toi de jouer, Schneider ![LIGNE]
+[FIN]
+
+<03-74>
+[PORTRAIT:04][PAUSE:01][VITESSE:00][LIGNE]
+      Bien, je vais vous montr[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mauricio[LIGNE]
+reprend le ballon relâché…[LIGNE]
+[PAUSE:1E][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Frappe ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien est balayé !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]BUUUUT !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Retourné acrobatique de Ma[LIGNE]
+Il transperce le but[LIGNE]
+de Montevideo !!![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Il n'a pas que de la gueule, fi[LIGNE]
+[FIN]
+
+<03-75>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Prends ça ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oooooh !! Ishizaki[LIGNE]
+bouge différemment de d'hab[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Ishizaki récupère[LIGNE]
+le ballon ![LIGNE]
+[ATTENTE][PORTRAIT:03]Héhé, voici ma technique sec[LIGNE]
+mise au point à l'entraînemen[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh !! Mauricio[LIGNE]
+tacle Ishizaki ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mais que se passe-t-il ?![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Q-qu'est-ce que tu fiches ?![LIGNE]
+[ATTENTE][PORTRAIT:03]Je me fiche de ton entraîne[LIGNE]
+mais arrête d'être distrait[LIGNE]
+en plein match[LIGNE]
+[FIN]
+
+<03-76>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Regarde, Tsubasa, le Cyclone[LIGNE]
+n'est pas ta technique exclu[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+          Qu'est-ce que tu dis ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Diaz ! Arme sa frappe !![LIGNE]
+[PAUSE:5A][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Q-qu'est-ce que c'est ![LIGNE]
+Le Cyclone ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien est trop court !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est dedans ![LIGNE]
+[PAUSE:32][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le Cyclone de Diaz[LIGNE]
+transperce le but[LIGNE]
+de Sao Paulo !![LIGNE]
+[ATTENTE][PORTRAIT:04]Tu as vu ![LIGNE]
+Voilà le vrai talent du prodig[LIGNE]
+Juan Diaz ![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Diaz maîtrise le Cyclone…[LIGNE]
+[FIN]
+
+<03-77>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]C'est quoi cette coiffure[LIGNE]
+en forme de méduse ?[LIGNE]
+[PAUSE:3C][PORTRAIT:03]Maintenant que vous êtes pr[LIGNE]
+faites un effort sur[LIGNE]
+votre coupe de cheveux[LIGNE]
+[PAUSE:3C][ATTENTE][PORTRAIT:04][LIGNE]
+Quoi ?! Répète un peu pour v[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Michael, Rose Dancer !![LIGNE]
+[PAUSE:28][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tacle de Hyuga !![LIGNE]
+[PAUSE:3C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Michael esquive ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              M-merde ![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+              Hohohoho[LIGNE]
+[FIN]
+
+<03-78>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Dégage, espèce de trave[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+      Crois-tu que ce sera si [LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Hyuga est furieux ![LIGNE]
+Dribble tout en puissance !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Michael[LIGNE]
+tente un tacle ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Michael[LIGNE]
+est envoyé valser ![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+            Aïeeee[LIGNE]
+[FIN]
+
+<03-79>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+Mauricio, par ici ! Passe-la-m[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              La ferme ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Hyuga ![LIGNE]
+Tiger Tackle !![LIGNE]
+[PAUSE:5A][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il chipe le ballon[LIGNE]
+à Mauricio ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Merde ![LIGNE]
+[FIN]
+
+<03-80>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Quel tacle rapide !![LIGNE]
+[ATTENTE][PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Mince ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon est relâché !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh, mais !![LIGNE]
+Belle couverture de Mauricio[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+      Pas grave, Nitta[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+      M-Mauricio…[LIGNE]
+[FIN]
+
+<03-81>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+Mauricio, à droite. Passe à T[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+          Oui, capitaine[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mauricio[LIGNE]
+passe à Tsubasa ![LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+            Oh !?[LIGNE]
+[FIN]
+
+<03-82>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Tiens donc, il n'y a pas que t[LIGNE]
+petit singe aussi[LIGNE]
+est devenu pro ?[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+        Q-quoi ?![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Michael ![LIGNE]
+Superbe Rose Dancer !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Tacle d'Ishizaki ![LIGNE]
+[PAUSE:1E][PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Oooooh ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon est[LIGNE]
+relâché !![LIGNE]
+[ATTENTE][PORTRAIT:03]M-moi ![LIGNE]
+Battu par un vulgaire singe ![LIGNE]
+[FIN]
+
+<03-83>
+[PORTRAIT:04][LIGNE]
+Je ne me laisserai pas battr[LIGNE]
+[FIN]
+
+<03-84>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Tsubasa, je ne pensais pas q[LIGNE]
+retrouverait si vite sur le t[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Moi non plus, Stratto[LIGNE]
+[FIN]
+
+<03-85>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+Pas le choix, je dois tenter [LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ! Mauricio !![LIGNE]
+Frappe !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Plongeon du gardien ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C-capté ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+            M-mince ![LIGNE]
+[FIN]
+
+<03-86>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Cette fois, je marque ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ! Mauricio !![LIGNE]
+Frappe !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien réagit ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il dégage des poings de just[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+Ce ballon…[LIGNE]
+n'avait presque aucun effet[LIGNE]
+[PAUSE:90][PORTRAIT:03]Je n'ai jamais vu une trajec[LIGNE]
+pareille…[LIGNE]
+[FIN]
+
+<03-87>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+      Je t'en prie, rentre ![LIGNE]
+[PAUSE:3C][ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mauricio[LIGNE]
+arme sa frappe ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est parti ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Plongeon horizontal du gardi[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est dedans ![LIGNE]
+BUUUUUT !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le tir de Mauricio[LIGNE]
+transperce le but[LIGNE]
+du Bayern !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Ouais, j'ai réussi !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Bravo Mauricio, c'était g[LIGNE]
+[ATTENTE][PORTRAIT:04]      Héhéhé !![LIGNE]
+      C'est grâce à vous tous,[LIGNE]
+      les gars !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Il a appris à bien parler, [LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+      Hahaha[LIGNE]
+[FIN]
+
+<03-88>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+      A nous deux, Diaz[LIGNE]
+[ATTENTE][PORTRAIT:03][LIGNE]
+      La ferme, dégage ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ! Diaz[LIGNE]
+fait la passe[LIGNE]
+à Pascal !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Pascal !![LIGNE]
+Remise immédiate ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+Voici mon nouveau tir spécial[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Diaz !![LIGNE]
+Contrôle de la poit…[LIGNE]
+Q-quoi !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Qu'est-ce que c'est ?[LIGNE]
+Incroyable !!![LIGNE]
+[PAUSE:50][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est le Cyclone ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il balaye le gardien ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]BUUUUUT !![LIGNE]
+Il transperce les filets ![LIGNE]
+[PAUSE:3C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le Cyclone de Diaz[LIGNE]
+transperce le but[LIGNE]
+de Sao Paulo[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Quoi ?![LIGNE]
+[ATTENTE][PORTRAIT:03]Bien joué, Diaz.[LIGNE]
+Mais je ne peux pas perdre n[LIGNE]
+[ATTENTE][PORTRAIT:03]Je dois remporter ce tourno[LIGNE]
+et ensuite…[LIGNE]
+[FIN]
+
+<03-89>
+[PAUSE:01][VITESSE:00][PORTRAIT:03][LIGNE]
+Quoi qu'il arrive, je dois tent[LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Nitta !![LIGNE]
+Frappe !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le gardien plonge !![LIGNE]
+Mais trop court !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Cependant, le ballon[LIGNE]
+heurte le poteau ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon explose ![LIGNE]
+Quelle puissance incroyable ![LIGNE]
+[FIN]
+
+<03-90>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Trop naïf ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Van Berg !![LIGNE]
+Profite d'une faille pour tacl[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Mince ![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oooooh !![LIGNE]
+Tsubasa se fait chiper le ball[LIGNE]
+[FIN]
+
+<03-91>
+[PAUSE:01][VITESSE:00][PORTRAIT:03]Tch, j'aurais voulu montrer l[LIGNE]
+de mon entraînement au Mexi[LIGNE]
+[FIN]
+
+<03-92>
+[VITESSE:00][PORTRAIT_FEN:0112][PAUSE:01]<JOUEUR_1>[LIGNE]
+esquive ![LIGNE]
+[FIN]
+
+<03-93>
+[PORTRAIT_FEN:0110][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+esquive tout en perdant[LIGNE]
+l'équilibre ![LIGNE]
+[FIN]
+
+<03-94>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Oooooh[LIGNE]
+[FIN]
+
+<03-95>
+[PORTRAIT_FEN:0110][PAUSE:01][VITESSE:00]Le ballon est relâché ![LIGNE]
+[FIN]
+
+<03-96>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+récupère <MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-97>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+commet une faute ![LIGNE]
+[FIN]
+
+<03-98>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+est envoyé valser ![LIGNE]
+[FIN]
+
+<03-99>
+[PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]Mais[LIGNE]
+<JOUEUR_1>[LIGNE]
+perd de sa puissance ![LIGNE]
+[FIN]
+
+<03-100>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+est envoyé valser ![LIGNE]
+[FIN]
+
+<03-101>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+récupère <MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-102>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Mais[LIGNE]
+la passe de <JOUEUR_1>[LIGNE]
+perd de sa puissance ![LIGNE]
+[LIGNE]
+[FIN]
+
+<03-103>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]Mais trop court ![LIGNE]
+[FIN]
+
+<03-104>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Le ballon touche <JOUEUR_3>[LIGNE]
+et perd de sa puissance ![LIGNE]
+[FIN]
+
+<03-105>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+intercepte le ballon ![LIGNE]
+[FIN]
+
+<03-106>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+contre le ballon ![LIGNE]
+[FIN]
+
+<03-107>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Mais[LIGNE]
+le tir de <JOUEUR_1>[LIGNE]
+perd de sa puissance ![LIGNE]
+[LIGNE]
+[FIN]
+
+<03-108>
+[PORTRAIT_FEN:0110][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+fonce sur lui ![LIGNE]
+[FIN]
+
+<03-109>
+[PORTRAIT_FEN:0110][PAUSE:01][VITESSE:00]Mais[LIGNE]
+le ballon perd[LIGNE]
+de sa puissance ![LIGNE]
+[FIN]
+
+<03-110>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00][LIGNE]
+Le mur ne peut pas arrêter l[LIGNE]
+[FIN]
+
+<03-111>
+[PORTRAIT_FEN:0110][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+contrôle ![LIGNE]
+[FIN]
+
+<03-112>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]<JOUEUR_3>[LIGNE]
+dégage le ballon ![LIGNE]
+[FIN]
+
+<03-113>  ; BRUT (branchements)
+[CHOIX]けセぢフぢ[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+パス！[LIGNE]
+[FIN]
+
+<03-114>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+laisse passer ![LIGNE]
+[FIN]
+
+<03-115>
+[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_ADV>[LIGNE]
+se tient prêt ![LIGNE]
+[FIN]
+
+<03-116>  ; BRUT (branchements)
+[CHOIX]しGぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+ボールをとった！[LIGNE]
+[FIN]
+
+<03-117>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+est envoyé valser ![LIGNE]
+[FIN]
+
+<03-118>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+ne peut pas l'arrêter ![LIGNE]
+[FIN]
+
+<03-119>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon touche <JOUEUR_ADV>[LIGNE]
+et perd de sa puissance ![LIGNE]
+[FIN]
+
+<03-120>  ; BRUT (branchements)
+[CHOIX]し<JOUEUR_3>ぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+とめた～！！[LIGNE]
+[FIN]
+
+<03-121>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+plonge de toutes ses forces[LIGNE]
+[FIN]
+
+<03-122>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]C'est dedans ! BUUUUT !![LIGNE]
+[FIN]
+
+<03-123>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ! Il transperce les filets [LIGNE]
+[FIN]
+
+<03-124>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh, le ballon heurte le poteau[LIGNE]
+[FIN]
+
+<03-125>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3> intervient en cou[LIGNE]
+[FIN]
+
+<03-126>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Contré ![LIGNE]
+[FIN]
+
+<03-127>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+pousse aussitôt le ballon au [LIGNE]
+[FIN]
+
+<03-128>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<MOT_BALLON> explose !![LIGNE]
+[ATTENTE][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Q-quelle puissance phénomén[LIGNE]
+[FIN]
+
+<03-129>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il dévie le ballon de justesse[LIGNE]
+[FIN]
+
+<03-130>  ; BRUT (branchements)
+[CHOIX]しまで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]パンチング！[LIGNE]
+[FIN]
+
+<03-131>  ; BRUT (branchements)
+[CHOIX]し1で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]とめた～～！[LIGNE]
+[FIN]
+
+<03-132>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh !?[LIGNE]
+Il pousse le gardien et le ball[LIGNE]
+au fond des filets !![LIGNE]
+[FIN]
+
+<03-133>  ; BRUT (branchements)
+[CHOIX]しンで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]はじいた！[LIGNE]
+[FIN]
+
+<03-134>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ![LIGNE]
+<JOUEUR_ADV> n'a pas encore re[LIGNE]
+[FIN]
+
+<03-135>  ; BRUT (branchements)
+[CHOIX]こ□でぼでぱで[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]しかし[LIGNE]
+いっぽおよばず！[LIGNE]
+[FIN]
+
+<03-136>  ; BRUT (branchements)
+[CHOIX]しプで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+はじいた！[LIGNE]
+[FIN]
+
+<03-137>  ; BRUT (branchements)
+[CHOIX]し<EQUIPE_2>で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+<MOT_BALLON>をおさえた！[LIGNE]
+[FIN]
+
+<03-138>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+est trop court !![LIGNE]
+[FIN]
+
+<03-139>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+l'empêche de tirer ![LIGNE]
+[FIN]
+
+<03-140>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3> remporte le duel ![LIGNE]
+[FIN]
+
+<03-141>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+dégage <MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-142>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+<TECH_ATT_2> ![LIGNE]
+[FIN]
+
+<03-143>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+<TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-144>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+<TECH_DEF_2> ![LIGNE]
+[FIN]
+
+<03-145>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+<TECH_DEF> ![LIGNE]
+[FIN]
+
+<03-146>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+fonce sur lui ![LIGNE]
+[FIN]
+
+<03-147>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+tente d'intercepter ![LIGNE]
+[FIN]
+
+<03-148>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Q-qu'est-ce que c'est !?[LIGNE]
+[FIN]
+
+<03-149>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+Miraculeux tir en contre !![LIGNE]
+[FIN]
+
+<03-150>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Maintenant ![LIGNE]
+[FIN]
+
+<03-151>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Ne me sous-estime [LIGNE]
+[FIN]
+
+<03-152>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Petit insolent ![LIGNE]
+[FIN]
+
+<03-153>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1> et[LIGNE]
+<JOUEUR_3> se disputent[LIGNE]
+<MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-154>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+sort de son but ![LIGNE]
+[FIN]
+
+<03-155>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mais trop court ![LIGNE]
+[FIN]
+
+<03-156>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Grr ![LIGNE]
+[FIN]
+
+<03-157>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+Le dégagement du tranchant[LIGNE]
+de <JOUEUR_ADV> !![LIGNE]
+[FIN]
+
+<03-158>
+[PORTRAIT_FEN:0112][PAUSE:01][VITESSE:00]Erreur !![LIGNE]
+Veuillez appeler un responsa[LIGNE]
+[FIN]
+
+<03-159>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+envoie valser <JOUEUR_1>[LIGNE]
+et récupère[LIGNE]
+<MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-160>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+fait une passe ![LIGNE]
+[FIN]
+
+<03-161>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+passe de justesse ![LIGNE]
+[FIN]
+
+<03-162>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+passe !![LIGNE]
+<JOUEUR_3>[LIGNE]
+est envoyé valser ![LIGNE]
+[FIN]
+
+<03-163>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+fait une passe !![LIGNE]
+<JOUEUR_3>[LIGNE]
+est envoyé valser ![LIGNE]
+[FIN]
+
+<03-164>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+saute ![LIGNE]
+<JOUEUR_3> aussi[LIGNE]
+saute ![LIGNE]
+[FIN]
+
+<03-165>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+fonce vers le ballon ![LIGNE]
+[FIN]
+
+<03-166>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_3>[LIGNE]
+saute ![LIGNE]
+[FIN]
+
+<03-167>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<TECH_ATT>[LIGNE]
+de <JOUEUR_1> et ses équipie[LIGNE]
+[FIN]
+
+<03-168>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<TECH_ATT>[LIGNE]
+de <JOUEUR_1> et[LIGNE]
+<JOUEUR_2> ![LIGNE]
+[FIN]
+
+<03-169>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+remise !![LIGNE]
+[FIN]
+
+<03-170>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+réceptionne la passe ![LIGNE]
+[FIN]
+
+<03-171>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le tireur est[LIGNE]
+<JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-172>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+lance <TECH_ATT_2> ![LIGNE]
+[FIN]
+
+<03-173>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+se place sur <MOT_BALLON>[LIGNE]
+en hauteur !![LIGNE]
+[FIN]
+
+<03-174>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+se place sur <MOT_BALLON>[LIGNE]
+à ras de terre ![LIGNE]
+[FIN]
+
+<03-175>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+reprend ce ballon[LIGNE]
+relâché !![LIGNE]
+[FIN]
+
+<03-176>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Penalty[LIGNE]
+de <JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-177>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+tire directement ![LIGNE]
+[FIN]
+
+<03-178>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+passe depuis le corner ![LIGNE]
+[FIN]
+
+<03-179>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Penalty pour[LIGNE]
+<JOUEUR_1>[LIGNE]
+de <EQUIPE> ![LIGNE]
+[FIN]
+
+<03-180>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oooooh ![LIGNE]
+Jeu combiné entre[LIGNE]
+<JOUEUR_1> et[LIGNE]
+<JOUEUR_2> ![LIGNE]
+[FIN]
+
+<03-181>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+<TECH_ATT>[LIGNE]
+de <JOUEUR_1> et ses équipie[LIGNE]
+[FIN]
+
+<03-182>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+marque <JOUEUR_1>[LIGNE]
+à la culotte !![LIGNE]
+[FIN]
+
+<03-183>
+[RIEN][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<TECH_ATT>[LIGNE]
+de <JOUEUR_1> ![LIGNE]
+Transperce <MOT_BUT>[LIGNE]
+de <EQUIPE_ADV> ![LIGNE]
+[FIN]
+
+<03-184>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Touche pour[LIGNE]
+<JOUEUR_1> !![LIGNE]
+[FIN]
+
+<03-185>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV> fonce[LIGNE]
+sur <JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-186>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+laisse passer le ballon ![LIGNE]
+[FIN]
+
+<03-187>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+fonce sur lui !![LIGNE]
+[FIN]
+
+<03-188>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Dégagement aux six mètres[LIGNE]
+de <JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-189>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+sauve son but ![LIGNE]
+[FIN]
+
+<03-190>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+est pris à contre-pied ![LIGNE]
+[FIN]
+
+<03-191>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+dégage des poings ![LIGNE]
+Mais trop court ![LIGNE]
+[FIN]
+
+<03-192>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>[LIGNE]
+passe !![LIGNE]
+[FIN]
+
+<03-193>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<MOT_BALLON> franchit[LIGNE]
+la ligne !![LIGNE]
+[FIN]
+
+<03-194>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mais <MOT_BALLON> est trop cou[LIGNE]
+[FIN]
+
+<03-195>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Personne ne peut[LIGNE]
+rattraper <MOT_BALLON> !![LIGNE]
+[FIN]
+
+<03-196>  ; BRUT (branchements)
+[CHOIX]　ギべグべ[RIEN]べ[FIN]
+
+<03-197>  ; BRUT (branchements)
+[CHOIX]　[PORTRAIT:B2][PORTRAIT_FEN:B20C]ぼ[FIN]
+
+<03-198>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon heurte le mur[LIGNE]
+et perd de sa puissance ![LIGNE]
+[FIN]
+
+<03-199>  ; BRUT (branchements)
+[CHOIX]いカぼタぼ[CHOIX]うハぼヒぼレぼ”ぼ[CHOIX]うハぼ゜ぼばぼブぼ[FIN]
+
+<03-200>  ; BRUT (branchements)
+[CHOIX]え[CHOIX]ぼまガ・ガメガ{80}ガばガ<JOUEUR_2>ガ[FENETRE_8:B4]やギトギNギブギ[PORTRAIT:B5]しグ[PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1>のリードで[LIGNE]
+こうはんせんを　むかえます！[LIGNE]
+[FIN]
+
+<03-201>  ; BRUT (branchements)
+[CHOIX]かチグッグIグだグパグ<～>グ[PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
+キックオフから[LIGNE]
+しあいかいしです[LIGNE]
+[FIN]
+
+<03-202>
+[PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]Oooooh ![LIGNE]
+Coup de sifflet de l'arbitre ![LIGNE]
+[FIN]
+
+<03-203>
+[PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Après tirage au sort,[LIGNE]
+l'engagement est pour[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-204>
+[PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup franc[LIGNE]
+accordé à[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-205>  ; BRUT (branchements)
+[CHOIX]あラゲリゲ．ゲRゲ[FIN]
+
+<03-206>
+[PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Nous passons désormais[LIGNE]
+à la mort subite[LIGNE]
+[FIN]
+
+<03-207>
+[PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Oh ! <MOT_BALLON> heurte[LIGNE]
+la barre transversale[LIGNE]
+et rebondit ![LIGNE]
+[FIN]
+
+<03-208>
+[PORTRAIT:04][VITESSE:00][PAUSE:01]          Montez tous ![LIGNE]
+          Attaque en avalanche [LIGNE]
+[PAUSE:60][EFFACER:FF]
+[FIN]
+
+<03-209>
+[PORTRAIT:04][VITESSE:00][PAUSE:01]          En avant tout le mond[LIGNE]
+          Contre-attaque éclai[LIGNE]
+[FIN]
+
+<03-210>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+    Je prendrai ma revanche, [LIGNE]
+[FIN]
+
+<03-211>
+[EFFACER:00]
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oooooh ![LIGNE]
+Nous entrons dans[LIGNE]
+le temps additionnel ![LIGNE]
+[FIN]
+
+<03-212>
+[PORTRAIT_FEN:0114][VITESSE:00][PAUSE:01]<TECH_ATT>[LIGNE]
+de <JOUEUR_1>[LIGNE]
+transperce <MOT_BUT>[LIGNE]
+de <EQUIPE_ADV> ![LIGNE]
+[FIN]
+
+<03-213>
+[RIEN][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<TECH_ATT>[LIGNE]
+de <JOUEUR_1> !![LIGNE]
+Transperce <MOT_BUT>[LIGNE]
+de <EQUIPE_ADV> !![LIGNE]
+[FIN]
+
+<03-214>
+[PORTRAIT_FEN:0114][VITESSE:00][PAUSE:01]Oh ! <MOT_BUT>[LIGNE]
+de <EQUIPE_ADV> est déchiré[LIGNE]
+par <TECH_ATT>[LIGNE]
+de <JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-215>
+[PORTRAIT_FEN:0119][VITESSE:00][PAUSE:01]Incroyable, <JOUEUR_1> !![LIGNE]
+Il transperce <MOT_BUT>[LIGNE]
+de <EQUIPE_ADV> avec[LIGNE]
+<TECH_ATT> !![LIGNE]
+[FIN]
+
+<03-216>
+[PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]<MOT_BUT> de <EQUIPE_ADV>[LIGNE]
+est grand ouvert ![LIGNE]
+[FIN]
+
+<03-217>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Quoi !![LIGNE]
+[FIN]
+
+<03-218>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Tiens ??[LIGNE]
+[FIN]
+
+<03-219>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Hein ?[LIGNE]
+[FIN]
+
+<03-220>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          M-mince<MOT_TAI> ![LIGNE]
+[FIN]
+
+<03-221>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          Ouhlà !?[LIGNE]
+[FIN]
+
+<03-222>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          M-mince ![LIGNE]
+[FIN]
+
+<03-223>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+        Pas mal du tout ![LIGNE]
+[FIN]
+
+<03-224>
+[PORTRAIT:04][PAUSE:01][VITESSE:00][LIGNE]
+          P-pas mal ![LIGNE]
+[FIN]
+
+<03-225>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                …[LIGNE]
+[FIN]
+
+<03-226>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Argh ![LIGNE]
+[FIN]
+
+<03-227>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Tiens ?[LIGNE]
+[FIN]
+
+<03-228>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Tch ![LIGNE]
+[FIN]
+
+<03-229>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Hein ??[LIGNE]
+[FIN]
+
+<03-230>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Oh ![LIGNE]
+[FIN]
+
+<03-231>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            P-pas possible…[LIGNE]
+[FIN]
+
+<03-232>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Grr ![LIGNE]
+[FIN]
+
+<03-233>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                OH ![LIGNE]
+[FIN]
+
+<03-234>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Grr ![LIGNE]
+[FIN]
+
+<03-235>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+      En garde, <JOUEUR_E6> ![LIGNE]
+[FIN]
+
+<03-236>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          C'est parti, [LIGNE]
+[FIN]
+
+<03-237>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              A moi ![LIGNE]
+[FIN]
+
+<03-238>
+[PORTRAIT:04][VITESSE:00][PAUSE:01]        Pas question de me lais[LIGNE]
+        passer deux fois ![LIGNE]
+[FIN]
+
+<03-239>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Arrêté ![LIGNE]
+[FIN]
+
+<03-240>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Allez !![LIGNE]
+[FIN]
+
+<03-241>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Les frères Tachibana[LIGNE]
+s'envolent avec le Skylab !![LIGNE]
+[FIN]
+
+<03-242>
+[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le voilà ![LIGNE]
+<TECH_DEF> !![LIGNE]
+[FIN]
+
+<03-243>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          A toi, Kazuo ![LIGNE]
+[FIN]
+
+<03-244>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Grand frère ![LIGNE]
+[FIN]
+
+<03-245>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Kazuo ![LIGNE]
+[FIN]
+
+<03-246>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+        Razor Tackle ![LIGNE]
+[FIN]
+
+<03-247>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+      Je vais te balayer[LIGNE]
+[FIN]
+
+<03-248>
+[PORTRAIT:04][VITESSE:00][PAUSE:01]      Arrête de faire le malin[LIGNE]
+      plus longtemps ![LIGNE]
+[FIN]
+
+<03-249>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Tu ne passeras pas ![LIGNE]
+[FIN]
+
+<03-250>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          A nous deux, Riberi ![LIGNE]
+[FIN]
+
+<03-251>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+              Ouais ![LIGNE]
+[FIN]
+
+<03-252>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          Maintenant, Jacinto ![LIGNE]
+[FIN]
+
+<03-253>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Plein de cran ![LIGNE]
+[FIN]
+
+<03-254>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Donne-moi ça ![LIGNE]
+[FIN]
+
+<03-255>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            C'est à moi ![LIGNE]
+[FIN]
+
+<03-256>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+      Dieu, donne-moi la force [LIGNE]
+[FIN]
+
+<03-257>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Je vais te montrer ![LIGNE]
+[FIN]
+
+<03-258>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+          Triangle ![LIGNE]
+[FIN]
+
+<03-259>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Attack ![LIGNE]
+[FIN]
+
+<03-260>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            A moi !![LIGNE]
+[FIN]
+
+<03-261>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Dégage ![LIGNE]
+[FIN]
+
+<03-262>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+            Uoryaa ![LIGNE]
+[FIN]
+
+<03-263>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+      Je vais te balayer[LIGNE]
+[FIN]
+
+<03-264>
+[PORTRAIT:04][VITESSE:00][PAUSE:01][LIGNE]
+                Je passe ![LIGNE]
+[FIN]
+
+<03-265>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]    Dégage ![LIGNE]
+    Ne me touche pas mainten[LIGNE]
+[FIN]
+
+<03-266>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Ecartez-vous ![LIGNE]
+[FIN]
+
+<03-267>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Voici ![LIGNE]
+[FIN]
+
+<03-268>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Hors de mon chemin ![LIGNE]
+[FIN]
+
+<03-269>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              C'est parti ![LIGNE]
+[FIN]
+
+<03-270>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Trop naïf ! Regarde ça ![LIGNE]
+[FIN]
+
+<03-271>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Je vais te montrer ![LIGNE]
+[FIN]
+
+<03-272>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Dégage ! Tu gênes ![LIGNE]
+[FIN]
+
+<03-273>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          C'est parti, [LIGNE]
+[FIN]
+
+<03-274>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Peux-tu m'arrêter ?![LIGNE]
+[FIN]
+
+<03-275>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+                Je passe ![LIGNE]
+[FIN]
+
+<03-276>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            C'est parti ![LIGNE]
+[FIN]
+
+<03-277>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            En garde ![LIGNE]
+[FIN]
+
+<03-278>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Tu ne passeras pas ![LIGNE]
+[FIN]
+
+<03-279>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Je ne te laisserai pas [LIGNE]
+[FIN]
+
+<03-280>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Tu ne passeras pas par[LIGNE]
+[FIN]
+
+<03-281>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Tu ne passeras pas[LIGNE]
+[FIN]
+
+<03-282>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Vous ne passerez pas [LIGNE]
+[FIN]
+
+<03-283>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+                Je le prends ![LIGNE]
+[FIN]
+
+<03-284>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Merdre !![LIGNE]
+[FIN]
+
+<03-285>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+                Grr ![LIGNE]
+[FIN]
+
+<03-286>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Drive Pass ![LIGNE]
+[FIN]
+
+<03-287>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Razor Pass ![LIGNE]
+[FIN]
+
+<03-288>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Rainbow Pass ![LIGNE]
+[FIN]
+
+<03-289>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Allez !! <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-290>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    C'est le moment de marque[LIGNE]
+[FIN]
+
+<03-291>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+  Prends ça ! <TECH_ATT> !![LIGNE]
+[FIN]
+
+<03-292>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]Prends ça, <EQUIPE_ADV> ![LIGNE]
+Voici mon <TECH_ATT> !![LIGNE]
+[FIN]
+
+<03-293>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              C'est parti ![LIGNE]
+[FIN]
+
+<03-294>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        A toi, Hyuga ![LIGNE]
+[FIN]
+
+<03-295>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Tsubasa !![LIGNE]
+[FIN]
+
+<03-296>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]L-le voilà ![LIGNE]
+Le Twin Shot <TECH_ATT>[LIGNE]
+de <JOUEUR_1> et Hyuga !![LIGNE]
+[LIGNE]
+[FIN]
+
+<03-297>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]  Il est temps de montrer[LIGNE]
+  notre vraie force[LIGNE]
+[FIN]
+
+<03-298>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        Frappe comme la foudre[LIGNE]
+        Uoooooh ![LIGNE]
+[FIN]
+
+<03-299>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    En avant, <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-300>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    C'est parti, <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-301>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Rugis, <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-302>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Fire !![LIGNE]
+[FIN]
+
+<03-303>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Neo Fire !![LIGNE]
+[FIN]
+
+<03-304>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Rose Buster ![LIGNE]
+[FIN]
+
+<03-305>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-306>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Tsubasa ![LIGNE]
+[FIN]
+
+<03-307>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Bien ![LIGNE]
+[FIN]
+
+<03-308>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]    A moi !![LIGNE]
+    <TECH_ATT> !![LIGNE]
+[FIN]
+
+<03-309>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        Maintenant ![LIGNE]
+        Moon Slider ![LIGNE]
+[FIN]
+
+<03-310>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]    Je vous offre le bonheur [LIGNE]
+    Rose Smash !![LIGNE]
+[FIN]
+
+<03-311>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Goûte à ma puissance ![LIGNE]
+[FIN]
+
+<03-312>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            O Dieu !![LIGNE]
+[FIN]
+
+<03-313>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Voici ! <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-314>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Je l'ai ! <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-315>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]<JOUEUR_3>[LIGNE]
+déploie son[LIGNE]
+<TECH_DEF>[LIGNE]
+avec cran !![LIGNE]
+[FIN]
+
+<03-316>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        Rugis !![LIGNE]
+        Voici le Cyclone[LIGNE]
+        parfait !![LIGNE]
+[FIN]
+
+<03-317>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Compte sur moi[LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              Allez !![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+              <MOT_TAI> ![LIGNE]
+[FIN]
+
+<03-318>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          A toi, Misaki ![LIGNE]
+[ATTENTE][PORTRAIT:04][LIGNE]
+                Ouais ![LIGNE]
+[FIN]
+
+<03-319>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Voici ![LIGNE]
+[FIN]
+
+<03-320>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Je marque ![LIGNE]
+[FIN]
+
+<03-321>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Le duo de la Toho,[LIGNE]
+Hyuga et Sawada ![LIGNE]
+Ils foncent comme[LIGNE]
+l'éclair ![LIGNE]
+[FIN]
+
+<03-322>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0119]L-le voilà ![LIGNE]
+Leur jeu combiné parfait[LIGNE]
+transperce la défense[LIGNE]
+de <EQUIPE_ADV> ![LIGNE]
+[FIN]
+
+<03-323>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        Prends ça ![LIGNE]
+        Ma Power Defense ![LIGNE]
+[FIN]
+
+<03-324>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Le voilà ![LIGNE]
+<TECH_ATT>[LIGNE]
+de Jito et des[LIGNE]
+frères Tachibana ![LIGNE]
+[FIN]
+
+<03-325>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Oh ![LIGNE]
+Les frères Lee[LIGNE]
+lancent <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-326>  ; BRUT (branchements)
+[CHOIX]す2バトバ[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]でた！[LIGNE]
+わかしまづくんのひぎ[LIGNE]
+さんかくとび！[LIGNE]
+[FIN]
+
+<03-327>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]La voilà ![LIGNE]
+La technique secrète de Ger[LIGNE]
+Dark Illusion[LIGNE]
+[FIN]
+
+<03-328>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Technique secrète de Lu :[LIGNE]
+Raizankyaku ![LIGNE]
+3000 ans d'histoire chinoise[LIGNE]
+explosent ![LIGNE]
+[FIN]
+
+<03-329>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Oooooh ![LIGNE]
+Voici le bras droit d'or[LIGNE]
+d'Hernandez ![LIGNE]
+[FIN]
+
+<03-330>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Technique secrète de Bamor[LIGNE]
+Big Hand Catch ![LIGNE]
+Va-t-il stopper le tir !?[LIGNE]
+[FIN]
+
+<03-331>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Le voilà ![LIGNE]
+Le Miracle Wall[LIGNE]
+de Schumacher ![LIGNE]
+Un miracle se produit ![LIGNE]
+[FIN]
+
+<03-332>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      Kyaaaaaaaa !![LIGNE]
+[FIN]
+
+<03-333>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    Merde ! Arrête-le à temps[LIGNE]
+[FIN]
+
+<03-334>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Gwaaaa !![LIGNE]
+[FIN]
+
+<03-335>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Neo Fire !![LIGNE]
+[FIN]
+
+<03-336>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]    En avant, Kazuo ![LIGNE]
+    Notre technique aérienne [LIGNE]
+[FIN]
+
+<03-337>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Quelle vitesse ![LIGNE]
+Pierre et Napoléon[LIGNE]
+lancent une attaque éclair :[LIGNE]
+Super Eiffel ![LIGNE]
+[FIN]
+
+<03-338>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Eiffel Winder[LIGNE]
+de Pierre et Napoléon ![LIGNE]
+Ils filent comme[LIGNE]
+le vent ![LIGNE]
+[FIN]
+
+<03-339>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]    Je n'abandonnerai pas ![LIGNE]
+    Il n'existe aucun gardien[LIGNE]
+    invincible en ce monde ![LIGNE]
+[FIN]
+
+<03-340>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]<JOUEUR_1>[LIGNE]
+tire ![LIGNE]
+[FIN]
+
+<03-341>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]<JOUEUR_1> est balayé ![LIGNE]
+Le ballon est relâché ![LIGNE]
+[FIN]
+
+<03-342>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]<TECH_ATT>[LIGNE]
+de <JOUEUR_1> ![LIGNE]
+[FIN]
+
+<03-343>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]<JOUEUR_1>[LIGNE]
+<TECH_ATT_2> !![LIGNE]
+[FIN]
+
+<03-344>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      <TECH_DEF> ![LIGNE]
+[FIN]
+
+<03-345>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+      <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-346>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Tu es prêt, grand frèr[LIGNE]
+[FIN]
+
+<03-347>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        C'est parti !![LIGNE]
+        <TECH_ATT> !![LIGNE]
+[FIN]
+
+<03-348>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Je marque avec ça !![LIGNE]
+[FIN]
+
+<03-349>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        C'est parti ![LIGNE]
+        <TECH_ATT> ![LIGNE]
+[FIN]
+
+<03-350>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        Bien !![LIGNE]
+[FIN]
+
+<03-351>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]        Je suis le prodige[LIGNE]
+        Juan Diaz ![LIGNE]
+[FIN]
+
+<03-352>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+    A toi, Coimbra !![LIGNE]
+[FIN]
+
+<03-353>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        On marque, Carlos !![LIGNE]
+[FIN]
+
+<03-354>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0110]Penalty[LIGNE]
+accordé à[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-355>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0110]Touche pour[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-356>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0110]Corner pour[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-357>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]Six mètres pour[LIGNE]
+<EQUIPE> ![LIGNE]
+[FIN]
+
+<03-358>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]Mais[LIGNE]
+<JOUEUR_1> intercepte !![LIGNE]
+[FIN]
+
+<03-359>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Tsubasa !![LIGNE]
+[FIN]
+
+<03-360>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Misaki !![LIGNE]
+[FIN]
+
+<03-361>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Hyuga !![LIGNE]
+[FIN]
+
+<03-362>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+              Takeshi ![LIGNE]
+[FIN]
+
+<03-363>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Pierre ![LIGNE]
+[FIN]
+
+<03-364>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+          Napoléon ![LIGNE]
+[FIN]
+
+<03-365>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0110]<JOUEUR_1>[LIGNE]
+centre ![LIGNE]
+[FIN]
+
+<03-366>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        <JOUEUR_1> !![LIGNE]
+[FIN]
+
+<03-367>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+        <JOUEUR_2> !![LIGNE]
+[FIN]
+
+<03-368>  ; BRUT (branchements)
+[CHOIX]お<JOUEUR_E7>ボ<MOT_BALLON>ぱこぷ<MOT_TAI>ぷザぺホぽとパ[PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C20]またか・・・[LIGNE]
+[PORTRAIT_FEN:3C21]キャプつば　に　とうじょうして[LIGNE]
+はや　5ねん・・・[LIGNE]
+[PORTRAIT_FEN:3C20]おもいおこせば　わたくしの[LIGNE]
+アナウンサーじんせいは[LIGNE]
+[PORTRAIT_FEN:3C21]ボタンおさないぞ　こうげき　との[LIGNE]
+たたかいでした[LIGNE]
+[PORTRAIT_FEN:3C27]ときには　ねむり・・・[LIGNE]
+[PORTRAIT_FEN:3C2C]ときには　いかり・・・[LIGNE]
+[PORTRAIT_FEN:3C21]そんな　おもいを[LIGNE]
+この　うたに　たくします！[LIGNE]
+[PORTRAIT_FEN:3C2B][PALETTE:00]きいてください！[LIGNE]
+なみだのチャーリー　[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C0A][VITESSE:0A]　ボ～～タ～ン～～[LIGNE]
+　　　　おし～てよ～～～[LIGNE]
+[PORTRAIT_FEN:3C0A]　いますぐ～～～[LIGNE]
+　　　　あな～～た～～～～[LIGNE]
+[SAUT:AFC8]
+
+<03-369>
+[PAUSE:01][VITESSE:00][PORTRAIT:04]          Grr !![LIGNE]
+          Pas assez d'énergie ![LIGNE]
+[FIN]
+
+<03-370>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Il m'a passé ?![LIGNE]
+[FIN]
+
+<03-371>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Oh, tiens ![LIGNE]
+[FIN]
+
+<03-372>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            M-mais pourquoi ?![LIGNE]
+[FIN]
+
+<03-373>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Oh Jesus ![LIGNE]
+[FIN]
+
+<03-374>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+            Oh my God ![LIGNE]
+[FIN]
+
+<03-375>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Aïe ![LIGNE]
+[FIN]
+
+<03-376>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+I-il me l'a pris ![LIGNE]
+[FIN]
+
+<03-377>
+[PAUSE:01][VITESSE:00][PORTRAIT:04][LIGNE]
+Mince ![LIGNE]
+[FIN]
+
+<03-378>
+[EFFACER:FF]
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Oh ?![LIGNE]
+Shadow Shield[LIGNE]
+de Ramcane !![LIGNE]
+[FIN]
+
+<03-379>
+[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]Oooooh[LIGNE]
+Face-à-face avec[LIGNE]
+le gardien ![LIGNE]
+[FIN]
+
+<03-380>  ; BRUT (branchements)
+[CHOIX]さチプトプヌプハプ[SAUT:E7C7]
+
+<03-381>  ; BRUT (branchements)
+[CHOIX]さチプトプヌプハプ[SAUT:E7C7]

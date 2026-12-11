@@ -108,9 +108,11 @@ def verifier(num, corriger=False, coupe=False):
     p = S.chemin('scripts', 'script%s_fr.txt' % num)
     fr = S.lire_fr(p)
     ok_ch = set(W) | {'\n'}
-    pb = []; res = {}
+    pb = []; res = {}; jpo = []
     for k in sorted(jp):
         if k not in fr: pb.append('%s-%02d : entrée absente' % k); continue
+        if re.sub(r'\s', '', fr[k]) == re.sub(r'\s', '', jp[k]):        # resté en japonais : normal, pas vérifié
+            jpo.append('%s-%02d' % k); res[k] = fr[k]; continue
         t = nettoyer(fr[k]) if corriger else fr[k]
         cj = CODE.findall(jp[k]); cf = CODE.findall(t)
         if cj != cf and corriger:
@@ -128,10 +130,11 @@ def verifier(num, corriger=False, coupe=False):
         res[k] = t
     for k in sorted(set(fr) - set(jp)): pb.append('%s-%02d : entrée en trop' % k)
     if corriger:
-        out = ['; Script %s - français (vérifié/corrigé par outils\\script\\verifier.py)' % num]
-        for k in sorted(res): out += ['', '<%s-%02d>' % k, res[k]]
+        brut = set(int(m) for m in re.findall(r'^<%s-(\d+)>.*BRUT' % num, open(S.chemin('scripts', 'script%s_jp.txt' % num), encoding='utf-8').read(), re.M))
+        out = ['; Script %s - français (vérifié/corrigé par outils\\script\\verifier.py). Toutes les entrées ; non traduite = japonais.' % num]
+        for k in sorted(res): out += ['', '<%s-%02d>%s' % (k[0], k[1], '  ; BRUT (branchements)' if k[1] in brut else ''), res[k]]
         open(p, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    print('script %s : %d entrées, %d problème(s)' % (num, len(fr), len(pb)))
+    print('script %s : %d entrées, %d en japonais (non traduites), %d problème(s)' % (num, len(fr), len(jpo), len(pb)))
     for x in pb: print('  ' + x)
     return pb
 
