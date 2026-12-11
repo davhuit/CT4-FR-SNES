@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Scripts 01 à 03 en français provisoire, noms relogés, fichiers complets, saisie du nom corrigée** (`HASHGIT`)
+**Scripts 01 à 03 en français provisoire, noms relogés, fichiers complets, saisie du nom corrigée** (`47df888`)
 
 - Scripts 02 et 03 en français **provisoire** : traduction automatique fournie par Hiei-, réinsérée avec les lignes trop longues coupées net. Les 535 entrées sans branchement des trois scripts sont maintenant en français. (Hiei- ; Claude)
 - Script 01, entrées 01-00 à 01-16 : texte de l'ancienne traduction manuelle de Hiei-, remis avec exactement les codes de l'extraction japonaise. (Hiei- ; Claude)
