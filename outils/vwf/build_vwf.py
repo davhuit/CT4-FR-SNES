@@ -133,6 +133,13 @@ for base in (0xA486, 0xA4B5):                    # 10 entrées (rangée, colonne
         e = base + r*4
         rom[e] = 1 + 2*r; rom[e+1] = 2; rom[e+2] = ptrs[r] & 0xFF; rom[e+3] = (ptrs[r] >> 8) | 0x80
 
+# --- formation avant match : cadre de l'équipe de droite (fenêtre $6D, $01:AEF5) élargi de 11 à 12 tuiles -> noms sur 8 lettres
+assert rom[0xAEF5] == 0x0B and rom[0xAEF9] == 0x0B
+rom[0xAEF5] = 0x0C; rom[0xAEF9] = 0x0C
+# cadre de gauche (fenêtre $6C, $01:AEC2) : 12 tuiles et décalé d'une tuile à gauche (position = LDA #$7C61 ; STA $04FB en $06:E0A2 -> $7C60)
+assert rom[0xAEC2] == 0x0B and rom[0xAEC6] == 0x0B and rom[0x360A2:0x360A5] == b'\xa9\x61\x7c'
+rom[0xAEC2] = 0x0C; rom[0xAEC6] = 0x0C; rom[0x360A3] = 0x60
+
 # --- écran-titre : logo et sous-titre français (outils\titre\titre.py)
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'titre'))
 import titre

@@ -11,6 +11,14 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Formation avant match : cadres élargis, noms sur 8 lettres** (`HASHF`)
+
+- Les noms de la formation étaient coupés à 7 lettres (« Rivelin », « Chilave »). Les deux cadres passent de 11 à 12 tuiles de large, et celui de gauche est décalé d'une tuile vers la gauche pour laisser de la place au cadre du milieu. Les noms s'affichent maintenant sur 8 lettres des deux côtés. (demandé par Hiei- ; Claude)
+
+![Formation avant / après](captures/formation_avant_apres.png)
+
+- *Technique* : fenêtres `$6C` (gauche, `$01:AEC2`) et `$6D` (droite, `$01:AEF5`), au format largeur, hauteur, 00, 00, largeur, hauteur, nombre de choix…, largeur passée de `0B` à `0C`. Le jeu donne la position d'une fenêtre dans `$04FB` (adresse dans la carte de tuiles) juste avant `JSL $04D000` : pour la gauche, `LDA #$7C61` en `$06:E0A2` devient `#$7C60`. Le texte est placé par rapport à la fenêtre, il suit donc le cadre.
+
 **Scripts 01 à 03 en français provisoire, noms relogés, fichiers complets, saisie du nom corrigée** (`47df888`)
 
 - Scripts 02 et 03 en français **provisoire** : traduction automatique fournie par Hiei-, réinsérée avec les lignes trop longues coupées net. Les 535 entrées sans branchement des trois scripts sont maintenant en français. (Hiei- ; Claude)
