@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Entrées à branchements réinsérables et traduites, noms complétés** (`HASHB`)
+**Entrées à branchements réinsérables et traduites, noms complétés** (`5813632`)
 
 - Les 23 entrées à branchements des scripts 02 et 03 (choix selon une condition, sauts) sont maintenant extraites en entier, branches comprises, et réinsérables. On y trouve les analyses de l'adversaire avant chaque match, une branche par équipe, le commentaire du match (passes, arrêts, mi-temps, prolongation, tirs au but) et les messages cachés de l'annonceur Charlie quand on n'appuie sur aucun bouton. (demandé par Hiei- ; Claude)
 - Ces textes sont traduits en **provisoire** par Claude (748 phrases). Testé dans l'émulateur : « Coup d'envoi de Paysandu, le match commence ! », « Claudio réceptionne la passe ! ».
