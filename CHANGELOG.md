@@ -25,8 +25,6 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ![Formation avec les noms des anciens dumps](captures/noms_formation.png)
 
-![Intro avec la traduction du script 02](captures/intro_script02.png)
-
 - *Technique* :
   - Noms : table des 23 tables en `$00:B000`, la banque `$00` est pleine. Toutes les lectures passent par la routine `$00:88D5` (vecteur `JSL $00FF2C`), qui renvoie l'adresse du nom dans `$C3`-`$C5`. Ses 6 appelants lisent le nom avec `LDA [$C3],Y`. Crochet `outils/script/noms.asm` (`$00:88E6` → `$30:F040`) : il cherche dans une copie des tables en banque `$3E` et renvoie `$C5` = `$3E`. Outil `outils/script/noms.py`. Les adresses de Hiei- étaient décalées de `0x180000`.
   - Textes des scripts limités aux banques `$32` à `$3D`.
