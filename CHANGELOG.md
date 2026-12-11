@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Script 01 en français provisoire, export des textes seuls, vérificateur** (`HASHS01`)
+**Script 01 en français provisoire, export des textes seuls, vérificateur** (`b17097e`)
 
 - Script 01 entièrement en français **provisoire** : traduction automatique fournie par Hiei-, adaptée pour passer. Les lignes trop longues sont coupées net à la largeur de la fenêtre, quitte à finir en milieu de mot, et 12 lignes manquantes sont remplacées par « Texte provisoire ». Testé dans l'émulateur par Claude : la première scène de l'histoire s'affiche en français. La vraie traduction viendra plus tard. (Hiei- ; Claude)
 - Export des textes seuls pour traduire hors des codes : `script.py textes` sort une phrase par ligne (`02-75.07|…`) dans `scripts/scriptNN_textes_jp.txt`, et `script.py fusionner` remet les phrases traduites entre les codes japonais. Testé sur l'intro : le résultat est identique au fichier fait à la main. (demandé par Hiei- ; Claude)
