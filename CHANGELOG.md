@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Saisie du nom : retouches, puis changement de méthode pour la VWF** (`XXXXXXX`)
+**Saisie du nom : retouches, puis changement de méthode pour la VWF** (`cf49a64`)
 
 - Le curseur démarre maintenant sur une case visible. La rangée du haut, collée au cadre, contient des signes sans moitié haute (« - », « . », « , »), entièrement visibles, au lieu de cases vides. (signalé par Hiei- ; Claude)
 - À la 6ᵉ lettre, le jeu redessinait toute la grille, ce qui faisait un balayage visible avec la VWF. Ce redessin est supprimé, mais du coup l'ancienne case reste surlignée en même temps que « Fin ». (signalé par Hiei- ; Claude)
