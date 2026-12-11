@@ -1131,10 +1131,8 @@
 ボールをクリア！[LIGNE]
 [FIN]
 
-<03-113>  ; 0x92B48  BRUT (branchements, pas encore réinsérable)
-[CHOIX]けセぢフぢ[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
-パス！[LIGNE]
-[FIN]
+<03-113>  ; 0x92B48  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-114>  ; 0x92B5F
 [PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
@@ -1146,10 +1144,8 @@
 みがまえている！[LIGNE]
 [FIN]
 
-<03-116>  ; 0x92B81  BRUT (branchements, pas encore réinsérable)
-[CHOIX]しGぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-ボールをとった！[LIGNE]
-[FIN]
+<03-116>  ; 0x92B81  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-117>  ; 0x92B9A
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
@@ -1166,10 +1162,8 @@
 いきおいもよわまった！[LIGNE]
 [FIN]
 
-<03-120>  ; 0x92BDA  BRUT (branchements, pas encore réinsérable)
-[CHOIX]し<JOUEUR_3>ぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-とめた～！！[LIGNE]
-[FIN]
+<03-120>  ; 0x92BDA  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-121>  ; 0x92C4B
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
@@ -1210,13 +1204,11 @@
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]かろうじてはじいた！[LIGNE]
 [FIN]
 
-<03-130>  ; 0x92D19  BRUT (branchements, pas encore réinsérable)
-[CHOIX]しまで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]パンチング！[LIGNE]
-[FIN]
+<03-130>  ; 0x92D19  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-131>  ; 0x92D2E  BRUT (branchements, pas encore réinsérable)
-[CHOIX]し1で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]とめた～～！[LIGNE]
-[FIN]
+<03-131>  ; 0x92D2E  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-132>  ; 0x92D43
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]おおっ！？[LIGNE]
@@ -1224,29 +1216,22 @@
 ゴールへおしこんだ～～！！[LIGNE]
 [FIN]
 
-<03-133>  ; 0x92D68  BRUT (branchements, pas encore réinsérable)
-[CHOIX]しンで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]はじいた！[LIGNE]
-[FIN]
+<03-133>  ; 0x92D68  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-134>  ; 0x92D7C
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]おおっ！[LIGNE]
 <JOUEUR_ADV>まだあきらめていない！[LIGNE]
 [FIN]
 
-<03-135>  ; 0x92D96  BRUT (branchements, pas encore réinsérable)
-[CHOIX]こ□でぼでぱで[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]しかし[LIGNE]
-いっぽおよばず！[LIGNE]
-[FIN]
+<03-135>  ; 0x92D96  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-136>  ; 0x92DC9  BRUT (branchements, pas encore réinsérable)
-[CHOIX]しプで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-はじいた！[LIGNE]
-[FIN]
+<03-136>  ; 0x92DC9  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-137>  ; 0x92DDF  BRUT (branchements, pas encore réinsérable)
-[CHOIX]し<EQUIPE_2>で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-<MOT_BALLON>をおさえた！[LIGNE]
-[FIN]
+<03-137>  ; 0x92DDF  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-138>  ; 0x92DF7
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
@@ -1556,30 +1541,25 @@
 おいつけない！！[LIGNE]
 [FIN]
 
-<03-196>  ; 0x932AD  BRUT (branchements, pas encore réinsérable)
-[CHOIX]　ギべグべ[RIEN]べ[FIN]
+<03-196>  ; 0x932AD  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-197>  ; 0x932EB  BRUT (branchements, pas encore réinsérable)
-[CHOIX]　[PORTRAIT:B2][PORTRAIT_FEN:B20C]ぼ[FIN]
+<03-197>  ; 0x932EB  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-198>  ; 0x93323
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]カベにあたって[LIGNE]
 いきおいはよわまった～！[LIGNE]
 [FIN]
 
-<03-199>  ; 0x93340  BRUT (branchements, pas encore réinsérable)
-[CHOIX]いカぼタぼ[CHOIX]うハぼヒぼレぼ”ぼ[CHOIX]うハぼ゜ぼばぼブぼ[FIN]
+<03-199>  ; 0x93340  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-200>  ; 0x933E1  BRUT (branchements, pas encore réinsérable)
-[CHOIX]え[CHOIX]ぼまガ・ガメガ{80}ガばガ<JOUEUR_2>ガ[FENETRE_8:B4]やギトギNギブギ[PORTRAIT:B5]しグ[PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1>のリードで[LIGNE]
-こうはんせんを　むかえます！[LIGNE]
-[FIN]
+<03-200>  ; 0x933E1  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-201>  ; 0x93643  BRUT (branchements, pas encore réinsérable)
-[CHOIX]かチグッグIグだグパグ<～>グ[PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
-キックオフから[LIGNE]
-しあいかいしです[LIGNE]
-[FIN]
+<03-201>  ; 0x93643  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-202>  ; 0x93708
 [PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]おお～～っと！[LIGNE]
@@ -1598,8 +1578,8 @@
 あたえられます！[LIGNE]
 [FIN]
 
-<03-205>  ; 0x9375D  BRUT (branchements, pas encore réinsérable)
-[CHOIX]あラゲリゲ．ゲRゲ[FIN]
+<03-205>  ; 0x9375D  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-206>  ; 0x93792
 [PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]これからは[LIGNE]
@@ -2231,11 +2211,8 @@
 <TECH_ATT>にいく！[LIGNE]
 [FIN]
 
-<03-326>  ; 0x9432F  BRUT (branchements, pas encore réinsérable)
-[CHOIX]す2バトバ[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]でた！[LIGNE]
-わかしまづくんのひぎ[LIGNE]
-さんかくとび！[LIGNE]
-[FIN]
+<03-326>  ; 0x9432F  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-327>  ; 0x9438A
 [PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]でた！[LIGNE]
@@ -2455,26 +2432,8 @@
 　　　　<JOUEUR_2>！！[LIGNE]
 [FIN]
 
-<03-368>  ; 0x947D7  BRUT (branchements, pas encore réinsérable)
-[CHOIX]お<JOUEUR_E7>ボ<MOT_BALLON>ぱこぷ<MOT_TAI>ぷザぺホぽとパ[PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
-[PORTRAIT_FEN:3C20]またか・・・[LIGNE]
-[PORTRAIT_FEN:3C21]キャプつば　に　とうじょうして[LIGNE]
-はや　5ねん・・・[LIGNE]
-[PORTRAIT_FEN:3C20]おもいおこせば　わたくしの[LIGNE]
-アナウンサーじんせいは[LIGNE]
-[PORTRAIT_FEN:3C21]ボタンおさないぞ　こうげき　との[LIGNE]
-たたかいでした[LIGNE]
-[PORTRAIT_FEN:3C27]ときには　ねむり・・・[LIGNE]
-[PORTRAIT_FEN:3C2C]ときには　いかり・・・[LIGNE]
-[PORTRAIT_FEN:3C21]そんな　おもいを[LIGNE]
-この　うたに　たくします！[LIGNE]
-[PORTRAIT_FEN:3C2B][PALETTE:00]きいてください！[LIGNE]
-なみだのチャーリー　[LIGNE]
-[PALETTE:02][PORTRAIT_FEN:3C0A][VITESSE:0A]　ボ～～タ～ン～～[LIGNE]
-　　　　おし～てよ～～～[LIGNE]
-[PORTRAIT_FEN:3C0A]　いますぐ～～～[LIGNE]
-　　　　あな～～た～～～～[LIGNE]
-[SAUT:AFC8]
+<03-368>  ; 0x947D7  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
 <03-369>  ; 0x94E49
 [PAUSE:01][VITESSE:00][PORTRAIT:04]　　　　　くっ！！[LIGNE]
@@ -2534,8 +2493,306 @@
 1たい1に　なったァ！[LIGNE]
 [FIN]
 
-<03-380>  ; 0x94F47  BRUT (branchements, pas encore réinsérable)
-[CHOIX]さチプトプヌプハプ[SAUT:E7C7]
+<03-380>  ; 0x94F47  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
 
-<03-381>  ; 0x94F47  BRUT (branchements, pas encore réinsérable)
-[CHOIX]さチプトプヌプハプ[SAUT:E7C7]
+<03-381>  ; 0x94F47  ; BRUT (branchements) : voir le bloc <03-Bxx>
+; (texte dans le bloc ci-dessous)
+
+<03-B00>  ; BRUT : bloc 0x92B48-0x92B5E, entrées 03-113. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AB48][CHOIX:09:AB4E,AB5C]
+[ETIQ:AB4E][PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+パス！[LIGNE]
+[FIN][ETIQ:AB5C][ALLER:C7A5]
+
+<03-B01>  ; BRUT : bloc 0x92B81-0x92B99, entrées 03-116. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AB81][CHOIX:0C:AB87,ABF1]
+[ETIQ:AB87][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+ボールをとった！[LIGNE]
+[FIN]
+
+<03-B02>  ; BRUT : bloc 0x92BDA-0x92C4A, entrées 03-120. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:ABDA][CHOIX:0C:ABE0,ABF1]
+[ETIQ:ABE0][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+とめた～！！[LIGNE]
+[FIN][ETIQ:ABF1][CHOIX:0B:ABFB,ABFB,AC27,AC27]
+[ETIQ:ABFB][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]さすが　わかばやしくん[LIGNE]
+ペナルティエリアがいからは[LIGNE]
+きめさせない～～！[LIGNE]
+[FIN][ETIQ:AC27][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]でた～！！[LIGNE]
+G・S・G・Kの[LIGNE]
+スーパーディフェンス！！[LIGNE]
+[FIN]
+
+<03-B03>  ; BRUT : bloc 0x92D19-0x92D42, entrées 03-130 03-131. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD19][CHOIX:0C:AD1F,ABF1]
+[ETIQ:AD1F][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]パンチング！[LIGNE]
+[FIN][ETIQ:AD2E][CHOIX:0C:AD34,ABF1]
+[ETIQ:AD34][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]とめた～～！[LIGNE]
+[FIN]
+
+<03-B04>  ; BRUT : bloc 0x92D68-0x92D7B, entrées 03-133. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD68][CHOIX:0C:AD6E,ABF1]
+[ETIQ:AD6E][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]はじいた！[LIGNE]
+[FIN]
+
+<03-B05>  ; BRUT : bloc 0x92D96-0x92DF6, entrées 03-135 03-136 03-137. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD96][CHOIX:0A:AD9E,ADB3,ADC8]
+[ETIQ:AD9E][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]しかし[LIGNE]
+いっぽおよばず！[LIGNE]
+[FIN][ETIQ:ADB3][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]こんじょうでまもった～！[LIGNE]
+[FIN][ETIQ:ADC8][FIN][ETIQ:ADC9][CHOIX:0C:ADCF,ABF1]
+[ETIQ:ADCF][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+はじいた！[LIGNE]
+[FIN][ETIQ:ADDF][CHOIX:0C:ADE5,ABF1]
+[ETIQ:ADE5][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+<MOT_BALLON>をおさえた！[LIGNE]
+[FIN]
+
+<03-B06>  ; BRUT : bloc 0x932AD-0x93322, entrées 03-196 03-197. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B2AD][CHOIX:00:B2B5,B2B6,B2D3]
+[ETIQ:B2B5][FIN][ETIQ:B2B6][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]スルーで[LIGNE]
+<JOUEUR_ADV>[LIGNE]
+バランスを　くずしている！[LIGNE]
+[FIN][ETIQ:B2D3][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]スルーで[LIGNE]
+<JOUEUR_ADV>[LIGNE]
+たおれている！！[LIGNE]
+[FIN][ETIQ:B2EB][CHOIX:00:B2F3,B2F4,B30C]
+[ETIQ:B2F3][FIN][ETIQ:B2F4][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+バランスを　くずしている！[LIGNE]
+[FIN][ETIQ:B30C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+まだ　たおれたままだ！！[LIGNE]
+[FIN]
+
+<03-B07>  ; BRUT : bloc 0x93340-0x93707, entrées 03-199 03-200 03-201. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B340][CHOIX:02:B346,B350]
+[ETIQ:B346][CHOIX:03:B35A,B35B,B36A,B37F]
+[ETIQ:B350][CHOIX:03:B35A,B39C,B3AF,B3C5]
+[ETIQ:B35A][FIN][ETIQ:B35B][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5>がきた！！[LIGNE]
+[FIN][ETIQ:B36A][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5>[LIGNE]
+<JOUEUR_6>に[LIGNE]
+かこまれた～！[LIGNE]
+[FIN][ETIQ:B37F][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5>[LIGNE]
+<JOUEUR_6>[LIGNE]
+<JOUEUR_7>たち[LIGNE]
+<CHIFFRE>にんに　かこまれた～！[LIGNE]
+[FIN][ETIQ:B39C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>に[LIGNE]
+<JOUEUR_5>が　ついた！[LIGNE]
+[FIN][ETIQ:B3AF][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>に[LIGNE]
+<JOUEUR_5>と[LIGNE]
+<JOUEUR_6>が　ついた！[LIGNE]
+[FIN][ETIQ:B3C5][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1>を[LIGNE]
+<JOUEUR_5>たち[LIGNE]
+<CHIFFRE>にんが　かこんだ～！！[LIGNE]
+[FIN][ETIQ:B3E1][CHOIX:04:B3FF,B41F,B43F,B462,B480,B4AF,B4DD,B4F6,B524,B554,B58E,B5C5,B5F3,B60C]
+[ETIQ:B3FF][PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1>のリードで[LIGNE]
+こうはんせんを　むかえます！[LIGNE]
+[FIN][ETIQ:B41F][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]<EQUIPE_2>のリードで[LIGNE]
+こうはんせんを　むかえます・・・[LIGNE]
+[FIN][ETIQ:B43F][PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]しあいは　どうてんのまま[LIGNE]
+こうはんせんを　むかえます[LIGNE]
+[FIN][ETIQ:B462][PORTRAIT_FEN:0116][VITESSE:00][PAUSE:01]<EQUIPE_1>やぶれる！！[LIGNE]
+<EQUIPE_2>[LIGNE]
+<EQUIPE_1>を[LIGNE]
+くだしました～！[LIGNE]
+[FIN][ETIQ:B480][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1>やりました！[LIGNE]
+<EQUIPE_2>を　くだして[LIGNE]
+けっしょうせんに[LIGNE]
+しんしゅつ　けって～～い！[LIGNE]
+[FIN][ETIQ:B4AF][PORTRAIT_FEN:0119][VITESSE:00][PAUSE:01]<EQUIPE_1>しょうり！[LIGNE]
+きょうごう[LIGNE]
+<EQUIPE_2>を　くだして[LIGNE]
+ねんがんの　ゆうしょうだ～～！！[LIGNE]
+[FIN][ETIQ:B4DD][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1>[LIGNE]
+<EQUIPE_2>を[LIGNE]
+くだしました～～～！！[LIGNE]
+[FIN][ETIQ:B4F6][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]りょうチーム　どうてんで[LIGNE]
+しょうぶは　えんちょうせんに[LIGNE]
+もちこされました！[LIGNE]
+[FIN][ETIQ:B524][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]りょうチーム　よくたたかいましたが[LIGNE]
+しょうぶは　　PKせんに[LIGNE]
+ゆだねられます！[LIGNE]
+[FIN][ETIQ:B554][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]りょうチーム　どうてんで[LIGNE]
+しょうぶは　サドンデスほうしきの[LIGNE]
+えんちょうせんへと[LIGNE]
+もちこされます！！[LIGNE]
+[FIN][ETIQ:B58E][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1>げきとうのすえ[LIGNE]
+しょうりを　かちとりました！[LIGNE]
+これは　れきしにのこる[LIGNE]
+めいしょうぶだ～～！[LIGNE]
+[FIN][ETIQ:B5C5][PORTRAIT_FEN:0116][VITESSE:00][PAUSE:01]あ～～っと！[LIGNE]
+ざんねんながら[LIGNE]
+<EQUIPE_1>PKがっせんで[LIGNE]
+やぶれてしまいました～～！[LIGNE]
+[FIN][ETIQ:B5F3][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_2>[LIGNE]
+<EQUIPE_1>を[LIGNE]
+くだしました～～～！！[LIGNE]
+[FIN][ETIQ:B60C][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_2>げきとうのすえ[LIGNE]
+しょうりを　かちとりました！[LIGNE]
+これは　れきしにのこる[LIGNE]
+めいしょうぶだ～～！[LIGNE]
+[FIN][ETIQ:B643][CHOIX:06:B651,B66F,B689,B6AA,B6CD,B6E3]
+[ETIQ:B651][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
+キックオフから[LIGNE]
+しあいかいしです[LIGNE]
+[FIN][ETIQ:B66F][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]こうはんせんの[LIGNE]
+スタートです！[LIGNE]
+[FIN][ETIQ:B689][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]えんちょうせんの[LIGNE]
+ホイッスルが　なりました！[LIGNE]
+[FIN][ETIQ:B6AA][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]つづいて　えんちょう[LIGNE]
+こうはんの　スタートです！[LIGNE]
+[FIN][ETIQ:B6CD][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
+キックオフです！[LIGNE]
+[FIN][ETIQ:B6E3][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]サドンデスほうしきの[LIGNE]
+えんちょうせん[LIGNE]
+スタートです！[LIGNE]
+[FIN]
+
+<03-B08>  ; BRUT : bloc 0x9375D-0x93791, entrées 03-205. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B75D][CHOIX:01:B767,B768,B77E,B792]
+[ETIQ:B767][FIN][ETIQ:B768][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
+<～>ばんては[LIGNE]
+<JOUEUR_1>です！[LIGNE]
+[FIN][ETIQ:B77E][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
+<JOUEUR_1>の　PKです！[LIGNE]
+[FIN][ETIQ:B792][ENTREE:03-206]
+
+<03-B09>  ; BRUT : bloc 0x9432F-0x94389, entrées 03-326. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C32F][CHOIX:0D:C335,C354]
+[ETIQ:C335][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]でた！[LIGNE]
+わかしまづくんのひぎ[LIGNE]
+さんかくとび！[LIGNE]
+[FIN][ETIQ:C354][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]わかしまづくんの　ちょう　ひぎ[LIGNE]
+がりゅうさんかくとび！[LIGNE]
+いかりの　りゅうが　きばをむく！！[LIGNE]
+[FIN]
+
+<03-B10>  ; BRUT : bloc 0x947A5-0x947A4, entrées . Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C7A5][ENTREE:03-365]
+
+<03-B11>  ; BRUT : bloc 0x947D7-0x94E48, entrées 03-368. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C7D7][CHOIX:05:C7E7,C8E8,CA0A,CAEB,CBB9,CC5E,CD14]
+[ETIQ:C7E7][PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C20]またか・・・[LIGNE]
+[PORTRAIT_FEN:3C21]キャプつば　に　とうじょうして[LIGNE]
+はや　5ねん・・・[LIGNE]
+[PORTRAIT_FEN:3C20]おもいおこせば　わたくしの[LIGNE]
+アナウンサーじんせいは[LIGNE]
+[PORTRAIT_FEN:3C21]ボタンおさないぞ　こうげき　との[LIGNE]
+たたかいでした[LIGNE]
+[PORTRAIT_FEN:3C27]ときには　ねむり・・・[LIGNE]
+[PORTRAIT_FEN:3C2C]ときには　いかり・・・[LIGNE]
+[PORTRAIT_FEN:3C21]そんな　おもいを[LIGNE]
+この　うたに　たくします！[LIGNE]
+[PORTRAIT_FEN:3C2B][PALETTE:00]きいてください！[LIGNE]
+なみだのチャーリー　[LIGNE]
+[PALETTE:02][ETIQ:C8AF][PORTRAIT_FEN:3C0A][VITESSE:0A]　ボ～～タ～ン～～[LIGNE]
+　　　　おし～てよ～～～[LIGNE]
+[PORTRAIT_FEN:3C0A]　いますぐ～～～[LIGNE]
+　　　　あな～～た～～～～[LIGNE]
+[ALLER:C8AF][ETIQ:C8E8][PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C08]・・・・・[LIGNE]
+[PORTRAIT_FEN:3C00]ボタンを　おしてください[LIGNE]
+[PORTRAIT_FEN:3C08]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C00]ボタンを　おしてください[LIGNE]
+[PORTRAIT_FEN:3C08]・・・・・　・・・・・[LIGNE]
+・・・・・[LIGNE]
+[PORTRAIT_FEN:3C00]ボタンを　おしてください[LIGNE]
+[PORTRAIT_FEN:3C08]・・・・・　・・・・・[LIGNE]
+・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C12][LIGNE]
+　　　　　　　！！[LIGNE]
+[PORTRAIT_FEN:3C1C][LIGNE]
+　　カァーーーーーーーーー！！[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C16]なァーに　モタモタしてんでィ！[LIGNE]
+さっさと　ボタンをおさねェかィ！[LIGNE]
+[PORTRAIT_FEN:3C1C]こちとら　チャキチャキのエドっこ[LIGNE]
+くだんの　うまれよ　！[LIGNE]
+[PORTRAIT_FEN:3C14]ケガしねェうちに　サッサと[LIGNE]
+ボタンを　おしやがれィ！[LIGNE]
+[ETIQ:C9EC][PORTRAIT_FEN:3C1C][LIGNE]
+　　　　べらんめェ！[LIGNE]
+[PORTRAIT_FEN:3C1C][LIGNE]
+ってやんでィ！[LIGNE]
+[ALLER:C9EC][ETIQ:CA0A][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C27]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C27]すや　すや　・・・[LIGNE]
+・・・　ぐ～　ぐ～[LIGNE]
+[PORTRAIT_FEN:3C27]・・・・・　・・・・・[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C12][LIGNE]
+　　　　　　ハッ！[LIGNE]
+[PORTRAIT_FEN:3C2B]あわわ・・・もう　ほんばん[LIGNE]
+はじまってるの？[LIGNE]
+[PALETTE:00][PORTRAIT_FEN:3C01][LIGNE]
+　　　　・・・コホン！[LIGNE]
+[PORTRAIT_FEN:3C00]さあ　しあいかいしです[LIGNE]
+[PORTRAIT_FEN:3C08]・・・・・　・・・・・[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C02][LIGNE]
+　ん？[LIGNE]
+[PORTRAIT_FEN:3C2B]な～んだ[LIGNE]
+まだ　ボタンおしてないじゃない！[LIGNE]
+[ETIQ:CAC2][PORTRAIT_FEN:3C2E]く～や～し～～～[LIGNE]
+だましたわね～～！[LIGNE]
+[PORTRAIT_FEN:3C26]ひどい　ひどい　ひどい！[LIGNE]
+[ALLER:CAC2][ETIQ:CAEB][PAUSE:2D][PALETTE:01][VITESSE:05][PORTRAIT_FEN:3C08]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C00][PALETTE:00]きょうの　スコアメモよ[LIGNE]
+[PORTRAIT_FEN:B400]ぱねけぞて　えぼふぴも　あちけ[LIGNE]
+りめとらひ　うぎかりね　くか[LIGNE]
+[PORTRAIT_FEN:3C00]みんな　がんばってね！[LIGNE]
+[PORTRAIT_FEN:3C08][PALETTE:01]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C23][PALETTE:02]なーんてね　ウソだよー[LIGNE]
+パスワードなんて　ないもんね！[LIGNE]
+[PORTRAIT_FEN:3C25]あわてて　メモをとっちゃったキミ[LIGNE]
+ごくろうさまでした！[LIGNE]
+[ETIQ:CB93][PORTRAIT_FEN:3C29]やーい　やーい！[LIGNE]
+[PORTRAIT_FEN:3C23]ひっかかったー[LIGNE]
+　　　　ひっかかったー[LIGNE]
+[ALLER:CB93][ETIQ:CBB9][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C28]・・・・・[LIGNE]
+[PORTRAIT_FEN:3C21]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C28]・・・・・　[LIGNE]
+[PORTRAIT_FEN:3C22]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C26]・・・・・[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C02][LIGNE]
+　　　　　ああっ！[LIGNE]
+[PORTRAIT_FEN:3C04]この　ちんもくに[LIGNE]
+たえられない！[LIGNE]
+[ETIQ:CC2C][PORTRAIT_FEN:3C1E]おんねがい　はやく！[LIGNE]
+　　　　　ボタンをおして！[LIGNE]
+[PORTRAIT_FEN:3C1F]　プリーズ！　[LIGNE]
+　プリーズ！　[LIGNE]
+[ALLER:CC2C][ETIQ:CC5E][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C20]・・・・・[LIGNE]
+こうやって　だまってると[LIGNE]
+[PORTRAIT_FEN:3C20]すーぐ　ねむくなっちゃうんだよね[LIGNE]
+ボク・・・[LIGNE]
+[PORTRAIT_FEN:3C0B]そうだ、ねむらないように[LIGNE]
+うたでも　うたおう！[LIGNE]
+[PORTRAIT_FEN:3C0A]ね～む～れ～[LIGNE]
+　　よ～い～こ～・・・・よ・・・[LIGNE]
+[ETIQ:CCD9][PORTRAIT_FEN:3C27]　んご～～～・・・[LIGNE]
+　　　　　　　んご～～～・・・[LIGNE]
+[PORTRAIT_FEN:3C27]　　　　　　　ぐ～ぐ～・・・[LIGNE]
+　すやすや・・・[LIGNE]
+[ALLER:CCD9][ETIQ:CD14][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
+[PORTRAIT_FEN:3C20]・・・・・　さみしい[LIGNE]
+[PORTRAIT_FEN:3C22]ほら　ボクって　たびからたびへの[LIGNE]
+せいかつでしょ[LIGNE]
+[PORTRAIT_FEN:3C21]だから　なかなか　できないの・・・[LIGNE]
+ホラ・・・　その・・・[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C0B]かのじょ　がさ！[LIGNE]
+[PORTRAIT_FEN:3C24]つばさくんは　いいよね、[LIGNE]
+さなえちゃんが　いてさ・・・　[LIGNE]
+[PORTRAIT_FEN:3C01]どうか　みなさん！　[LIGNE]
+このボクに　あいのてを！　[LIGNE]
+[PALETTE:01][PORTRAIT_FEN:3C09]ボクへの　ラブレターの　[LIGNE]
+あてさきは　こちら　[LIGNE]
+[PORTRAIT_FEN:C80B][PALETTE:00]ゆうびんばんごう　102　[LIGNE]
+ちよだく　くだんきた　4ー1ー34　[LIGNE]
+[PORTRAIT_FEN:C80B]テクモ　かぶしきがいしゃ　[LIGNE]
+アイラブ・チャーリー　　がかり[LIGNE]
+[ETIQ:CE22][PORTRAIT_FEN:3C09][PALETTE:02]おてがみ　まってま～す！　[LIGNE]
+[PORTRAIT_FEN:3C03]しゃしんも　そえてね～！　[LIGNE]
+[ALLER:CE22]
+
+<03-B12>  ; BRUT : bloc 0x94F47-0x94F5C, entrées 03-381. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:CF47][CHOIX:0B:CF51,CF54,CF57,CF5A]
+[ETIQ:CF51][ALLER:C7E7][ETIQ:CF54][ALLER:C8E8][ETIQ:CF57][ALLER:CA0A][ETIQ:CF5A][ALLER:CAEB]

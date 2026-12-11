@@ -11,6 +11,22 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Entrées à branchements réinsérables et traduites, noms complétés** (`HASHB`)
+
+- Les 23 entrées à branchements des scripts 02 et 03 (choix selon une condition, sauts) sont maintenant extraites en entier, branches comprises, et réinsérables. On y trouve les analyses de l'adversaire avant chaque match, une branche par équipe, le commentaire du match (passes, arrêts, mi-temps, prolongation, tirs au but) et les messages cachés de l'annonceur Charlie quand on n'appuie sur aucun bouton. (demandé par Hiei- ; Claude)
+- Ces textes sont traduits en **provisoire** par Claude (748 phrases). Testé dans l'émulateur : « Coup d'envoi de Paysandu, le match commence ! », « Claudio réceptionne la passe ! ».
+- `noms_fr.txt` complété par Hiei- : les 762 noms sont traduits. (Hiei-)
+- Script 01 : la ligne en trop de l'entrée 01-01 est corrigée. (signalé par Hiei- ; Claude)
+- L'autre chemin des messages, à partir du message `$45`, a été vérifié : il ne contient pas de texte à traduire. (Claude)
+
+![Commentaire de match tiré des blocs à branchements](captures/blocs_match.png)
+
+- *Technique* :
+  - `FB` = saut 16 bits ; `FF t` = choix, où `t` désigne l'une des 14 conditions (`$03:8998`). Nombre d'adresses par type : 0:3 1:4 2:2 3:4 4:14 5:7 6:6 7:110 8:2 9:2 10:3 11:4 12:2 13:2. Le type 7, avec ses 110 branches, dépend de l'équipe adverse.
+  - `script.py` suit tout le code atteint depuis ces entrées et l'écrit en blocs `<NN-Bkk>` avec `[ETIQ:AAAA]`, `[ALLER:AAAA]`, `[CHOIX:tt:AAAA,…]` et `[ENTREE:NN-EE]`. Le script 03 rejoint les entrées normales 206 et 365.
+  - À la réinsertion, tous les blocs d'un script sont assemblés d'un seul tenant dans une banque, les adresses sont recalculées, et chaque entrée reçoit un saut long `FD` à son adresse d'origine. Testé en relogeant les blocs japonais : le déroulé reste identique (02 : 4/4, 03 : 18/18).
+  - Messages à partir de `$45` : 4ᵉ table en banque `$13` (1 306 entrées, dont 344 pointeurs vers la RAM). Elle est surtout lue par `$03:CE1C` pendant l'intro, comme commandes de mise en scène.
+
 **Textes des menus extraits et relogés, menu ALL STAR en français provisoire** (`5c95530`)
 
 - Les textes des menus sont extraits : 728 textes répartis dans 252 fenêtres, dans `scripts/menus_jp.txt` et `scripts/menus_fr.txt`, au même format que le reste. Chaque bloc indique les fenêtres qui l'utilisent et la largeur disponible ; la police des menus est à largeur fixe. (Claude)

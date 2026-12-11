@@ -1559,244 +1559,244 @@ Sao Paulo[LIGNE]
 Sao Paulo[LIGNE]
 
 <02-005>
-ブラジル[LIGNE]
+Brésil[LIGNE]
 
 <02-006>
-フースバル[LIGNE]
+Football[LIGNE]
 
 <02-007>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-008>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-009>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-010>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-011>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-012>
-にほん[LIGNE]
+Japon[LIGNE]
 
 <02-013>
-スクデットジャパン[LIGNE]
+Scudetto Japan[LIGNE]
 
 <02-014>
-スクデットジャパン[LIGNE]
+Scudetto Japan[LIGNE]
 
 <02-015>
-メキシコシティー[LIGNE]
+Mexico City[LIGNE]
 
 <02-016>
-パイサンドウ[LIGNE]
+Paysandu[LIGNE]
 
 <02-017>
-クルゼイロ[LIGNE]
+Cruzeiro[LIGNE]
 
 <02-018>
-バスコ・ダ・ガマ[LIGNE]
+Vasco de Gama[LIGNE]
 
 <02-019>
-グアラニー[LIGNE]
+Guarani[LIGNE]
 
 <02-020>
-スポルチ[LIGNE]
+Sport[LIGNE]
 
 <02-021>
-フラメンゴ[LIGNE]
+Flamengo[LIGNE]
 
 <02-022>
-ブラガンチーノ[LIGNE]
+Bragantino[LIGNE]
 
 <02-023>
-ベネズエラ[LIGNE]
+Venezuela[LIGNE]
 
 <02-024>
-ペルー[LIGNE]
+Pérou[LIGNE]
 
 <02-025>
-コロンビア[LIGNE]
+Colombie[LIGNE]
 
 <02-026>
-メキシコ[LIGNE]
+Mexique[LIGNE]
 
 <02-027>
-イエテボリ[LIGNE]
+Goteborg[LIGNE]
 
 <02-028>
-マンチェスター[LIGNE]
+Manchester[LIGNE]
 
 <02-029>
-バルセロナ[LIGNE]
+Barcelone[LIGNE]
 
 <02-030>
-ブレンビー[LIGNE]
+Brondy[LIGNE]
 
 <02-031>
-アヤックス[LIGNE]
+Ajax[LIGNE]
 
 <02-032>
-マルセイユ[LIGNE]
+Marseille[LIGNE]
 
 <02-033>
-ハンブルガーSV[LIGNE]
+Hambourg SV[LIGNE]
 
 <02-034>
-ミラン[LIGNE]
+Milan[LIGNE]
 
 <02-035>
-せいなんミラクル[LIGNE]
+Seinan Miracle[LIGNE]
 
 <02-036>
-とうほうタイガース[LIGNE]
+Tôhô Tigers[LIGNE]
 
 <02-037>
-ネッツひがしにほん[LIGNE]
+Nets Japon Est[LIGNE]
 
 <02-038>
-とうとだいSV[LIGNE]
+Tôto Dai SV[LIGNE]
 
 <02-039>
-むさしローレルス[LIGNE]
+Musashi Laurels[LIGNE]
 
 <02-040>
-なんかつウィングス[LIGNE]
+Nankatsu Wings[LIGNE]
 
 <02-041>
-にほんせんばつ[LIGNE]
+Sélection Japon[LIGNE]
 
 <02-042>
-アルヘンチノス[LIGNE]
+Argentinos[LIGNE]
 
 <02-043>
-モスクワ[LIGNE]
+Moscou[LIGNE]
 
 <02-044>
-ユベントス[LIGNE]
+Juventus[LIGNE]
 
 <02-045>
-だいがくせんばつS[LIGNE]
+Sélection Univ. S[LIGNE]
 
 <02-046>
-せいなんミラクル[LIGNE]
+Seinen Miracle[LIGNE]
 
 <02-047>
-ミラン[LIGNE]
+Milan[LIGNE]
 
 <02-048>
-だいがくせんばつV[LIGNE]
+Sélection Univ. V[LIGNE]
 
 <02-049>
-だいがくせんばつV[LIGNE]
+Sélection Univ. V[LIGNE]
 
 <02-050>
-フルミネンセ[LIGNE]
+Fluminense[LIGNE]
 
 <02-051>
-ゴイアス[LIGNE]
+Goias[LIGNE]
 
 <02-052>
-アトレチコ[LIGNE]
+Atlético[LIGNE]
 
 <02-053>
-パルメイラス[LIGNE]
+Palmeiras[LIGNE]
 
 <02-054>
-ボタフォゴ[LIGNE]
+Botafogo[LIGNE]
 
 <02-055>
-タイ[LIGNE]
+Thaïlande[LIGNE]
 
 <02-056>
-ちゅうごく[LIGNE]
+Chine[LIGNE]
 
 <02-057>
-サウジアラビア[LIGNE]
+Arabie Saoudite[LIGNE]
 
 <02-058>
-かんこく[LIGNE]
+Corée[LIGNE]
 
 <02-059>
-アメリカ[LIGNE]
+Etats-Unis[LIGNE]
 
 <02-060>
-イングランド[LIGNE]
+Angleterre[LIGNE]
 
 <02-061>
-カメルーン[LIGNE]
+Cameroun[LIGNE]
 
 <02-062>
-アルゼンチン[LIGNE]
+Argentine[LIGNE]
 
 <02-063>
-オーストリア[LIGNE]
+Autriche[LIGNE]
 
 <02-064>
-ブラジル[LIGNE]
+Brésil[LIGNE]
 
 <02-065>
-フランス[LIGNE]
+France[LIGNE]
 
 <02-066>
-イタリア[LIGNE]
+Italie[LIGNE]
 
 <02-067>
-ドイツ[LIGNE]
+Allemagne[LIGNE]
 
 <02-068>
-オランダ[LIGNE]
+Pays-Bas[LIGNE]
 
 <02-069>
-UAE[LIGNE]
+EAU[LIGNE]
 
 <02-070>
-エジプト[LIGNE]
+Egypte[LIGNE]
 
 <02-071>
-イタリア[LIGNE]
+Italie[LIGNE]
 
 <02-072>
-モンテビデオ[LIGNE]
+Montevideo[LIGNE]
 
 <02-073>
-ボゴタ[LIGNE]
+Bogota[LIGNE]
 
 <02-074>
-ロサンゼルス[LIGNE]
+Los Angeles[LIGNE]
 
 <02-075>
-フェイエノールト[LIGNE]
+Feyenoord[LIGNE]
 
 <02-076>
-しんせいぺきん[LIGNE]
+Nouveau Pékin[LIGNE]
 
 <02-077>
-ボルドー[LIGNE]
+Bordeaux[LIGNE]
 
 <02-078>
-バイエルン[LIGNE]
+Bayern[LIGNE]
 
 <02-079>
-クラブせんばつ[LIGNE]
+Sélection de clubs[LIGNE]
 
 <02-080>
-サンパウロ[LIGNE]
+Sao Paulo[LIGNE]
 
 <02-081>
-デンマーク[LIGNE]
+Danemark[LIGNE]
 
 <02-082>
-ドイツ[LIGNE]
+Allemagne[LIGNE]
 
 <02-083>
-スターキャプテンズ[LIGNE]
+Star Captains[LIGNE]
 
 <02-084>
-スターウイングス[LIGNE]
+Star Wings[LIGNE]
 
 ; --- table 03 : tirs (78 entrées, 11 caractères max en japonais)
 

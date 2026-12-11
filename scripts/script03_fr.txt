@@ -1132,11 +1132,8 @@ contrôle ![LIGNE]
 dégage le ballon ![LIGNE]
 [FIN]
 
-<03-113>  ; BRUT (branchements)
-[CHOIX]けセぢフぢ[PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
-パス！[LIGNE]
-[FIN]
-
+<03-113>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-114>
 [PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
 laisse passer ![LIGNE]
@@ -1147,11 +1144,8 @@ laisse passer ![LIGNE]
 se tient prêt ![LIGNE]
 [FIN]
 
-<03-116>  ; BRUT (branchements)
-[CHOIX]しGぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-ボールをとった！[LIGNE]
-[FIN]
-
+<03-116>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-117>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
 est envoyé valser ![LIGNE]
@@ -1167,11 +1161,8 @@ ne peut pas l'arrêter ![LIGNE]
 et perd de sa puissance ![LIGNE]
 [FIN]
 
-<03-120>  ; BRUT (branchements)
-[CHOIX]し<JOUEUR_3>ぢ[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-とめた～！！[LIGNE]
-[FIN]
-
+<03-120>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-121>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
 plonge de toutes ses forces[LIGNE]
@@ -1211,44 +1202,29 @@ pousse aussitôt le ballon au [LIGNE]
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il dévie le ballon de justesse[LIGNE]
 [FIN]
 
-<03-130>  ; BRUT (branchements)
-[CHOIX]しまで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]パンチング！[LIGNE]
-[FIN]
-
-<03-131>  ; BRUT (branchements)
-[CHOIX]し1で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]とめた～～！[LIGNE]
-[FIN]
-
+<03-130>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-131>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-132>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh !?[LIGNE]
 Il pousse le gardien et le ball[LIGNE]
 au fond des filets !![LIGNE]
 [FIN]
 
-<03-133>  ; BRUT (branchements)
-[CHOIX]しンで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]はじいた！[LIGNE]
-[FIN]
-
+<03-133>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-134>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Oh ![LIGNE]
 <JOUEUR_ADV> n'a pas encore re[LIGNE]
 [FIN]
 
-<03-135>  ; BRUT (branchements)
-[CHOIX]こ□でぼでぱで[PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]しかし[LIGNE]
-いっぽおよばず！[LIGNE]
-[FIN]
-
-<03-136>  ; BRUT (branchements)
-[CHOIX]しプで[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-はじいた！[LIGNE]
-[FIN]
-
-<03-137>  ; BRUT (branchements)
-[CHOIX]し<EQUIPE_2>で[VITESSE:AB][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
-<MOT_BALLON>をおさえた！[LIGNE]
-[FIN]
-
+<03-135>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-136>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-137>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-138>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
 est trop court !![LIGNE]
@@ -1557,31 +1533,21 @@ la ligne !![LIGNE]
 rattraper <MOT_BALLON> !![LIGNE]
 [FIN]
 
-<03-196>  ; BRUT (branchements)
-[CHOIX]　ギべグべ[RIEN]べ[FIN]
-
-<03-197>  ; BRUT (branchements)
-[CHOIX]　[PORTRAIT:B2][PORTRAIT_FEN:B20C]ぼ[FIN]
-
+<03-196>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-197>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-198>
 [PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Le ballon heurte le mur[LIGNE]
 et perd de sa puissance ![LIGNE]
 [FIN]
 
-<03-199>  ; BRUT (branchements)
-[CHOIX]いカぼタぼ[CHOIX]うハぼヒぼレぼ”ぼ[CHOIX]うハぼ゜ぼばぼブぼ[FIN]
-
-<03-200>  ; BRUT (branchements)
-[CHOIX]え[CHOIX]ぼまガ・ガメガ{80}ガばガ<JOUEUR_2>ガ[FENETRE_8:B4]やギトギNギブギ[PORTRAIT:B5]しグ[PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1>のリードで[LIGNE]
-こうはんせんを　むかえます！[LIGNE]
-[FIN]
-
-<03-201>  ; BRUT (branchements)
-[CHOIX]かチグッグIグだグパグ<～>グ[PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]<EQUIPE>の[LIGNE]
-キックオフから[LIGNE]
-しあいかいしです[LIGNE]
-[FIN]
-
+<03-199>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-200>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-201>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-202>
 [PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]Oooooh ![LIGNE]
 Coup de sifflet de l'arbitre ![LIGNE]
@@ -1599,9 +1565,8 @@ accordé à[LIGNE]
 <EQUIPE> ![LIGNE]
 [FIN]
 
-<03-205>  ; BRUT (branchements)
-[CHOIX]あラゲリゲ．ゲRゲ[FIN]
-
+<03-205>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-206>
 [PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Nous passons désormais[LIGNE]
 à la mort subite[LIGNE]
@@ -2232,12 +2197,8 @@ Les frères Lee[LIGNE]
 lancent <TECH_ATT> ![LIGNE]
 [FIN]
 
-<03-326>  ; BRUT (branchements)
-[CHOIX]す2バトバ[PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]でた！[LIGNE]
-わかしまづくんのひぎ[LIGNE]
-さんかくとび！[LIGNE]
-[FIN]
-
+<03-326>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-327>
 [PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]La voilà ![LIGNE]
 La technique secrète de Ger[LIGNE]
@@ -2456,27 +2417,8 @@ centre ![LIGNE]
         <JOUEUR_2> !![LIGNE]
 [FIN]
 
-<03-368>  ; BRUT (branchements)
-[CHOIX]お<JOUEUR_E7>ボ<MOT_BALLON>ぱこぷ<MOT_TAI>ぷザぺホぽとパ[PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]・・・・・　・・・・・[LIGNE]
-[PORTRAIT_FEN:3C20]またか・・・[LIGNE]
-[PORTRAIT_FEN:3C21]キャプつば　に　とうじょうして[LIGNE]
-はや　5ねん・・・[LIGNE]
-[PORTRAIT_FEN:3C20]おもいおこせば　わたくしの[LIGNE]
-アナウンサーじんせいは[LIGNE]
-[PORTRAIT_FEN:3C21]ボタンおさないぞ　こうげき　との[LIGNE]
-たたかいでした[LIGNE]
-[PORTRAIT_FEN:3C27]ときには　ねむり・・・[LIGNE]
-[PORTRAIT_FEN:3C2C]ときには　いかり・・・[LIGNE]
-[PORTRAIT_FEN:3C21]そんな　おもいを[LIGNE]
-この　うたに　たくします！[LIGNE]
-[PORTRAIT_FEN:3C2B][PALETTE:00]きいてください！[LIGNE]
-なみだのチャーリー　[LIGNE]
-[PALETTE:02][PORTRAIT_FEN:3C0A][VITESSE:0A]　ボ～～タ～ン～～[LIGNE]
-　　　　おし～てよ～～～[LIGNE]
-[PORTRAIT_FEN:3C0A]　いますぐ～～～[LIGNE]
-　　　　あな～～た～～～～[LIGNE]
-[SAUT:AFC8]
-
+<03-368>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 <03-369>
 [PAUSE:01][VITESSE:00][PORTRAIT:04]          Grr !![LIGNE]
           Pas assez d'énergie ![LIGNE]
@@ -2535,8 +2477,305 @@ Face-à-face avec[LIGNE]
 le gardien ![LIGNE]
 [FIN]
 
-<03-380>  ; BRUT (branchements)
-[CHOIX]さチプトプヌプハプ[SAUT:E7C7]
+<03-380>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
+<03-381>  ; BRUT (branchements) : texte dans les blocs <03-Bxx> en fin de fichier
+; (texte dans le bloc ci-dessous)
 
-<03-381>  ; BRUT (branchements)
-[CHOIX]さチプトプヌプハプ[SAUT:E7C7]
+<03-B00>  ; BRUT : bloc 0x92B48-0x92B5E, entrées 03-113. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AB48][CHOIX:09:AB4E,AB5C]
+[ETIQ:AB4E][PORTRAIT_FEN:0111][PAUSE:01][VITESSE:00]<JOUEUR_1>[LIGNE]
+Passe ![LIGNE]
+[FIN][ETIQ:AB5C][ALLER:C7A5]
+
+<03-B01>  ; BRUT : bloc 0x92B81-0x92B99, entrées 03-116. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AB81][CHOIX:0C:AB87,ABF1]
+[ETIQ:AB87][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+Il prend le ballon ![LIGNE]
+[FIN]
+
+<03-B02>  ; BRUT : bloc 0x92BDA-0x92C4A, entrées 03-120. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:ABDA][CHOIX:0C:ABE0,ABF1]
+[ETIQ:ABE0][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+Arrêté !![LIGNE]
+[FIN][ETIQ:ABF1][CHOIX:0B:ABFB,ABFB,AC27,AC27]
+[ETIQ:ABFB][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]Bravo Wakabayashi ![LIGNE]
+Hors de la surface,[LIGNE]
+rien ne passe ![LIGNE]
+[FIN][ETIQ:AC27][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0111]Le voilà !![LIGNE]
+Super défense du[LIGNE]
+S.G.G.K. !![LIGNE]
+[FIN]
+
+<03-B03>  ; BRUT : bloc 0x92D19-0x92D42, entrées 03-130 03-131. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD19][CHOIX:0C:AD1F,ABF1]
+[ETIQ:AD1F][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il boxe ![LIGNE]
+[FIN][ETIQ:AD2E][CHOIX:0C:AD34,ABF1]
+[ETIQ:AD34][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Arrêté ![LIGNE]
+[FIN]
+
+<03-B04>  ; BRUT : bloc 0x92D68-0x92D7B, entrées 03-133. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD68][CHOIX:0C:AD6E,ABF1]
+[ETIQ:AD6E][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Repoussé ![LIGNE]
+[FIN]
+
+<03-B05>  ; BRUT : bloc 0x92D96-0x92DF6, entrées 03-135 03-136 03-137. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:AD96][CHOIX:0A:AD9E,ADB3,ADC8]
+[ETIQ:AD9E][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Mais[LIGNE]
+il est trop court ![LIGNE]
+[FIN][ETIQ:ADB3][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il défend avec ses tripes ![LIGNE]
+[FIN][ETIQ:ADC8][FIN][ETIQ:ADC9][CHOIX:0C:ADCF,ABF1]
+[ETIQ:ADCF][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+Repoussé ![LIGNE]
+[FIN][ETIQ:ADDF][CHOIX:0C:ADE5,ABF1]
+[ETIQ:ADE5][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+Il bloque le <MOT_BALLON> ![LIGNE]
+[FIN]
+
+<03-B06>  ; BRUT : bloc 0x932AD-0x93322, entrées 03-196 03-197. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B2AD][CHOIX:00:B2B5,B2B6,B2D3]
+[ETIQ:B2B5][FIN][ETIQ:B2B6][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il laisse passer[LIGNE]
+<JOUEUR_ADV>[LIGNE]
+et perd l'équilibre ![LIGNE]
+[FIN][ETIQ:B2D3][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Il laisse passer[LIGNE]
+<JOUEUR_ADV>[LIGNE]
+Il est à terre !![LIGNE]
+[FIN][ETIQ:B2EB][CHOIX:00:B2F3,B2F4,B30C]
+[ETIQ:B2F3][FIN][ETIQ:B2F4][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+et perd l'équilibre ![LIGNE]
+[FIN][ETIQ:B30C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_ADV>[LIGNE]
+Il est toujours à terre !![LIGNE]
+[FIN]
+
+<03-B07>  ; BRUT : bloc 0x93340-0x93707, entrées 03-199 03-200 03-201. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B340][CHOIX:02:B346,B350]
+[ETIQ:B346][CHOIX:03:B35A,B35B,B36A,B37F]
+[ETIQ:B350][CHOIX:03:B35A,B39C,B3AF,B3C5]
+[ETIQ:B35A][FIN][ETIQ:B35B][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5> arrive !![LIGNE]
+[FIN][ETIQ:B36A][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5>[LIGNE]
+et <JOUEUR_6>[LIGNE]
+l'encerclent ![LIGNE]
+[FIN][ETIQ:B37F][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_5>[LIGNE]
+<JOUEUR_6>[LIGNE]
+<JOUEUR_7> et les autres,[LIGNE]
+encerclé par <CHIFFRE> ![LIGNE]
+[FIN][ETIQ:B39C][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Sur <JOUEUR_1>,[LIGNE]
+<JOUEUR_5> au marquage ![LIGNE]
+[FIN][ETIQ:B3AF][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]Sur <JOUEUR_1>,[LIGNE]
+<JOUEUR_5> et[LIGNE]
+<JOUEUR_6> au marquage ![LIGNE]
+[FIN][ETIQ:B3C5][PORTRAIT_FEN:0112][VITESSE:00][PAUSE:01]<JOUEUR_1> est[LIGNE]
+encerclé par <JOUEUR_5> et[LIGNE]
+<CHIFFRE> joueurs !![LIGNE]
+[FIN][ETIQ:B3E1][CHOIX:04:B3FF,B41F,B43F,B462,B480,B4AF,B4DD,B4F6,B524,B554,B58E,B5C5,B5F3,B60C]
+[ETIQ:B3FF][PALETTE:00][PORTRAIT_FEN:0113][VITESSE:00][PAUSE:01]<EQUIPE_1> mène[LIGNE]
+à la mi-temps ![LIGNE]
+[FIN][ETIQ:B41F][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]<EQUIPE_2> mène[LIGNE]
+à la mi-temps...[LIGNE]
+[FIN][ETIQ:B43F][PORTRAIT_FEN:0111][VITESSE:00][PAUSE:01]Egalité à la pause,[LIGNE]
+on passe à la 2e mi-temps.[LIGNE]
+[FIN][ETIQ:B462][PORTRAIT_FEN:0116][VITESSE:00][PAUSE:01]<EQUIPE_1> est battu !![LIGNE]
+<EQUIPE_2>[LIGNE]
+bat <EQUIPE_1>[LIGNE]
+![LIGNE]
+[FIN][ETIQ:B480][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1> l'a fait ![LIGNE]
+Victoire sur <EQUIPE_2>,[LIGNE]
+qualifié pour[LIGNE]
+la finale !![LIGNE]
+[FIN][ETIQ:B4AF][PORTRAIT_FEN:0119][VITESSE:00][PAUSE:01]<EQUIPE_1> gagne ![LIGNE]
+Contre un géant,[LIGNE]
+Victoire sur <EQUIPE_2>,[LIGNE]
+le titre tant rêvé !![LIGNE]
+[FIN][ETIQ:B4DD][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1>[LIGNE]
+bat <EQUIPE_2>[LIGNE]
+!!![LIGNE]
+[FIN][ETIQ:B4F6][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]Egalité entre les deux,[LIGNE]
+le match va[LIGNE]
+en prolongation ![LIGNE]
+[FIN][ETIQ:B524][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]Les deux ont bien joué, mais[LIGNE]
+tout va se jouer[LIGNE]
+aux tirs au but ![LIGNE]
+[FIN][ETIQ:B554][PORTRAIT_FEN:0110][VITESSE:00][PAUSE:01]Egalité entre les deux,[LIGNE]
+Le match part en[LIGNE]
+prolongation[LIGNE]
+avec but en or !![LIGNE]
+[FIN][ETIQ:B58E][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_1> l'emporte[LIGNE]
+après un match acharné ![LIGNE]
+Un match qui restera[LIGNE]
+dans l'histoire !![LIGNE]
+[FIN][ETIQ:B5C5][PORTRAIT_FEN:0116][VITESSE:00][PAUSE:01]Ohhh non ![LIGNE]
+Hélas,[LIGNE]
+<EQUIPE_1> perd aux[LIGNE]
+tirs au but !![LIGNE]
+[FIN][ETIQ:B5F3][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_2>[LIGNE]
+bat <EQUIPE_1>[LIGNE]
+!!![LIGNE]
+[FIN][ETIQ:B60C][PORTRAIT_FEN:0115][VITESSE:00][PAUSE:01]<EQUIPE_2> gagne, acharné[LIGNE]
+après un match acharné ![LIGNE]
+Un match qui restera[LIGNE]
+dans l'histoire !![LIGNE]
+[FIN][ETIQ:B643][CHOIX:06:B651,B66F,B689,B6AA,B6CD,B6E3]
+[ETIQ:B651][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup d'envoi[LIGNE]
+de <EQUIPE>,[LIGNE]
+le match commence ![LIGNE]
+[FIN][ETIQ:B66F][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Début de la[LIGNE]
+2e mi-temps ![LIGNE]
+[FIN][ETIQ:B689][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup de sifflet,[LIGNE]
+prolongation ![LIGNE]
+[FIN][ETIQ:B6AA][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Début de la 2e mi-temps[LIGNE]
+de la prolongation ![LIGNE]
+[FIN][ETIQ:B6CD][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup d'envoi[LIGNE]
+Coup d'envoi ![LIGNE]
+[FIN][ETIQ:B6E3][PALETTE:00][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Prolongation[LIGNE]
+avec but en or[LIGNE]
+2e mi-temps ![LIGNE]
+[FIN]
+
+<03-B08>  ; BRUT : bloc 0x9375D-0x93791, entrées 03-205. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:B75D][CHOIX:01:B767,B768,B77E,B792]
+[ETIQ:B767][FIN][ETIQ:B768][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup d'envoi[LIGNE]
+Tireur no <～> :[LIGNE]
+<JOUEUR_1> ![LIGNE]
+[FIN][ETIQ:B77E][PORTRAIT_FEN:0120][VITESSE:00][PAUSE:01]Coup d'envoi[LIGNE]
+Penalty pour <JOUEUR_1> ![LIGNE]
+[FIN][ETIQ:B792][ENTREE:03-206]
+
+<03-B09>  ; BRUT : bloc 0x9432F-0x94389, entrées 03-326. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C32F][CHOIX:0D:C335,C354]
+[ETIQ:C335][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Le voilà ![LIGNE]
+Secret de Wakashimazu,[LIGNE]
+le Triangle Jump ![LIGNE]
+[FIN][ETIQ:C354][PAUSE:01][VITESSE:00][PORTRAIT_FEN:0112]Super secret de Wakashimaz[LIGNE]
+le Triangle Jump Garyu ![LIGNE]
+Le dragon furieux attaque ![LIGNE]
+[FIN]
+
+<03-B10>  ; BRUT : bloc 0x947A5-0x947A4, entrées . Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C7A5][ENTREE:03-365]
+
+<03-B11>  ; BRUT : bloc 0x947D7-0x94E48, entrées 03-368. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:C7D7][CHOIX:05:C7E7,C8E8,CA0A,CAEB,CBB9,CC5E,CD14]
+[ETIQ:C7E7][PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]..... .....[LIGNE]
+[PORTRAIT_FEN:3C20]Encore...[LIGNE]
+[PORTRAIT_FEN:3C21]Ca fait déjà 5 ans[LIGNE]
+que je suis dans Captain[LIGNE]
+[PORTRAIT_FEN:3C20]Tsubasa... Quand j'y repense,[LIGNE]
+ma carrière d'annonceur,[LIGNE]
+[PORTRAIT_FEN:3C21]ce fut une lutte contre[LIGNE]
+ceux qui n'appuient pas ![LIGNE]
+[PORTRAIT_FEN:3C27]Parfois, le sommeil...[LIGNE]
+[PORTRAIT_FEN:3C2C]Parfois, la colère...[LIGNE]
+[PORTRAIT_FEN:3C21]Tous ces sentiments,[LIGNE]
+je les mets dans cette chan[LIGNE]
+[PORTRAIT_FEN:3C2B][PALETTE:00]Ecoutez-moi ![LIGNE]
+Les larmes de Charlie[LIGNE]
+[PALETTE:02][ETIQ:C8AF][PORTRAIT_FEN:3C0A][VITESSE:0A]  Appuie-ie[LIGNE]
+     sur le bou-ton[LIGNE]
+[PORTRAIT_FEN:3C0A]  Tout de sui-te[LIGNE]
+     mon chéri-i[LIGNE]
+[ALLER:C8AF][ETIQ:C8E8][PAUSE:2D][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C08].....[LIGNE]
+[PORTRAIT_FEN:3C00]Appuyez sur le bouton[LIGNE]
+[PORTRAIT_FEN:3C08]..... .....[LIGNE]
+[PORTRAIT_FEN:3C00]Appuyez sur le bouton[LIGNE]
+[PORTRAIT_FEN:3C08]..... .....[LIGNE]
+.....[LIGNE]
+[PORTRAIT_FEN:3C00]Appuyez sur le bouton[LIGNE]
+[PORTRAIT_FEN:3C08]..... .....[LIGNE]
+..... .....[LIGNE]
+[PORTRAIT_FEN:3C12][LIGNE]
+        !![LIGNE]
+[PORTRAIT_FEN:3C1C][LIGNE]
+    Raaaaaaaaah !![LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C16]Qu'est-ce que tu traînes ![LIGNE]
+Appuie donc sur ce bouton ![LIGNE]
+[PORTRAIT_FEN:3C1C]Moi, je suis un vrai[LIGNE]
+de la capitale ![LIGNE]
+[PORTRAIT_FEN:3C14]Avant de te faire mal,[LIGNE]
+appuie sur ce bouton ![LIGNE]
+[ETIQ:C9EC][PORTRAIT_FEN:3C1C][LIGNE]
+        Nom d'un chien ![LIGNE]
+[PORTRAIT_FEN:3C1C][LIGNE]
+Et puis quoi encore ![LIGNE]
+[ALLER:C9EC][ETIQ:CA0A][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C27]..... .....[LIGNE]
+[PORTRAIT_FEN:3C27]zzz... zzz...[LIGNE]
+... rrr... rrr...[LIGNE]
+[PORTRAIT_FEN:3C27]..... .....[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C12][LIGNE]
+        Hein ![LIGNE]
+[PORTRAIT_FEN:3C2B]Oups... ça a déjà[LIGNE]
+commencé ?[LIGNE]
+[PALETTE:00][PORTRAIT_FEN:3C01][LIGNE]
+     ...Hum hum ![LIGNE]
+[PORTRAIT_FEN:3C00]Et voici le coup d'envoi[LIGNE]
+[PORTRAIT_FEN:3C08]..... .....[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C02][LIGNE]
+  Hein ?[LIGNE]
+[PORTRAIT_FEN:3C2B]Ben alors ?[LIGNE]
+Tu n'as pas encore appuyé ![LIGNE]
+[ETIQ:CAC2][PORTRAIT_FEN:3C2E]Grrrr...[LIGNE]
+Tu m'as eu ![LIGNE]
+[PORTRAIT_FEN:3C26]C'est trop injuste ![LIGNE]
+[ALLER:CAC2][ETIQ:CAEB][PAUSE:2D][PALETTE:01][VITESSE:05][PORTRAIT_FEN:3C08]..... .....[LIGNE]
+[PORTRAIT_FEN:3C00][PALETTE:00]Mes notes du jour :[LIGNE]
+[PORTRAIT_FEN:B400]pane kezote ebofu pimo achi[LIGNE]
+rimeto rahi ugikari ne kuka[LIGNE]
+[PORTRAIT_FEN:3C00]Bonne chance à tous ![LIGNE]
+[PORTRAIT_FEN:3C08][PALETTE:01]..... .....[LIGNE]
+[PORTRAIT_FEN:3C23][PALETTE:02]Je blague ![LIGNE]
+Il n'y a pas de mot de passe ![LIGNE]
+[PORTRAIT_FEN:3C25]Toi qui as tout noté en vites[LIGNE]
+merci pour l'effort ![LIGNE]
+[ETIQ:CB93][PORTRAIT_FEN:3C29]Ha ha ![LIGNE]
+[PORTRAIT_FEN:3C23]Tu t'es fait avoir ![LIGNE]
+     Tu t'es fait avoir ![LIGNE]
+[ALLER:CB93][ETIQ:CBB9][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]..... .....[LIGNE]
+[PORTRAIT_FEN:3C28].....[LIGNE]
+[PORTRAIT_FEN:3C21]..... .....[LIGNE]
+[PORTRAIT_FEN:3C28].....[LIGNE]
+[PORTRAIT_FEN:3C22]..... .....[LIGNE]
+[PORTRAIT_FEN:3C26].....[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C02][LIGNE]
+          Ahh ![LIGNE]
+[PORTRAIT_FEN:3C04]Ce silence,[LIGNE]
+je ne le supporte pas ![LIGNE]
+[ETIQ:CC2C][PORTRAIT_FEN:3C1E]Vite, je t'en prie ![LIGNE]
+     Appuie sur le bouton ![LIGNE]
+[PORTRAIT_FEN:3C1F]  Please ![LIGNE]
+  Please ![LIGNE]
+[ALLER:CC2C][ETIQ:CC5E][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]..... .....[LIGNE]
+[PORTRAIT_FEN:3C20].....[LIGNE]
+Quand je reste sans rien dir[LIGNE]
+[PORTRAIT_FEN:3C20]je m'endors tout de suite,[LIGNE]
+moi...[LIGNE]
+[PORTRAIT_FEN:3C0B]Ah, pour ne pas dormir,[LIGNE]
+je vais chanter ![LIGNE]
+[PORTRAIT_FEN:3C0A]Dodo-o[LIGNE]
+  l'enfant do-o... do...[LIGNE]
+[ETIQ:CCD9][PORTRAIT_FEN:3C27]  Rrrr-...[LIGNE]
+        Rrrr-...[LIGNE]
+[PORTRAIT_FEN:3C27]        zzz... zzz...[LIGNE]
+  zzz...[LIGNE]
+[ALLER:CCD9][ETIQ:CD14][PAUSE:01][VITESSE:05][PALETTE:01][PORTRAIT_FEN:3C28]..... .....[LIGNE]
+[PORTRAIT_FEN:3C20]..... Je me sens seul.[LIGNE]
+[PORTRAIT_FEN:3C22]Tu sais, je vis toujours[LIGNE]
+en déplacement,[LIGNE]
+[PORTRAIT_FEN:3C21]alors c'est dur de trouver...[LIGNE]
+Tu vois... une...[LIGNE]
+[PALETTE:02][PORTRAIT_FEN:3C0B]petite amie ![LIGNE]
+[PORTRAIT_FEN:3C24]Tsubasa a de la chance,[LIGNE]
+il a Sanae...[LIGNE]
+[PORTRAIT_FEN:3C01]Je vous en prie, vous tous ![LIGNE]
+Tendez-moi la main ![LIGNE]
+[PALETTE:01][PORTRAIT_FEN:3C09]Vos lettres d'amour[LIGNE]
+pour moi, c'est ici :[LIGNE]
+[PORTRAIT_FEN:C80B][PALETTE:00]Code postal 102[LIGNE]
+Chiyoda, Kudankita 4-1-34[LIGNE]
+[PORTRAIT_FEN:C80B]Tecmo SA[LIGNE]
+Service I Love Charlie[LIGNE]
+[ETIQ:CE22][PORTRAIT_FEN:3C09][PALETTE:02]J'attends vos lettres ![LIGNE]
+[PORTRAIT_FEN:3C03]Avec une photo, hein ![LIGNE]
+[ALLER:CE22]
+
+<03-B12>  ; BRUT : bloc 0x94F47-0x94F5C, entrées 03-381. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].
+[ETIQ:CF47][CHOIX:0B:CF51,CF54,CF57,CF5A]
+[ETIQ:CF51][ALLER:C7E7][ETIQ:CF54][ALLER:C8E8][ETIQ:CF57][ALLER:CA0A][ETIQ:CF5A][ALLER:CAEB]

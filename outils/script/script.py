@@ -86,8 +86,9 @@ def extraire():
         lignes = ['; Script %s (table 0x%X) - japonais. Généré par outils\\script\\script.py extraire.' % (s[0], s[1])]
         for i, a, f, brut in entrees(rom, s):
             lignes.append('')
-            lignes.append('<%s-%02d>  ; 0x%X%s' % (s[0], i, a, '  BRUT (branchements, pas encore réinsérable)' if brut else ''))
-            lignes.append(decoder(rom[a:f], TBL_JP).rstrip('\n'))
+            lignes.append('<%s-%02d>  ; 0x%X%s' % (s[0], i, a, '  ; BRUT (branchements) : voir le bloc <%s-Bxx>' % s[0] if brut else ''))
+            lignes.append(decoder(rom[a:f], TBL_JP).rstrip('\n') if not brut else '; (texte dans le bloc ci-dessous)')
+        lignes += texte_blocs(rom, s)
         p = chemin('scripts', 'script%s_jp.txt' % s[0])
         open(p, 'w', encoding='utf-8').write('\n'.join(lignes) + '\n'); print('écrit', p)
 
@@ -115,6 +116,7 @@ def lire_fr(p):
         l = l.rstrip('\r\n')
         m = re.match(r'^<(\d\d)-(\d+)>', l)
         if m: cle = (m.group(1), int(m.group(2))); ent[cle] = []; continue
+        if re.match(r'^<\d\d-B\d\d>', l): cle = None; continue          # bloc BRUT : lu par lire_blocs
         if l.startswith(';') or cle is None: continue
         ent[cle].append(l)
     return {k: '\n'.join(v).strip() for k, v in ent.items() if '\n'.join(v).strip()}
@@ -139,8 +141,8 @@ def inserer(rom, enc):
         for (num, i), txt in sorted(fr.items()):
             if num != s[0]: continue
             a, f, brut = ent[i]
+            if brut: continue                          # entrée à branchements : gérée par les blocs (<NN-Bkk>)
             if _pareil(txt, orig[a:f]): continue      # resté en japonais : texte d'origine
-            if brut: raise ValueError('<%s-%02d> : entrée à branchements, pas encore gérée' % (num, i))
             b = encoder(txt, enc)
             if b[-1:] not in (b'\xf8', b'\xfe'): b += b'\xf8'
             if f - a < 4: raise ValueError('<%s-%02d> : entrée trop courte pour le saut' % (num, i))
@@ -150,6 +152,7 @@ def inserer(rom, enc):
             snes = ((pos // 0x8000) << 16) | 0x8000 | (pos & 0x7FFF)
             rom[a:a+4] = bytes([0xFD, snes & 0xFF, (snes >> 8) & 0xFF, snes >> 16])
             pos += len(b); n += 1
+        pos = inserer_blocs(rom, enc, s, orig, p, pos)
     print('textes réinsérés :', n, 'entrées, %d octets' % (pos - DEBUT_FR))
 
 # ---------------------------------------------------------------------------
@@ -207,6 +210,126 @@ def fusionner():
         if manque: print('script %s : segments non traduits (entrées ignorées à la réinsertion si japonais) :' % s[0], ' '.join(manque[:20]), '...' if len(manque) > 20 else '')
         q = chemin('scripts', 'script%s_fr.txt' % s[0])
         open(q, 'w', encoding='utf-8').write('\n'.join(out) + '\n'); print('écrit', q, '(%d entrées)' % n)
+
+# ---------------------------------------------------------------------------
+#  Entrées à branchements (BRUT) : FB = saut 16 bits, FF t = choix (t = type de condition, puis K[t] adresses 16 bits).
+#  Tout le code atteint depuis ces entrées est extrait en blocs <NN-Bkk> (segments contigus) avec :
+#    [ETIQ:AAAA]  point d'arrivée d'une branche (adresse d'origine)     [ALLER:AAAA]  saut (FB)
+#    [CHOIX:tt:AAAA,BBBB,…]  choix (FF)                                  [ENTREE:NN-EE] le bloc rejoint une entrée normale
+#  À la réinsertion, tous les blocs d'un script sont assemblés d'un seul tenant dans une banque libre, les adresses
+#  recalculées, et chaque entrée BRUT reçoit le saut long FD à son adresse d'origine.
+# ---------------------------------------------------------------------------
+K_FF = {0: 3, 1: 4, 2: 2, 3: 4, 4: 14, 5: 7, 6: 6, 7: 110, 8: 2, 9: 2, 10: 3, 11: 4, 12: 2, 13: 2}
+SPECIAL = re.compile(r'(\[ETIQ:[0-9A-F]{4}\]|\[ALLER:[0-9A-F]{4}\]|\[CHOIX:[0-9A-F]{2}:[0-9A-F,]+\]|\[ENTREE:\d\d-\d+\])')
+
+def _adr(bank, v): return bank + v - 0x8000
+
+def blocs(rom, s):
+    """(segments [(début, fin_exclue)], étiquettes {fichier}, inclusions {fichier: n° entrée}, entrées BRUT {fichier: n°})"""
+    E = entrees(rom, s); bank = s[3]
+    brut = {a: i for i, a, f, b in E if b}; normal = {a: i for i, a, f, b in E if not b}
+    R = set(); lab = set(brut); inc = {}; work = list(brut); vu = set()
+    while work:
+        x = work.pop()
+        if x in vu: continue
+        vu.add(x)
+        while x not in R:
+            if x in normal and x not in brut: inc[x] = normal[x]; break
+            c = rom[x]
+            if c == 0xFB:
+                t = _adr(bank, int.from_bytes(rom[x+1:x+3], 'little')); R.update(range(x, x+3)); lab.add(t); work.append(t); break
+            if c == 0xFF:
+                k = K_FF[rom[x+1]]; R.update(range(x, x+2+2*k))
+                for j in range(k):
+                    t = _adr(bank, int.from_bytes(rom[x+2+2*j:x+4+2*j], 'little')); lab.add(t); work.append(t)
+                break
+            n = 1 + PARAM.get(c, 0); R.update(range(x, x+n)); x += n
+            if c in FIN: break
+    seg = []
+    for x in sorted(R):
+        if seg and x == seg[-1][1]: seg[-1][1] = x + 1
+        else: seg.append([x, x + 1])
+    fins = {f for d, f in seg}
+    seg += [[x, x] for x in inc if x not in fins]          # entrée normale atteinte par un saut seulement
+    seg.sort()
+    return seg, lab, inc, brut
+
+def decoder_bloc(rom, s, deb, fin, lab, inc):
+    bank = s[3]; out = []; x = deb
+    while x < fin:
+        if x in lab: out.append('[ETIQ:%04X]' % (0x8000 + x - bank))
+        c = rom[x]
+        if c == 0xFB:
+            out.append('[ALLER:%04X]' % int.from_bytes(rom[x+1:x+3], 'little')); x += 3; continue
+        if c == 0xFF:
+            t = rom[x+1]; k = K_FF[t]
+            out.append('[CHOIX:%02X:%s]\n' % (t, ','.join('%04X' % int.from_bytes(rom[x+2+2*j:x+4+2*j], 'little') for j in range(k))))
+            x += 2 + 2*k; continue
+        n = 1 + PARAM.get(c, 0); out.append(decoder(rom[x:x+n], TBL_JP)); x += n
+    if fin in inc:
+        if fin in lab: out.append('[ETIQ:%04X]' % (0x8000 + fin - bank))
+        out.append('[ENTREE:%s-%02d]' % (s[0], inc[fin]))
+    return ''.join(out)
+
+def texte_blocs(rom, s):
+    seg, lab, inc, brut = blocs(rom, s); L = []
+    for k, (d, f) in enumerate(seg):
+        ent = sorted(brut[a] for a in brut if d <= a < f)
+        L += ['', '<%s-B%02d>  ; BRUT : bloc 0x%X-0x%X, entrées %s. Garder tels quels [ETIQ] [ALLER] [CHOIX] [ENTREE].'
+              % (s[0], k, d, f - 1, ' '.join('%s-%02d' % (s[0], e) for e in ent)), decoder_bloc(rom, s, d, f, lab, inc).rstrip('\n')]
+    return L
+
+def lire_blocs(p, num):
+    d = {}; cle = None
+    for l in open(p, encoding='utf-8-sig'):
+        l = l.rstrip('\r\n'); m = re.match(r'^<(\d\d)-B(\d\d)>', l)
+        if m: cle = int(m.group(2)) if m.group(1) == num else None; d.setdefault(cle, []); continue
+        if re.match(r'^<\d\d-\d+>', l): cle = None; continue
+        if cle is None or l.startswith(';'): continue
+        d[cle].append(l)
+    return {k: '\n'.join(v) for k, v in d.items() if k is not None}
+
+def inserer_blocs(rom, enc, s, orig, p, pos, forcer=False):
+    seg, lab, inc, brut = blocs(orig, s)
+    if not seg: return pos
+    jp = {k: decoder_bloc(orig, s, d, f, lab, inc) for k, (d, f) in enumerate(seg)}
+    fr = lire_blocs(p, s[0])
+    if not forcer and all(re.sub(r'\s', '', fr.get(k, jp[k])) == re.sub(r'\s', '', jp[k]) for k in jp): return pos   # rien de traduit
+    ent_fr = lire_fr(p); E = {i: (a, f) for i, a, f, b in entrees(orig, s)}
+    def code_entree(i):
+        a, f = E[i]; t = ent_fr.get((s[0], i))
+        if t is None or _pareil(t, orig[a:f]): return bytes(orig[a:f])
+        b = encoder(t, enc)
+        return b if b[-1:] in (b'\xf8', b'\xfe') else b + b'\xf8'
+    # assemblage : passe 1 (tailles) puis passe 2 (adresses), tout dans une seule banque
+    def assembler(base):
+        out = bytearray(); pos_lab = {}; fix = []
+        for k in range(len(seg)):
+            t = fr.get(k, jp[k]); traduit = re.sub(r'\s', '', t) != re.sub(r'\s', '', jp[k])
+            e = enc if traduit else INV_JP
+            for m in SPECIAL.split(t.replace('\r', '').replace('\n', '')):
+                if not m: continue
+                if m.startswith('[ETIQ:'): pos_lab[int(m[6:10], 16)] = len(out)
+                elif m.startswith('[ALLER:'): out.append(0xFB); fix.append((len(out), int(m[7:11], 16))); out += b'\0\0'
+                elif m.startswith('[CHOIX:'):
+                    t_, l_ = m[7:-1].split(':'); out += bytes([0xFF, int(t_, 16)])
+                    for v in l_.split(','): fix.append((len(out), int(v, 16))); out += b'\0\0'
+                elif m.startswith('[ENTREE:'): out += code_entree(int(m[8:-1].split('-')[1]))
+                else: out += encoder(m, e)
+        for o, v in fix:
+            if v not in pos_lab: raise ValueError('script %s : étiquette %04X absente des blocs' % (s[0], v))
+            a = base + pos_lab[v]; out[o:o+2] = (0x8000 | (a & 0x7FFF)).to_bytes(2, 'little')
+        return out, pos_lab
+    taille = len(assembler(0)[0])
+    if (pos & 0x7FFF) + taille > 0x8000: pos = (pos | 0x7FFF) + 1
+    assert pos + taille <= FIN_FR, 'plus de place pour les blocs'
+    out, pos_lab = assembler(pos)
+    rom[pos:pos+len(out)] = out
+    for a, i in brut.items():                                  # saut long à l'adresse d'origine de chaque entrée BRUT
+        v = 0x8000 + a - s[3]; snes = ((pos + pos_lab[v]) // 0x8000 << 16) | 0x8000 | ((pos + pos_lab[v]) & 0x7FFF)
+        rom[a:a+4] = bytes([0xFD, snes & 0xFF, (snes >> 8) & 0xFF, snes >> 16])
+    print('script %s : blocs BRUT réinsérés (%d octets)' % (s[0], len(out)))
+    return pos + len(out)
 
 if __name__ == '__main__':
     cmd = sys.argv[1:2]
