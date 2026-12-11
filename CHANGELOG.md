@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Lettre parasite devant les noms sous bsnes, checksum de la ROM** (`HASHFIX`)
+**Lettre parasite devant les noms sous bsnes, checksum de la ROM** (`96fec7d`)
 
 - Sous bsnes, un « Y » apparaissait parfois devant les noms de l'intro (« YGENZO WAKABAYASHI »), pas sous Mesen. Cause probable : quand le jeu envoyait des espaces seules ou en fin de ligne, la VWF les affichait sans effacer leurs colonnes, qui montraient alors ce qui traînait en mémoire. Mesen démarre avec une mémoire à zéro, ce qui cachait le défaut. Plus revu en 5 lancements sous bsnes, à surveiller sur la vraie console. (signalé et testé par Hiei- ; Claude)
 - Le checksum de l'en-tête de la ROM est maintenant recalculé à chaque construction. La console ne le vérifie pas, mais certains linkers, menus de cartouche et émulateurs le signalent. (demandé par Hiei- ; Claude)
