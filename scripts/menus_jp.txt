@@ -1,0 +1,2187 @@
+; Textes des menus - japonais. Un bloc <M-adresse> par texte ; « ; fenêtres FF:choix …, largeur N » = cases disponibles
+; (police à largeur fixe : 1 caractère = 1 case). Codes [M_xx:params] et {xx} à garder tels quels.
+; Toutes les entrées sont présentes ; un texte laissé en japonais garde le texte d'origine.
+
+<M-C05D>  ; fenêtres 00:0 1F:0 21:0 22:0, largeur 7
+じょうほう
+
+<M-C063>  ; fenêtres 00:1 1F:1 21:1 22:1 3E:0, largeur 7
+チームデータ
+
+<M-C06A>  ; fenêtres 00:2 1F:2 21:2, largeur 7
+さくせん
+
+<M-C06F>  ; fenêtres 00:3 1F:3 21:3 22:2, largeur 7
+キックオフ
+
+<M-C075>  ; fenêtres 01:0 66:0 6A:0 86:0 87:0 8B:0 E0:0 E1:0 E2:0 E3:0 E4:0 E5:0 E6:0 E7:0 EE:0 EF:0 F0:0 F1:0 F2:0 F3:0 F4:0 F5:0 F6:0 F7:0, largeur 6
+[M_E6:1001]　
+
+<M-C07A>  ; fenêtres 02:0 03:0, largeur 22
+よし　いこう！　いこうぜ　みんな！！
+
+<M-C08D>  ; fenêtres 02:1 03:1, largeur 22
+おう！
+
+<M-C091>  ; fenêtres 04:0, largeur 27
+ざんねんだったな。
+
+<M-C09B>  ; fenêtres 04:1, largeur 27
+さいせんを　ようきゅうするか？
+
+<M-C0AB>  ; fenêtres 04:2 34:1 3C:1 86:3, largeur 14
+はい
+
+<M-C0AE>  ; fenêtres 04:3 34:2 3C:2 86:4, largeur 9
+いいえ
+
+<M-C0B2>  ; fenêtres 05:0, largeur 14
+モードを　えらんでください
+
+<M-C0C0>  ; fenêtres 06:0, largeur 10
+⚽プレイほうほう⚽
+
+<M-C0CA>  ; fenêtres 06:1 8A:11 8A:13 8A:15, largeur 2
+1P
+
+<M-C0CD>  ; fenêtres 06:2, largeur 9
+2Pたいせん
+
+<M-C0D4>  ; fenêtres 06:3, largeur 9
+2Pきょうりょく
+
+<M-C0DD>  ; fenêtres 07:0, largeur 10
+⚽チームのタイプ⚽
+
+<M-C0E7>  ; fenêtres 07:1, largeur 9
+クラブチーム
+
+<M-C0EE>  ; fenêtres 07:2, largeur 9
+だいひょうチーム
+
+<M-C0F7>  ; fenêtres 07:3, largeur 9
+エディットチーム
+
+<M-C100>  ; fenêtres 08:0 7B:0, largeur 10
+⚽チームセレクト⚽
+
+<M-C10A>  ; fenêtres 08:1 7B:1, largeur 9
+1P　マニュアル
+
+<M-C113>  ; fenêtres 08:2 08:4 7B:2 7B:4, largeur 6
+オート
+
+<M-C117>  ; fenêtres 08:3, largeur 9
+2P　マニュアル
+
+<M-C120>  ; fenêtres 7B:3, largeur 9
+COMマニュアル
+
+<M-C129>  ; fenêtres 09:0, largeur 10
+⚽しあいじかん⚽
+
+<M-C132>  ; fenêtres 09:1, largeur 10
+ハーフ[M_E6:05]ふん
+
+<M-C13A>  ; fenêtres 0B:0, largeur 11
+[M_E6:1400]
+
+<M-C13E>  ; fenêtres 0B:1, largeur 11
+[M_E6:1401]
+
+<M-C142>  ; fenêtres 0B:2, largeur 11
+[M_E6:1402]
+
+<M-C146>  ; fenêtres 0B:3, largeur 11
+[M_E6:1403]
+
+<M-C14A>  ; fenêtres 0B:4, largeur 11
+[M_E6:1404]
+
+<M-C14E>  ; fenêtres 0B:5, largeur 11
+[M_E6:1405]
+
+<M-C152>  ; fenêtres 0B:6, largeur 11
+[M_E6:1406]
+
+<M-C156>  ; fenêtres 0B:7, largeur 11
+[M_E6:1407]
+
+<M-C15A>  ; fenêtres 0B:8, largeur 11
+[M_E6:1408]
+
+<M-C15E>  ; fenêtres 0B:9, largeur 11
+[M_E6:1409]
+
+<M-C162>  ; fenêtres 0A:0, largeur 9
+[M_EF:0A]
+
+<M-C165>  ; fenêtres 0A:1, largeur 9
+[M_EF:09]
+
+<M-C168>  ; fenêtres 0A:2, largeur 9
+[M_EF:08]
+
+<M-C16B>  ; fenêtres 0A:3, largeur 9
+[M_EF:07]
+
+<M-C16E>  ; fenêtres 0A:4, largeur 9
+[M_EF:06]
+
+<M-C171>  ; fenêtres 0A:5, largeur 9
+[M_EF:05]
+
+<M-C174>  ; fenêtres 0A:6, largeur 9
+[M_EF:04]
+
+<M-C177>  ; fenêtres 0A:7, largeur 9
+[M_EF:03]
+
+<M-C17A>  ; fenêtres 0A:8, largeur 9
+[M_EF:02]
+
+<M-C17D>  ; fenêtres 0A:9, largeur 9
+[M_EF:01]
+
+<M-C180>  ; fenêtres F9:0, largeur 5
+ワンツー
+
+<M-C185>  ; fenêtres 0A:10, largeur 9
+[M_EF:00]
+
+<M-C188>  ; fenêtres 30:1 43:1, largeur 9
+[M_D4:01]こ
+
+<M-C18C>  ; fenêtres 30:2 43:2, largeur 9
+[M_D4:01]け
+
+<M-C190>  ; fenêtres 30:3 43:3, largeur 9
+[M_D4:01]く
+
+<M-C194>  ; fenêtres 30:4 43:4, largeur 9
+[M_D4:01]き
+
+<M-C198>  ; fenêtres 30:5 43:5, largeur 9
+[M_D4:01]か
+
+<M-C19C>  ; fenêtres 30:6 43:6, largeur 9
+[M_D4:01]お
+
+<M-C1A0>  ; fenêtres 30:7 43:7, largeur 9
+[M_D4:01]え
+
+<M-C1A4>  ; fenêtres 30:8 43:8, largeur 9
+[M_D4:01]う
+
+<M-C1A8>  ; fenêtres 30:9 43:9, largeur 9
+[M_D4:01]い
+
+<M-C1AC>  ; fenêtres 30:10 43:10, largeur 9
+[M_D4:01]あ
+
+<M-C1B0>  ; fenêtres 43:11, largeur 9
+[M_D4:01]　
+
+<M-C1B4>  ; fenêtres FA:0, largeur 11
+＋ボタンで　カーソルを
+
+<M-C1C0>  ; fenêtres FA:1, largeur 11
+いどうして
+
+<M-C1C6>  ; fenêtres FA:2, largeur 11
+あいてを　えらんで
+
+<M-C1D0>  ; fenêtres FA:3, largeur 11
+ください
+
+<M-C1D5>  ; fenêtres FB:0, largeur 15
+まわりにみかたが　いないので
+
+<M-C1E4>  ; fenêtres FB:1, largeur 15
+ワンツー　できません
+
+<M-C1EF>  ; fenêtres 41:1 42:1, largeur 14
+[M_E6:1000]　
+
+<M-C1F4>  ; fenêtres 79:0, largeur 9
+ペナルティキック
+
+<M-C1FD>  ; fenêtres 16:0, largeur 14
+[M_E6:1D02]
+
+<M-C201>  ; fenêtres 7A:0, largeur 15
+[M_E6:1D03]
+
+<M-C205>  ; fenêtres 53:0, largeur 8
+[M_D4:05]
+
+<M-C208>  ; fenêtres 53:1, largeur 8
+[M_D4:06]
+
+<M-C20B>  ; fenêtres 0F:0, largeur 11
+[M_E6:1500]
+
+<M-C20F>  ; fenêtres 0F:1, largeur 11
+[M_E6:1501]
+
+<M-C213>  ; fenêtres 0F:2, largeur 11
+[M_E6:1502]
+
+<M-C217>  ; fenêtres 0F:3, largeur 11
+[M_E6:1503]
+
+<M-C21B>  ; fenêtres 0F:4, largeur 11
+[M_E6:1504]
+
+<M-C21F>  ; fenêtres 0F:5, largeur 11
+[M_E6:1505]
+
+<M-C223>  ; fenêtres 0F:6, largeur 11
+[M_E6:1506]
+
+<M-C227>  ; fenêtres 0F:7, largeur 11
+[M_E6:1507]
+
+<M-C22B>  ; fenêtres 0F:8, largeur 11
+[M_E6:1508]
+
+<M-C22F>  ; fenêtres 0F:9, largeur 11
+[M_E6:1509]
+
+<M-C233>  ; fenêtres 0D:1 0E:1 11:1, largeur 8
+[M_E6:1B]
+
+<M-C236>  ; fenêtres 0C:3 0D:3, largeur 9
+[M_E6:16]
+
+<M-C239>  ; fenêtres 0E:2 10:2 11:3 13:3, largeur 9
+[M_E6:17]
+
+<M-C23C>  ; fenêtres 0C:0 10:0 13:0, largeur 8
+[M_E6:1800]
+
+<M-C240>  ; fenêtres 0D:0 0E:0 11:0, largeur 8
+[M_E6:1801]
+
+<M-C244>  ; fenêtres 0C:2 13:2, largeur 2
+[M_E6:1900]
+
+<M-C248>  ; fenêtres 0D:2 11:2, largeur 2
+[M_E6:1904]
+
+<M-C24C>  ; fenêtres 14:0, largeur 11
+くっ！
+
+<M-C250>  ; fenêtres 14:1, largeur 11
+データが
+
+<M-C255>  ; fenêtres 14:2, largeur 11
+きえてしまった！！
+
+<M-C25F>  ; fenêtres 12:0, largeur 13
+[M_E6:0000]
+
+<M-C263>  ; fenêtres 12:1, largeur 13
+[M_E6:0001]
+
+<M-C267>  ; fenêtres 12:2, largeur 13
+[M_E6:0002]
+
+<M-C26B>  ; fenêtres 12:3, largeur 13
+[M_E6:0003]
+
+<M-C26F>  ; fenêtres 12:4, largeur 13
+[M_E6:0004]
+
+<M-C273>  ; fenêtres 12:5, largeur 13
+[M_E6:0005]
+
+<M-C277>  ; fenêtres 12:6, largeur 13
+[M_E6:0006]
+
+<M-C27B>  ; fenêtres 12:7, largeur 13
+[M_E6:0007]
+
+<M-C27F>  ; fenêtres 12:8, largeur 13
+[M_E6:0008]
+
+<M-C283>  ; fenêtres 12:9, largeur 13
+[M_E6:0009]
+
+<M-C287>  ; fenêtres 12:10, largeur 6
+[M_E6:000A]
+
+<M-C28B>  ; fenêtres 12:11, largeur 6
+[M_E6:000B]
+
+<M-C28F>  ; fenêtres 12:12, largeur 6
+[M_E6:000C]
+
+<M-C293>  ; fenêtres 12:13, largeur 6
+[M_E6:000D]
+
+<M-C297>  ; fenêtres 12:14, largeur 6
+[M_E6:000E]
+
+<M-C29B>  ; fenêtres 12:15, largeur 6
+[M_E6:000F]
+
+<M-C29F>  ; fenêtres 12:16, largeur 6
+[M_E6:0010]
+
+<M-C2A3>  ; fenêtres 12:17, largeur 6
+[M_E6:0011]
+
+<M-C2A7>  ; fenêtres 12:18, largeur 6
+[M_E6:0012]
+
+<M-C2AB>  ; fenêtres 12:19, largeur 6
+[M_E6:0013]
+
+<M-C2AF>  ; fenêtres 7C:2 7D:3 7E:4, largeur 3
+[M_D5:00]　
+
+<M-C2B3>  ; fenêtres 7C:3 7D:4 7E:5, largeur 3
+[M_D5:01]　
+
+<M-C2B7>  ; fenêtres 7D:5 7E:6, largeur 3
+[M_D5:02]　
+
+<M-C2BB>  ; fenêtres 7E:7, largeur 3
+[M_D5:03]　
+
+<M-C2BF>  ; fenêtres 7F:2, largeur 3
+[M_D5:00]あ
+
+<M-C2C3>  ; fenêtres 7F:3, largeur 3
+[M_D5:01]あ
+
+<M-C2C7>  ; fenêtres BC:2 BD:3, largeur 3
+[M_D5:00]い
+
+<M-C2CB>  ; fenêtres BC:3 BD:4, largeur 3
+[M_D5:01]い
+
+<M-C2CF>  ; fenêtres BD:5, largeur 3
+[M_D5:02]い
+
+<M-C2D3>  ; fenêtres CC:2 CD:3, largeur 3
+[M_D5:00]う
+
+<M-C2D7>  ; fenêtres CC:3 CD:4, largeur 3
+[M_D5:01]う
+
+<M-C2DB>  ; fenêtres CD:5, largeur 3
+[M_D5:02]う
+
+<M-C2DF>  ; fenêtres 81:2, largeur 3
+[M_D5:00]え
+
+<M-C2E3>  ; fenêtres 81:3, largeur 3
+[M_D5:01]え
+
+<M-C2E7>  ; fenêtres 82:2, largeur 3
+[M_D5:00]お
+
+<M-C2EB>  ; fenêtres 82:3, largeur 3
+[M_D5:01]お
+
+<M-C2EF>  ; fenêtres 83:2, largeur 3
+[M_D5:00]か
+
+<M-C2F3>  ; fenêtres 83:3, largeur 3
+[M_D5:01]か
+
+<M-C2F7>  ; fenêtres 84:2, largeur 3
+[M_D5:00]き
+
+<M-C2FB>  ; fenêtres 84:3, largeur 3
+[M_D5:01]き
+
+<M-C2FF>  ; fenêtres 17:2, largeur 3
+[M_D5:00]け
+
+<M-C303>  ; fenêtres 17:3, largeur 3
+[M_D5:01]け
+
+<M-C307>  ; fenêtres 85:2, largeur 3
+[M_D5:00]こ
+
+<M-C30B>  ; fenêtres 85:3, largeur 3
+[M_D5:01]こ
+
+<M-C30F>  ; fenêtres AC:0, largeur 2
+[M_D4:08]　
+
+<M-C313>  ; fenêtres AC:1, largeur 2
+[M_D4:08]あ
+
+<M-C317>  ; fenêtres AD:0, largeur 2
+[M_D4:08]い
+
+<M-C31B>  ; fenêtres AD:1, largeur 2
+[M_D4:08]う
+
+<M-C31F>  ; fenêtres E4:3 E5:3, largeur 24
+[M_E6:0E00]い
+
+<M-C324>  ; fenêtres E4:4 E5:4, largeur 24
+[M_E6:0E02]い
+
+<M-C329>  ; fenêtres E4:5 E5:5, largeur 28
+[M_E6:0E04]い
+
+<M-C32E>  ; fenêtres E4:6 E5:6, largeur 20
+[M_E6:0E06]い
+
+<M-C333>  ; fenêtres 4B:0, largeur 2
+[M_E6:1E00]　
+
+<M-C338>  ; fenêtres 4B:1, largeur 2
+[M_E6:1E00]え
+
+<M-C33D>  ; fenêtres 4C:0, largeur 2
+[M_E6:1E01]　
+
+<M-C342>  ; fenêtres 4C:1, largeur 2
+[M_E6:1E01]え
+
+<M-C347>  ; fenêtres D9:1 DA:1 DB:1 DC:1, largeur 22
+[M_E3:0C]
+
+<M-C34A>  ; fenêtres D9:2 DA:2 DB:2 DC:2, largeur 22
+[M_E3:0D]
+
+<M-C34D>  ; fenêtres D9:3 DA:3 DB:3 DC:3, largeur 22
+[M_E3:0E]
+
+<M-C350>  ; fenêtres D9:4 DA:4 DB:4 DC:4, largeur 22
+[M_E3:0F]
+
+<M-C353>  ; fenêtres D9:5 DA:5 DB:5 DC:5, largeur 14
+[M_E3:10]
+
+<M-C356>  ; fenêtres D9:6 DA:6 DB:6 DC:6, largeur 14
+[M_E3:11]
+
+<M-C359>  ; fenêtres D9:7 DA:7 DB:7 DC:7, largeur 14
+[M_E3:12]
+
+<M-C35C>  ; fenêtres D9:8 DA:8 DB:8 DC:8, largeur 14
+[M_E3:13]
+
+<M-C35F>  ; fenêtres D9:9 DA:9 DB:9 DC:9, largeur 6
+[M_E3:14]
+
+<M-C362>  ; fenêtres D9:10 DA:10 DB:10 DC:10, largeur 6
+[M_E3:15]
+
+<M-C365>  ; fenêtres F0:2 F1:2 F2:2 F3:2 F4:2 F5:2 F6:2 F7:2, largeur 25
+なにを　しじする？
+
+<M-C36F>  ; fenêtres 68:12, largeur 5
+[M_E4:0100]　
+
+<M-C374>  ; fenêtres 68:13, largeur 5
+[M_E4:0101]　
+
+<M-C379>  ; fenêtres 68:14, largeur 5
+[M_E4:0102]　
+
+<M-C37E>  ; fenêtres 68:15, largeur 5
+[M_E4:0103]　
+
+<M-C383>  ; fenêtres 68:16, largeur 5
+[M_E4:0104]　
+
+<M-C388>  ; fenêtres 68:17, largeur 5
+[M_E4:0105]　
+
+<M-C38D>  ; fenêtres 68:18, largeur 5
+[M_E4:0106]　
+
+<M-C392>  ; fenêtres 68:19, largeur 5
+[M_E4:0107]　
+
+<M-C397>  ; fenêtres 68:20, largeur 5
+[M_E4:0108]　
+
+<M-C39C>  ; fenêtres 68:21, largeur 5
+[M_E4:0109]　
+
+<M-C3A1>  ; fenêtres 93:3 96:3, largeur 4
+[M_DD:0B]
+
+<M-C3A4>  ; fenêtres EC:2, largeur 19
+[M_D4:0A]に
+
+<M-C3A8>  ; fenêtres EC:3, largeur 19
+[M_D4:0A]ぬ
+
+<M-C3AC>  ; fenêtres EC:4, largeur 19
+[M_D4:0A]ね
+
+<M-C3B0>  ; fenêtres 45:12, largeur 19
+[M_D4:0A]　
+
+<M-C3B4>  ; fenêtres 48:12, largeur 19
+[M_D4:0A]さ
+
+<M-C3C1>  ; fenêtres E8:0, largeur 13
+よせんを　つうかした！！
+
+<M-C3CE>  ; fenêtres F8:0, largeur 9
+よせんに　おちた．．
+
+<M-C3D9>  ; fenêtres D8:0, largeur 12
+よかったら　Aボタンを
+
+<M-C3E5>  ; fenêtres D8:1, largeur 10
+おしてください
+
+<M-C3ED>  ; fenêtres 24:0 38:0, largeur 9
+みかた　のうりょく
+
+<M-C3FD>  ; fenêtres 19:0, largeur 23
+あなたのなまえを　おしえて！
+
+<M-C40C>  ; fenêtres 1A:0, largeur 27
+あ　　か　　さ　　た　　な　　は　　ま　　や　　ら
+
+<M-C426>  ; fenêtres 1A:1, largeur 27
+い　　き　　し　　ち　　に　　ひ　　み　　　　　り
+
+<M-C440>  ; fenêtres 1A:2, largeur 27
+う　　く　　す　　つ　　ぬ　　ふ　　む　　ゆ　　る
+
+<M-C45A>  ; fenêtres 1A:3, largeur 27
+え　　け　　せ　　て　　ね　　へ　　め　　　　　れ
+
+<M-C474>  ; fenêtres 1A:4, largeur 27
+お　　こ　　そ　　と　　の　　ほ　　も　　よ　　ろ
+
+<M-C48E>  ; fenêtres 1A:5, largeur 27
+わ　　が　　ざ　　だ　　ば　　ぱ　　ゃ　　っ
+
+<M-C4A5>  ; fenêtres 1A:6, largeur 24
+ぎ　　じ　　ぢ　　び　　ぴ
+
+<M-C4B3>  ; fenêtres 1A:7, largeur 27
+を　　ぐ　　ず　　づ　　ぶ　　ぷ　　ゅ　　　　おわり
+
+<M-C4CE>  ; fenêtres 1A:8, largeur 24
+げ　　ぜ　　で　　べ　　ぺ
+
+<M-C4DC>  ; fenêtres 1A:9, largeur 27
+ん　　ご　　ぞ　　ど　　ぼ　　ぽ　　ょ
+
+<M-C4F0>  ; fenêtres 1B:0, largeur 27
+ア　　カ　　サ　　タ　　ナ　　ハ　　マ　　ヤ　　ラ
+
+<M-C50A>  ; fenêtres 1B:1, largeur 27
+イ　　キ　　シ　　チ　　ニ　　ヒ　　ミ　　　　　リ
+
+<M-C524>  ; fenêtres 1B:2, largeur 27
+ウ　　ク　　ス　　ツ　　ヌ　　フ　　ム　　ユ　　ル
+
+<M-C53E>  ; fenêtres 1B:3, largeur 27
+エ　　ケ　　セ　　テ　　ネ　　ヘ　　メ　　　　　レ
+
+<M-C558>  ; fenêtres 1B:4, largeur 27
+オ　　コ　　ソ　　ト　　ノ　　ホ　　モ　　ヨ　　ロ
+
+<M-C572>  ; fenêtres 1B:5, largeur 27
+ワ　　ガ　　ザ　　ダ　　バ　　パ　　ァ　　ャ　　ッ
+
+<M-C58C>  ; fenêtres 1B:6, largeur 24
+ギ　　ジ　　ヂ　　ビ　　ピ　　ィ
+
+<M-C59D>  ; fenêtres 1B:7, largeur 27
+ヲ　　グ　　ズ　　ヅ　　ブ　　プ　　ェ　　ュ　おわり
+
+<M-C5B8>  ; fenêtres 1B:8, largeur 24
+ゲ　　ゼ　　デ　　ベ　　ペ　　ォ
+
+<M-C5C9>  ; fenêtres 1B:9, largeur 27
+ン　　ゴ　　ゾ　　ド　　ボ　　ポ　　ー　　ョ
+
+<M-C5E0>  ; fenêtres 1C:0, largeur 27
+すうめい　レベルアップしたようだ。
+
+<M-C5F2>  ; fenêtres 1D:0, largeur 27
+[M_F1:00]
+
+<M-C5F5>  ; fenêtres 1D:1, largeur 20
+[M_F1:01]
+
+<M-C5F8>  ; fenêtres 1D:2, largeur 13
+[M_F1:02]
+
+<M-C5FB>  ; fenêtres 1D:3, largeur 6
+[M_F1:03]
+
+<M-C5FE>  ; fenêtres 1D:4, largeur 27
+[M_F1:04]
+
+<M-C601>  ; fenêtres 1D:5, largeur 20
+[M_F1:05]
+
+<M-C604>  ; fenêtres 1D:6, largeur 13
+[M_F1:06]
+
+<M-C607>  ; fenêtres 1D:7, largeur 6
+[M_F1:07]
+
+<M-C60A>  ; fenêtres 1D:8, largeur 27
+[M_F1:08]
+
+<M-C60D>  ; fenêtres 1D:9, largeur 20
+[M_F1:09]
+
+<M-C610>  ; fenêtres 1D:10, largeur 13
+[M_F1:0A]
+
+<M-C613>  ; fenêtres 1D:11, largeur 6
+[M_F1:0B]
+
+<M-C616>  ; fenêtres 3A:0, largeur 27
+[M_F1:0C]
+
+<M-C619>  ; fenêtres 3A:1, largeur 20
+[M_F1:0D]
+
+<M-C61C>  ; fenêtres 3A:2, largeur 13
+[M_F1:0E]
+
+<M-C61F>  ; fenêtres 3A:3, largeur 6
+[M_F1:0F]
+
+<M-C622>  ; fenêtres 1E:0, largeur 27
+いじょうだ。
+
+<M-C629>  ; fenêtres 1E:1, largeur 27
+ひきつづき　がんばれよ。
+
+<M-C636>  ; fenêtres 1F:4 21:4, largeur 7
+きろく
+
+<M-C63A>  ; fenêtres 20:0, largeur 26
+ミーティングを　はじめるぞ。
+
+<M-C649>  ; fenêtres 21:5, largeur 7
+ダイジェスト
+
+<M-C650>  ; fenêtres 23:0, largeur 26
+ミーティングを　はじめるわ。
+
+<M-C67D>  ; fenêtres 26:0, largeur 7
+スタメン
+
+<M-C682>  ; fenêtres 26:1 2F:1 38:1 3B:2, largeur 9
+[M_D4:00]こ
+
+<M-C686>  ; fenêtres 26:2 2F:2 38:2 3B:3, largeur 9
+[M_D4:00]け
+
+<M-C68A>  ; fenêtres 26:3 2F:3 38:3 3B:4, largeur 9
+[M_D4:00]く
+
+<M-C68E>  ; fenêtres 26:4 2F:4 38:4 3B:5, largeur 9
+[M_D4:00]き
+
+<M-C692>  ; fenêtres 26:5 2F:5 38:5 3B:6, largeur 9
+[M_D4:00]か
+
+<M-C696>  ; fenêtres 26:6 2F:6 38:6 3B:7, largeur 9
+[M_D4:00]お
+
+<M-C69A>  ; fenêtres 26:7 2F:7 38:7 3B:8 71:4, largeur 9
+[M_D4:00]え
+
+<M-C69E>  ; fenêtres 26:8 2F:8 38:8 3B:9 70:3 71:3, largeur 9
+[M_D4:00]う
+
+<M-C6A2>  ; fenêtres 26:9 2F:9 38:9 3B:10 70:2 71:2, largeur 9
+[M_D4:00]い
+
+<M-C6A6>  ; fenêtres 26:10 2F:10 38:10 3B:11 70:1 71:1, largeur 9
+[M_D4:00]あ
+
+<M-C6AA>  ; fenêtres 26:11 38:11, largeur 9
+[M_D4:00]　
+
+<M-C6AE>  ; fenêtres 27:0, largeur 6
+フィールダー
+
+<M-C6B5>  ; fenêtres 24:1 27:1, largeur 6
+[M_D4:00]の
+
+<M-C6B9>  ; fenêtres 24:2 27:2, largeur 6
+[M_D4:00]は
+
+<M-C6BD>  ; fenêtres 24:3 27:3, largeur 6
+[M_D4:00]ひ
+
+<M-C6C1>  ; fenêtres 24:4 27:4, largeur 6
+[M_D4:00]ふ
+
+<M-C6C5>  ; fenêtres 24:5 27:5, largeur 6
+[M_D4:00]へ
+
+<M-C6C9>  ; fenêtres 28:0, largeur 9
+フォーメーション
+
+<M-C6D2>  ; fenêtres 28:1, largeur 9
+ディフェンスタイプ
+
+<M-C6DC>  ; fenêtres 28:2, largeur 9
+メンバーチェンジ
+
+<M-C6E5>  ; fenêtres 28:3, largeur 9
+レベル
+
+<M-C6E9>  ; fenêtres 28:4 AE:4 AF:3, largeur 9
+マーク
+
+<M-C6ED>  ; fenêtres 28:5 2F:11 70:4 71:5 76:2 AE:5 AF:4 CE:5 CF:5, largeur 9
+おわり
+
+<M-C6F1>  ; fenêtres 29:0, largeur 9
+オーソドックス
+
+<M-C6F9>  ; fenêtres 29:1, largeur 9
+ツートップ
+
+<M-C6FF>  ; fenêtres 29:2, largeur 9
+ブラジルタイプ
+
+<M-C707>  ; fenêtres 29:3, largeur 9
+スペシャル
+
+<M-C70D>  ; fenêtres 2A:0, largeur 9
+ノーマル
+
+<M-C712>  ; fenêtres 2A:1, largeur 9
+プレス
+
+<M-C716>  ; fenêtres 2A:2, largeur 9
+カウンター
+
+<M-C71C>  ; fenêtres 2B:0, largeur 5
+キーパー
+
+<M-C721>  ; fenêtres 46:0, largeur 8
+[M_F6]　
+
+<M-C724>  ; fenêtres 46:1, largeur 8
+[M_F6]あ
+
+<M-C727>  ; fenêtres 46:6, largeur 1
+[M_F6]い
+
+<M-C72A>  ; fenêtres 46:7, largeur 1
+[M_F6]う
+
+<M-C72D>  ; fenêtres 46:2, largeur 6
+[M_F3]　
+
+<M-C730>  ; fenêtres 46:3, largeur 3
+[M_F3]あ
+
+<M-C733>  ; fenêtres 46:4, largeur 4
+[M_F4]だ
+
+<M-C736>  ; fenêtres 46:5, largeur 4
+[M_F4]づ
+
+<M-C739>  ; fenêtres 2C:0, largeur 4
+[M_F2]　
+
+<M-C73C>  ; fenêtres 2C:1, largeur 1
+[M_F2]あ
+
+<M-C73F>  ; fenêtres 2C:2, largeur 2
+[M_F4]ど
+
+<M-C742>  ; fenêtres 2C:3, largeur 2
+[M_F4]ば
+
+<M-C745>  ; fenêtres 2D:0, largeur 3
+[M_F5]
+
+<M-C747>  ; fenêtres 2E:0, largeur 9
+あと[M_ED]かいまで
+
+<M-C74F>  ; fenêtres 2F:0, largeur 9
+だれが？
+
+<M-C754>  ; fenêtres 30:0, largeur 9
+だれを？
+
+<M-C759>  ; fenêtres 6D:0 CB:0, largeur 9
+[M_EF:15]
+
+<M-C75C>  ; fenêtres 6D:1 CB:1, largeur 9
+[M_EF:14]
+
+<M-C75F>  ; fenêtres 6D:2 CB:2, largeur 9
+[M_EF:13]
+
+<M-C762>  ; fenêtres 6D:3 CB:3, largeur 9
+[M_EF:12]
+
+<M-C765>  ; fenêtres 6D:4 CB:4, largeur 9
+[M_EF:11]
+
+<M-C768>  ; fenêtres 6D:5 CB:5, largeur 9
+[M_EF:10]
+
+<M-C76B>  ; fenêtres 6D:6 CB:6, largeur 9
+[M_EF:0F]
+
+<M-C76E>  ; fenêtres 6D:7 CB:7, largeur 9
+[M_EF:0E]
+
+<M-C771>  ; fenêtres 6D:8 CB:8, largeur 9
+[M_EF:0D]
+
+<M-C774>  ; fenêtres 6D:9 CB:9, largeur 9
+[M_EF:0C]
+
+<M-C777>  ; fenêtres 30:11, largeur 9
+マークをはずす
+
+<M-C77F>  ; fenêtres 31:0 32:0, largeur 26
+にゅうりょくモード
+
+<M-C789>  ; fenêtres 31:1 32:1, largeur 25
+つうじょう・・・すべて　じぶんで　にゅうりょく。
+
+<M-C7A2>  ; fenêtres 31:2 32:2, largeur 25
+キャプテン・・・キャプテンだけ　そうさします。
+
+<M-C7BA>  ; fenêtres 32:3, largeur 25
+かんとく　・・・チームコマンドだけ　だせます。
+
+<M-C7D2>  ; fenêtres 34:0, largeur 26
+キャプテンは　[M_D6]　で　いいね？
+
+<M-C7E2>  ; fenêtres 37:0, largeur 9
+[M_FE:00]
+
+<M-C7E5>  ; fenêtres 37:1, largeur 13
+チーム　[M_FE:01]
+
+<M-C7EC>  ; fenêtres 37:2, largeur 13
+レベル　[M_FE:03]　　　[M_FE:04]
+
+<M-C7F8>  ; fenêtres 37:3, largeur 13
+しあい　[M_FE:02]
+
+<M-C7FF>  ; fenêtres 6C:0 87:3, largeur 9
+[M_EF:0A]
+
+<M-C802>  ; fenêtres 6C:1 87:4, largeur 9
+[M_EF:09]
+
+<M-C805>  ; fenêtres 6C:2 87:5, largeur 9
+[M_EF:08]
+
+<M-C808>  ; fenêtres 6C:3 87:6, largeur 9
+[M_EF:07]
+
+<M-C80B>  ; fenêtres 6C:4 87:7, largeur 9
+[M_EF:06]
+
+<M-C80E>  ; fenêtres 6C:5 87:8, largeur 9
+[M_EF:05]
+
+<M-C811>  ; fenêtres 6C:6 87:9, largeur 9
+[M_EF:04]
+
+<M-C814>  ; fenêtres 6C:7 87:10, largeur 9
+[M_EF:03]
+
+<M-C817>  ; fenêtres 6C:8 87:11, largeur 9
+[M_EF:02]
+
+<M-C81A>  ; fenêtres 6C:9 87:12, largeur 9
+[M_EF:01]
+
+<M-C81D>  ; fenêtres 6C:10, largeur 9
+[M_EF:00]
+
+<M-C820>  ; fenêtres 39:0, largeur 21
+ファイルを　えらんでください
+
+<M-C82F>  ; fenêtres 3A:4, largeur 27
+[M_F1:10]
+
+<M-C832>  ; fenêtres 3A:5, largeur 20
+[M_F1:11]
+
+<M-C835>  ; fenêtres 3A:6, largeur 13
+[M_F1:12]
+
+<M-C838>  ; fenêtres 3A:7, largeur 6
+[M_F1:13]
+
+<M-C83B>  ; fenêtres 3A:8, largeur 27
+[M_F1:14]
+
+<M-C83E>  ; fenêtres 3A:9, largeur 20
+[M_F1:15]
+
+<M-C841>  ; fenêtres 3A:10, largeur 13
+[M_F1:16]
+
+<M-C844>  ; fenêtres 3A:11, largeur 6
+[M_F1:17]
+
+<M-C847>  ; fenêtres 3B:0, largeur 9
+キャプテンを
+
+<M-C84E>  ; fenêtres 3B:1, largeur 6
+きめてください
+
+<M-C856>  ; fenêtres 3C:0, largeur 27
+いいですか？
+
+<M-C85D>  ; fenêtres 3D:0, largeur 27
+このしあい　いちどプレイしているので
+
+<M-C870>  ; fenêtres 3D:1, largeur 27
+とばせるが　どうする？
+
+<M-C87C>  ; fenêtres 3D:2, largeur 16
+とばす
+
+<M-C880>  ; fenêtres 3D:3, largeur 16
+プレイする
+
+<M-C886>  ; fenêtres 3E:1, largeur 7
+しあいさいかい
+
+<M-C88E>  ; fenêtres 3F:0, largeur 21
+みんなおつかれさま
+
+<M-C898>  ; fenêtres 3F:1, largeur 21
+このあとも　がんばってね
+
+<M-C8A5>  ; fenêtres 40:0, largeur 21
+みんな　このあとも
+
+<M-C8AF>  ; fenêtres 41:0, largeur 14
+[M_E6:1000]え[M_E6:1D01]
+
+<M-C8B7>  ; fenêtres 42:0, largeur 15
+[M_E6:1000]え[M_E6:1D00]
+
+<M-C8BF>  ; fenêtres 43:0, largeur 9
+てきの　のうりょく
+
+<M-C8C9>  ; fenêtres 6D:10 CB:10, largeur 9
+[M_EF:0B]
+
+<M-C8CC>  ; fenêtres 44:0 E9:0 EB:0, largeur 18
+LV　ガッツ　キック　まもり　はしり
+
+<M-C915>  ; fenêtres 01:1 66:1 6A:1 86:1 87:1 8B:1 E0:3 E1:1 E2:3 E3:1 E4:1 E5:1 E6:2 E7:3 EE:1 EF:1 F0:1 F1:1 F2:1 F3:1 F4:1 F5:1 F6:1 F7:1, largeur 6
+[M_E6:1001]え
+
+<M-C91A>  ; fenêtres 45:0 48:0 EA:0 EC:0, largeur 18
+わざ　たかい　ひくい　えんご
+
+<M-C929>  ; fenêtres 45:1 48:1 EA:1 EC:1, largeur 14
+たま　　たま
+
+<M-C930>  ; fenêtres 49:0, largeur 8
+[M_D8]くん
+
+<M-C934>  ; fenêtres 49:1, largeur 7
+どこにける？
+
+<M-C93B>  ; fenêtres 4A:0, largeur 8
+[M_DE]くん
+
+<M-C93F>  ; fenêtres 4A:1, largeur 7
+どこにとぶ？
+
+<M-C946>  ; fenêtres 24:6 27:6, largeur 6
+[M_D4:00]ほ
+
+<M-C94A>  ; fenêtres 24:7 27:7, largeur 6
+[M_D4:00]ま
+
+<M-C94E>  ; fenêtres 24:8 27:8, largeur 6
+[M_D4:00]み
+
+<M-C952>  ; fenêtres 24:9 27:9, largeur 6
+[M_D4:00]む
+
+<M-C956>  ; fenêtres 24:10 27:10, largeur 6
+[M_D4:00]め
+
+<M-C95A>  ; fenêtres 2B:1, largeur 6
+[M_D4:00]に
+
+<M-C95E>  ; fenêtres 2B:2, largeur 6
+[M_D4:00]ぬ
+
+<M-C962>  ; fenêtres 2B:3, largeur 6
+[M_D4:00]ね
+
+<M-C966>  ; fenêtres AE:0 AF:0 CE:0 CF:0, largeur 20
+⚽　チーム　コマンド　⚽
+
+<M-C973>  ; fenêtres 55:0 AE:1 AF:1 CE:2 CF:2, largeur 7
+つうじょう
+
+<M-C979>  ; fenêtres AE:2, largeur 26
+[M_EA]
+
+<M-C97B>  ; fenêtres AE:3, largeur 26
+DFオーバーラップ
+
+<M-C985>  ; fenêtres AF:2, largeur 26
+みんなもどれ
+
+<M-C98C>  ; fenêtres 58:0, largeur 28
+ひっさつシュートの　なまえは？　[M_D4:09]
+
+<M-C99F>  ; fenêtres 19:1 51:0 88:0 89:0, largeur 7
+[M_D4:02]
+
+<M-C9A2>  ; fenêtres 52:0, largeur 13
+ボーナス　[M_D4:03]
+
+<M-C9AA>  ; fenêtres 5A:14 5B:17, largeur 22
+[M_F9]　
+
+<M-C9AD>  ; fenêtres 5A:15 5B:18, largeur 22
+[M_F9]あ
+
+<M-C9B0>  ; fenêtres 54:0, largeur 12
+あなたの　のうりょくち
+
+<M-C9BC>  ; fenêtres 54:1, largeur 13
+キック　⚽⚽⚽⚽[M_D4:04]　
+
+<M-C9C8>  ; fenêtres 54:2, largeur 13
+まもり　⚽⚽⚽⚽[M_D4:04]あ
+
+<M-C9D4>  ; fenêtres 54:3, largeur 13
+はしり　⚽⚽⚽⚽[M_D4:04]い
+
+<M-C9E0>  ; fenêtres 54:4, largeur 13
+わざ　　⚽⚽⚽⚽[M_D4:04]う
+
+<M-C9EC>  ; fenêtres 54:5, largeur 13
+たかい　⚽⚽⚽⚽[M_D4:04]え
+
+<M-C9F8>  ; fenêtres 54:6, largeur 13
+ひくい　⚽⚽⚽⚽[M_D4:04]お
+
+<M-CA04>  ; fenêtres 54:7, largeur 13
+えんご　⚽⚽⚽⚽[M_D4:04]か
+
+<M-CA10>  ; fenêtres 15:0, largeur 10
+[M_E6:1C]
+
+<M-CA13>  ; fenêtres 55:1 59:1 5A:1 77:3 90:1 9C:1, largeur 9
+ドリブル
+
+<M-CA18>  ; fenêtres 55:2 59:2 5A:2 5B:1 77:4 90:2 92:2 95:1 98:1 9C:2 A0:2 A2:1 A3:1 A4:1 ED:1, largeur 9
+パス
+
+<M-CA1B>  ; fenêtres 55:3 56:2 57:2 59:3 59:17 59:18 5A:3 68:1 77:5 90:3 92:3 98:2 9C:3 A0:3 ED:3, largeur 4
+シュート
+
+<M-CA20>  ; fenêtres 55:4 59:4 5A:4 91:1 9D:1 9E:1 9F:1, largeur 9
+タックル
+
+<M-CA25>  ; fenêtres 55:5 59:6 5A:6 91:3 9D:3 9E:3 9F:3, largeur 8
+ブロック
+
+<M-CA2A>  ; fenêtres 55:6 59:5 5A:5 91:2 93:2 96:2 9D:2 9E:2 9F:2 A1:2 A5:2, largeur 8
+パスカット
+
+<M-CA30>  ; fenêtres 56:0 59:13, largeur 8
+たかいボール
+
+<M-CA37>  ; fenêtres 56:1 57:1 59:15 59:16 92:1 95:2 A0:1 A2:2 A3:2 A4:2, largeur 9
+トラップ
+
+<M-CA3C>  ; fenêtres 56:3 57:3 59:19 59:20, largeur 9
+スルー
+
+<M-CA40>  ; fenêtres 56:4 57:4 59:21 59:22 95:3 96:1 A1:1 A2:3 A3:3 A4:3, largeur 7
+クリア
+
+<M-CA44>  ; fenêtres 56:5 57:5 59:23 59:24 93:1 9A:1 9B:1 A5:1 AA:1 AB:1, largeur 6
+せりあい
+
+<M-CA49>  ; fenêtres 57:0 59:14, largeur 8
+ひくいボール
+
+<M-CA50>  ; fenêtres 55:7 59:7 5A:7 90:4 9C:5, largeur 3
+[M_D9:02]
+
+<M-CA53>  ; fenêtres 55:8 59:8 5A:8 90:5 98:3 9C:6, largeur 3
+[M_D9:01]
+
+<M-CA56>  ; fenêtres 55:9 59:9 5A:9 90:6 98:4 9C:7, largeur 3
+[M_D9:00]
+
+<M-CA59>  ; fenêtres 55:10 59:10 5A:10 91:4, largeur 3
+[M_DD:04]
+
+<M-CA5C>  ; fenêtres 55:11 59:12 5A:12 91:6, largeur 3
+[M_DD:03]
+
+<M-CA5F>  ; fenêtres 55:12 59:11 5A:11 91:5, largeur 3
+[M_DD:05]
+
+<M-CA62>  ; fenêtres 56:6 59:25, largeur 3
+[M_DB:10]
+
+<M-CA65>  ; fenêtres 56:8 59:29, largeur 3
+[M_DB:11]
+
+<M-CA68>  ; fenêtres 56:9 59:31, largeur 3
+[M_DB:12]
+
+<M-CA6B>  ; fenêtres 56:10 59:33, largeur 3
+[M_DD:14]
+
+<M-CA71>  ; fenêtres 59:0 5A:0 D0:3 D1:2 D2:3 D3:2 D6:1 D7:1 F0:5 F1:4 F2:3 F3:4 F5:3 F6:3 F7:3, largeur 17
+[M_E0:00]
+
+<M-CA74>  ; fenêtres 5A:16 5B:19, largeur 22
+[M_F9]い
+
+<M-CA77>  ; fenêtres 5A:17, largeur 29
+[M_F9]う
+
+<M-CA7A>  ; fenêtres 5A:18, largeur 29
+[M_F9]え
+
+<M-CA7D>  ; fenêtres 5A:19, largeur 14
+[M_F9]お
+
+<M-CA80>  ; fenêtres 5A:20, largeur 14
+[M_F9]か
+
+<M-CA83>  ; fenêtres 5A:21, largeur 14
+[M_F9]き
+
+<M-CA86>  ; fenêtres 5A:22, largeur 14
+[M_F9]く
+
+<M-CA89>  ; fenêtres 5A:13 5B:16, largeur 17
+ひっさつわざ
+
+<M-CA90>  ; fenêtres 5B:2 99:2, largeur 10
+キャッチ
+
+<M-CA95>  ; fenêtres 5B:23, largeur 27
+パンチ
+
+<M-CA99>  ; fenêtres 5B:3 97:1 A6:3 A7:3 A8:3, largeur 8
+ドリブルに
+
+<M-CA9F>  ; fenêtres 5B:4 5B:6 97:2 97:4 A6:2 A6:4 A7:2 A7:4 A8:2 A8:4, largeur 8
+そなえる
+
+<M-CAA4>  ; fenêtres 5B:5 97:3 A6:1 A7:1 A8:1, largeur 10
+シュートに
+
+<M-CAAA>  ; fenêtres 9A:2 AA:3, largeur 4
+[M_D9:0C]
+
+<M-CAAD>  ; fenêtres 5B:7, largeur 12
+たかいボールにとびだす
+
+<M-CAB9>  ; fenêtres 5B:8, largeur 12
+ひくいボールにとびだす
+
+<M-CAC5>  ; fenêtres 5B:9, largeur 19
+[M_DF:00]
+
+<M-CAC8>  ; fenêtres 5B:10 99:4, largeur 4
+[M_DF:01]
+
+<M-CACB>  ; fenêtres 5B:11 99:3, largeur 4
+[M_DF:02]
+
+<M-CACE>  ; fenêtres 5B:12 97:5 A6:7 A7:7 A8:7, largeur 4
+[M_DF:04]
+
+<M-CAD1>  ; fenêtres 5B:13 97:6 A6:6 A7:6 A8:6, largeur 4
+[M_DF:03]
+
+<M-CAD4>  ; fenêtres 5B:14, largeur 4
+[M_DF:06]
+
+<M-CAD7>  ; fenêtres 5B:15, largeur 4
+[M_DF:05]
+
+<M-CADA>  ; fenêtres 56:7 59:27, largeur 3
+[M_D9:0E]
+
+<M-CADD>  ; fenêtres 57:7 59:28 92:6 A0:7, largeur 3
+[M_D9:06]
+
+<M-CAE0>  ; fenêtres 57:6 59:26 92:4 95:5 A0:5 A2:6 A3:6 A4:6, largeur 3
+[M_D9:08]
+
+<M-CAE3>  ; fenêtres 57:8 59:30, largeur 3
+[M_DB:09]
+
+<M-CAE6>  ; fenêtres 57:9 59:32 95:6 A2:7 A3:7 A4:7, largeur 3
+[M_D9:0A]
+
+<M-CAE9>  ; fenêtres 57:10 59:34, largeur 3
+[M_DD:0C]
+
+<M-CAEC>  ; fenêtres 5A:23 5B:20, largeur 10
+[M_FA]　
+
+<M-CAEF>  ; fenêtres 5A:24 5B:21, largeur 10
+[M_FA]あ
+
+<M-CAF2>  ; fenêtres 5A:25 5B:22, largeur 10
+[M_FA]い
+
+<M-CAF5>  ; fenêtres 5A:26, largeur 18
+[M_FA]う
+
+<M-CAF8>  ; fenêtres 5A:27, largeur 18
+[M_FA]え
+
+<M-CAFB>  ; fenêtres 5A:28, largeur 3
+[M_FA]お
+
+<M-CAFE>  ; fenêtres 5A:29, largeur 3
+[M_FA]か
+
+<M-CB01>  ; fenêtres 5A:30, largeur 3
+[M_FA]き
+
+<M-CB04>  ; fenêtres 5A:31, largeur 3
+[M_FA]く
+
+<M-CB07>  ; fenêtres DE:2 DF:2 E0:8 E1:2 E2:8 E3:2 E4:2 E5:2 E6:6 E7:8 ED:2 EE:4 EF:4, largeur 6
+＋
+
+<M-CB09>  ; fenêtres E0:4 E2:4 E6:3 E7:4, largeur 24
+[M_E6:0E00]　
+
+<M-CB0E>  ; fenêtres E0:11 E2:11 E6:8 E7:11, largeur 24
+[M_E6:0E02]　
+
+<M-CB13>  ; fenêtres E0:7 E2:7 E6:5 E7:7, largeur 27
+[M_E6:0E04]　
+
+<M-CB18>  ; fenêtres E0:9 E2:9 E6:7 E7:9, largeur 20
+[M_E6:0E06]　
+
+<M-CB1D>  ; fenêtres E0:13 E1:7 E2:13 E3:7 E4:7 E5:7 E6:9 E7:13, largeur 28
+L・ガイド　R・のうりょく
+
+<M-CB2B>  ; fenêtres E0:1 E2:1 E6:1 E7:1, largeur 13
+みかたOF
+
+<M-CB31>  ; fenêtres 0C:1 10:1 13:1, largeur 8
+[M_E6:1A]
+
+<M-CB34>  ; fenêtres 9D:4 9E:4 9F:4 A1:3 A5:3 AB:2 D0:6 D1:4 D2:4 D3:5 E0:6 E1:10 E2:6 E3:10 E4:10 E5:10 E7:6 F0:8 F1:6 F2:8 F3:7, largeur 6
+[M_E2:00]
+
+<M-CB37>  ; fenêtres 9E:8 9F:8 D0:7 D1:5 E0:10 E1:11 E2:10 E3:11 E7:10 F0:9 F1:7, largeur 6
+[M_E2:01]
+
+<M-CB3A>  ; fenêtres 9F:12 D0:8 D1:6 E0:12 E1:12 E2:12 E3:12 E7:12 F0:10 F1:8, largeur 6
+[M_E2:02]
+
+<M-CB3D>  ; fenêtres E1:3 E3:3, largeur 24
+[M_E6:0E00]あ
+
+<M-CB42>  ; fenêtres E1:4 E3:4, largeur 24
+[M_E6:0E02]あ
+
+<M-CB47>  ; fenêtres E1:5 E3:5, largeur 28
+[M_E6:0E04]あ
+
+<M-CB4C>  ; fenêtres E1:6 E3:6, largeur 20
+[M_E6:0E06]あ
+
+<M-CB51>  ; fenêtres D1:3 D3:3 E1:8 E3:8 F1:5 F3:5, largeur 13
+みかたDF
+
+<M-CB57>  ; fenêtres 40:1, largeur 21
+きを　ぬかずにいけ
+
+<M-CB69>  ; fenêtres D4:6 E1:13 E3:13 E4:11 E5:11 F4:8, largeur 6
+[M_E0:00]
+
+<M-CB6C>  ; fenêtres 60:0 61:0 62:1, largeur 8
+KICK　OFF
+
+<M-CB75>  ; fenêtres 60:1 61:1 62:2, largeur 8
+ALL　STAR
+
+<M-CB7E>  ; fenêtres 62:0, largeur 8
+CONTINUE
+
+<M-CB87>  ; fenêtres 9C:0 A0:0 A2:0 A3:0 A4:0 AA:0 D1:1 D3:1 D4:4 E1:9 E3:9 E4:9 E5:9 F1:3 F3:3 F4:6, largeur 5
+てきOF
+
+<M-CB8C>  ; fenêtres 9D:0 9E:0 9F:0 A1:0 A5:0 AB:0 D0:1 D2:1 E0:2 E2:2 F0:3 F2:6, largeur 5
+てきDF
+
+<M-CB91>  ; fenêtres A6:0 A7:0 A8:0 A9:0 D7:4 E7:2 F7:6, largeur 5
+てきGK
+
+<M-CB96>  ; fenêtres 99:1, largeur 10
+パンチング
+
+<M-CB9C>  ; fenêtres 94:1 A9:1, largeur 5
+とびだす
+
+<M-CBA7>  ; fenêtres 94:2 A9:3, largeur 4
+[M_DF:05]
+
+<M-CBAA>  ; fenêtres 92:5 95:4 A0:6 A2:5 A3:5 A4:5, largeur 4
+[M_D9:07]
+
+<M-CBAD>  ; fenêtres 93:4 96:4, largeur 4
+[M_DD:0D]
+
+<M-CBB0>  ; fenêtres 90:0 92:0 95:0 98:0 9A:0 9C:4 A0:4 A2:4 A3:4 A4:4 AA:2 E0:5 E2:5 E6:4 E7:5, largeur 10
+[M_D8]　
+
+<M-CBB6>  ; fenêtres 91:0 93:0 96:0 9B:0, largeur 10
+[M_DC]
+
+<M-CBB8>  ; fenêtres B9:0 BA:0 BB:0, largeur 28
+[M_E0:01]　
+
+<M-CBBC>  ; fenêtres B9:1 BA:1 BB:1, largeur 21
+[M_E0:01]あ
+
+<M-CBC0>  ; fenêtres 94:0 97:0 99:0 A6:5 A7:5 A8:5 A9:2, largeur 10
+[M_DE]
+
+<M-CBC2>  ; fenêtres 5B:0, largeur 17
+[M_D8]
+
+<M-CBC4>  ; fenêtres B0:0 B2:0 B4:0 BB:5 C0:0 C2:0 C4:0, largeur 6
+[M_D7:02]
+
+<M-CBC7>  ; fenêtres B0:1 B4:2 BB:4 C0:1 C4:2, largeur 13
+[M_D7:00]
+
+<M-CBCA>  ; fenêtres B0:9 B2:4 B4:1 B8:0 BB:6 C0:2 C2:7 C4:1 C8:0, largeur 13
+[M_D7:01]
+
+<M-CBCD>  ; fenêtres B0:6 C0:3, largeur 14
+[M_D7:03]
+
+<M-CBD0>  ; fenêtres B1:0 C1:0, largeur 28
+[M_D7:01]
+
+<M-CBD3>  ; fenêtres B1:1 B3:0 C1:1 C3:0, largeur 28
+[M_D7:02]
+
+<M-CBD6>  ; fenêtres B1:2 C1:2, largeur 14
+[M_D7:00]
+
+<M-CBD9>  ; fenêtres B5:0 C5:0, largeur 28
+[M_D7:00]
+
+<M-CBDC>  ; fenêtres B6:0 C6:0, largeur 28
+さんかくとび
+
+<M-CBE3>  ; fenêtres C0:12 C0:15 C0:16 C0:18 C1:6 C1:7 C1:8 C2:4 C2:8 C3:2 C4:9 C4:12 C4:13 C5:2 C6:2 C7:2 C8:2, largeur 13
+B
+
+<M-CBE5>  ; fenêtres C0:13 C0:17 C0:19 C2:5 C4:10 C4:14, largeur 13
+X
+
+<M-CBE7>  ; fenêtres C0:14 C2:6 C4:11, largeur 27
+Y
+
+<M-CBE9>  ; fenêtres B0:2 B2:1 B4:3 C0:4 C2:1 C4:3, largeur 25
+[M_E6:080A]　
+
+<M-CBEE>  ; fenêtres B0:4 B2:2 B4:4 C0:5 C2:2 C4:4, largeur 25
+[M_E6:080C]　
+
+<M-CBF3>  ; fenêtres B0:7 B2:3 B4:5 C0:6 C2:3 C4:5, largeur 25
+[M_E6:080E]　
+
+<M-CBF8>  ; fenêtres B0:10 B2:5 B4:6 B8:1 C0:7 C2:9 C4:6 C8:1, largeur 25
+[M_E6:0808]　
+
+<M-CBFD>  ; fenêtres B0:3 B4:7 C0:8 C4:7, largeur 11
+[M_E6:0800]　
+
+<M-CC02>  ; fenêtres B0:5 B4:8 C0:9 C4:8, largeur 11
+[M_E6:0802]　
+
+<M-CC07>  ; fenêtres B0:8 C0:10, largeur 11
+[M_E6:0804]　
+
+<M-CC0C>  ; fenêtres B0:11 C0:11, largeur 11
+[M_E6:0806]　
+
+<M-CC11>  ; fenêtres B1:3 C1:3, largeur 25
+[M_E6:080A]あ
+
+<M-CC16>  ; fenêtres B1:4 B3:1 C1:4 C3:1, largeur 25
+[M_E6:0808]あ
+
+<M-CC1B>  ; fenêtres B1:5 C1:5, largeur 11
+[M_E6:0800]あ
+
+<M-CC20>  ; fenêtres B5:1 C5:1, largeur 25
+[M_E6:0808]い
+
+<M-CC25>  ; fenêtres B6:1 C6:1, largeur 25
+[M_E6:0804]い
+
+<M-CC2A>  ; fenêtres 63:0 65:0 D0:0 D1:0 D2:0 D3:0 D4:0 D5:0 D6:0 D7:0 DD:0 ED:0, largeur 8
+どうする？
+
+<M-CC30>  ; fenêtres 63:1 66:3, largeur 12
+しあい　さいかい
+
+<M-CC39>  ; fenêtres 63:2 66:4, largeur 12
+チームデータを　かえる
+
+<M-CC45>  ; fenêtres 64:0, largeur 26
+どのきろくで　さいかいしますか？
+
+<M-CC56>  ; fenêtres 65:1, largeur 19
+きろくする
+
+<M-CC5C>  ; fenêtres 65:2, largeur 10
+ファイルをけす
+
+<M-CC64>  ; fenêtres B7:0 C7:0, largeur 28
+[M_D7:01]
+
+<M-CC67>  ; fenêtres B7:1 C7:1, largeur 25
+[M_E6:080A]い
+
+<M-CC6C>  ; fenêtres 66:2, largeur 10
+どうしますか？
+
+<M-CC74>  ; fenêtres 67:0 8B:2, largeur 10
+PKせんのメンバーを
+
+<M-CC7F>  ; fenêtres 67:1 8B:3, largeur 8
+えらんでください
+
+<M-CC88>  ; fenêtres 68:0, largeur 11
+プレイヤー
+
+<M-CC8E>  ; fenêtres 69:0 6A:2 8A:0, largeur 9
+PKメンバー
+
+<M-CC95>  ; fenêtres 69:1 6A:3 8A:1, largeur 12
+1
+
+<M-CC97>  ; fenêtres 69:2 6A:5 8A:2, largeur 12
+2
+
+<M-CC99>  ; fenêtres 69:3 6A:7 8A:3, largeur 12
+3
+
+<M-CC9B>  ; fenêtres 69:4 6A:9 8A:4, largeur 12
+4
+
+<M-CC9D>  ; fenêtres 69:5 6A:11 8A:5, largeur 12
+5
+
+<M-CC9F>  ; fenêtres 6B:0 6E:0 6F:0, largeur 6
+O　K！
+
+<M-CCA4>  ; fenêtres 6B:1 6E:1 6F:1, largeur 6
+えらびなおす
+
+<M-CCAB>  ; fenêtres 6B:2, largeur 6
+ひかえをみる
+
+<M-CCB2>  ; fenêtres 68:2, largeur 12
+[M_E4:0000]　
+
+<M-CCB7>  ; fenêtres 68:3, largeur 12
+[M_E4:0001]　
+
+<M-CCBC>  ; fenêtres 68:4, largeur 12
+[M_E4:0002]　
+
+<M-CCC1>  ; fenêtres 68:5, largeur 12
+[M_E4:0003]　
+
+<M-CCC6>  ; fenêtres 68:6, largeur 12
+[M_E4:0004]　
+
+<M-CCCB>  ; fenêtres 68:7, largeur 12
+[M_E4:0005]　
+
+<M-CCD0>  ; fenêtres 68:8, largeur 12
+[M_E4:0006]　
+
+<M-CCD5>  ; fenêtres 68:9, largeur 12
+[M_E4:0007]　
+
+<M-CCDA>  ; fenêtres 68:10, largeur 12
+[M_E4:0008]　
+
+<M-CCDF>  ; fenêtres 68:11, largeur 12
+[M_E4:0009]　
+
+<M-CCE4>  ; fenêtres 69:6 6A:4 8A:6, largeur 10
+[M_E5:00]
+
+<M-CCE7>  ; fenêtres 69:7 6A:6 8A:7, largeur 10
+[M_E5:01]
+
+<M-CCEA>  ; fenêtres 69:8 6A:8 8A:8, largeur 10
+[M_E5:02]
+
+<M-CCED>  ; fenêtres 69:9 6A:10 8A:9, largeur 10
+[M_E5:03]
+
+<M-CCF0>  ; fenêtres 69:10 6A:12 8A:10, largeur 10
+[M_E5:04]
+
+<M-CCF3>  ; fenêtres 70:0 71:0, largeur 26
+オーバーラップさせるせんしゅを　えらんでください
+
+<M-CD0C>  ; fenêtres 77:0 90:7 91:7 92:7 93:5 94:3 95:7 96:5 97:7 98:5 99:5 9A:3 9B:3 BB:7, largeur 3
+[M_D7:04]
+
+<M-CD0F>  ; fenêtres 90:8 92:8 95:8 98:6 9A:4 D0:5 D2:7 D6:3 D7:3 F0:7 F2:5 F5:5 F6:5 F7:5, largeur 3
+[M_E7:00]
+
+<M-CD12>  ; fenêtres 77:2 BB:11, largeur 2
+[M_E7:01]
+
+<M-CD15>  ; fenêtres 91:8 93:6 96:6 9B:4, largeur 3
+[M_E7:02]
+
+<M-CD18>  ; fenêtres 94:4 97:8 99:6 D4:3 D5:3 F4:5, largeur 3
+[M_E7:03]
+
+<M-CD1E>  ; fenêtres 72:0, largeur 8
+フリーキック
+
+<M-CD25>  ; fenêtres 73:0, largeur 8
+コーナーキック
+
+<M-CD2D>  ; fenêtres 74:0 D9:0 DA:0 DB:0 DC:0, largeur 18
+キッカーを　えらんでください
+
+<M-CD3C>  ; fenêtres 75:0, largeur 12
+せんしゅのポジションを
+
+<M-CD48>  ; fenêtres 75:1, largeur 12
+かえますか？
+
+<M-CD4F>  ; fenêtres 75:2, largeur 8
+かえる
+
+<M-CD53>  ; fenêtres 75:3, largeur 8
+かえない
+
+<M-CD58>  ; fenêtres 76:0, largeur 10
+ポジションいどう
+
+<M-CD61>  ; fenêtres 76:1, largeur 9
+いどうする
+
+<M-CD67>  ; fenêtres 74:1, largeur 22
+[M_E3:01]
+
+<M-CD6A>  ; fenêtres 74:2, largeur 22
+[M_E3:02]
+
+<M-CD6D>  ; fenêtres 74:3, largeur 22
+[M_E3:03]
+
+<M-CD70>  ; fenêtres 74:4, largeur 22
+[M_E3:04]
+
+<M-CD73>  ; fenêtres 74:5, largeur 14
+[M_E3:05]
+
+<M-CD76>  ; fenêtres 74:6, largeur 14
+[M_E3:06]
+
+<M-CD79>  ; fenêtres 74:7, largeur 14
+[M_E3:07]
+
+<M-CD7C>  ; fenêtres 74:8, largeur 14
+[M_E3:08]
+
+<M-CD7F>  ; fenêtres 74:9, largeur 6
+[M_E3:09]
+
+<M-CD82>  ; fenêtres 74:10, largeur 6
+[M_E3:0A]
+
+<M-CD85>  ; fenêtres 77:6 BB:8, largeur 4
+[M_DB:02]
+
+<M-CD88>  ; fenêtres 77:7 BB:10, largeur 4
+[M_DB:01]
+
+<M-CD8B>  ; fenêtres 77:8 BB:9, largeur 2
+[M_DB:00]
+
+<M-CD8E>  ; fenêtres 77:1, largeur 10
+[M_DA]
+
+<M-CD90>  ; fenêtres E4:8 E5:8, largeur 13
+みかたGK
+
+<M-CD96>  ; fenêtres D0:4 D2:6 D4:2 D5:2 D6:2 D7:2 F0:6 F2:4 F4:4 F5:4 F6:4 F7:4, largeur 26
+ガッツ
+
+<M-CD9A>  ; fenêtres D0:2 D2:2 D6:4 D7:6 F0:4 F2:7 F5:6 F6:6 F7:8, largeur 9
+OFこうどう
+
+<M-CDA1>  ; fenêtres D1:7 D3:4 F1:9 F3:6, largeur 9
+DFこうどう
+
+<M-CDA8>  ; fenêtres D4:5 D5:4 F4:7, largeur 9
+GKこうどう
+
+<M-CDAF>  ; fenêtres DE:0 EE:2, largeur 10
+シュートコースは？
+
+<M-CDB9>  ; fenêtres DF:0 EF:2, largeur 10
+かべのいちは？
+
+<M-CDC1>  ; fenêtres D4:1 D5:1 F4:3, largeur 27
+[M_E0:02]
+
+<M-CDC4>  ; fenêtres D7:5 F7:7, largeur 19
+[M_E0:02]
+
+<M-CDC7>  ; fenêtres D0:9 D2:5 D6:5 D7:7 DD:1 F0:11 F2:9 F5:7 F6:7 F7:9, largeur 11
+[M_E6:0700]　
+
+<M-CDCC>  ; fenêtres D0:10 F0:12, largeur 11
+[M_E6:0702]　
+
+<M-CDD1>  ; fenêtres D0:11 F0:13, largeur 11
+[M_E6:0704]　
+
+<M-CDD6>  ; fenêtres D1:8 D3:6 F1:10 F3:8, largeur 11
+[M_E6:0700]あ
+
+<M-CDDB>  ; fenêtres D1:9 F1:11, largeur 11
+[M_E6:0702]あ
+
+<M-CDE0>  ; fenêtres D1:10 F1:12, largeur 11
+[M_E6:0704]あ
+
+<M-CDE5>  ; fenêtres D4:7 D5:5 F4:9, largeur 11
+[M_E6:0700]い
+
+<M-CDEA>  ; fenêtres DE:1 DF:1 EE:3 EF:3, largeur 11
+ひだり
+
+<M-CDEE>  ; fenêtres DE:3 DF:3 EE:5 EF:5, largeur 5
+みぎ
+
+<M-CDF1>  ; fenêtres 7C:0 7D:0 7E:0, largeur 15
+[M_F8:03]　
+
+<M-CDF5>  ; fenêtres 7C:1 7D:1 7E:1, largeur 15
+[M_F8:03]あ
+
+<M-CDF9>  ; fenêtres 7D:2 7E:2, largeur 15
+[M_F8:03]い
+
+<M-CDFD>  ; fenêtres 7E:3, largeur 15
+[M_F8:03]う
+
+<M-CE01>  ; fenêtres BC:0 BD:0, largeur 15
+[M_F8:04]　
+
+<M-CE05>  ; fenêtres BC:1 BD:1, largeur 15
+[M_F8:04]あ
+
+<M-CE09>  ; fenêtres BD:2, largeur 15
+[M_F8:04]い
+
+<M-CE11>  ; fenêtres 82:0, largeur 15
+[M_F8:05]　
+
+<M-CE15>  ; fenêtres 82:1, largeur 15
+[M_F8:05]あ
+
+<M-CE21>  ; fenêtres 7F:0, largeur 15
+[M_F8:06]　
+
+<M-CE25>  ; fenêtres 7F:1, largeur 15
+[M_F8:06]あ
+
+<M-CE31>  ; fenêtres CC:0 CD:0, largeur 15
+[M_F8:07]　
+
+<M-CE35>  ; fenêtres CC:1 CD:1, largeur 15
+[M_F8:07]あ
+
+<M-CE39>  ; fenêtres CD:2, largeur 15
+[M_F8:07]い
+
+<M-CE41>  ; fenêtres 83:0, largeur 15
+[M_F8:08]　
+
+<M-CE45>  ; fenêtres 83:1, largeur 15
+[M_F8:08]あ
+
+<M-CE51>  ; fenêtres 81:0, largeur 15
+[M_F8:09]　
+
+<M-CE55>  ; fenêtres 81:1, largeur 15
+[M_F8:09]あ
+
+<M-CE61>  ; fenêtres 84:0, largeur 15
+[M_F8:0B]　
+
+<M-CE65>  ; fenêtres 84:1, largeur 15
+[M_F8:0B]あ
+
+<M-CE71>  ; fenêtres 85:0, largeur 15
+[M_F8:12]　
+
+<M-CE75>  ; fenêtres 85:1, largeur 15
+[M_F8:12]あ
+
+<M-CE79>  ; fenêtres 17:0, largeur 15
+[M_F8:0C]　
+
+<M-CE7D>  ; fenêtres 17:1, largeur 15
+[M_F8:0C]あ
+
+<M-CE81>  ; fenêtres 86:2, largeur 21
+あなたじしんもしあいに　さんかしますか？
+
+<M-CE96>  ; fenêtres 8A:12 8A:14, largeur 2
+2P
+
+<M-CE99>  ; fenêtres 87:2, largeur 6
+だれをえらぶ？
+
+<M-CEA1>  ; fenêtres 88:1, largeur 27
+きみもチームのいちいんだ
+
+<M-CEAE>  ; fenêtres 88:2, largeur 27
+きみのじつりょくを　みんなにみせてやれ。
+
+<M-CEC3>  ; fenêtres 89:1, largeur 27
+だいぶシュートりょくがあがったな。
+
+<M-CED5>  ; fenêtres 89:2, largeur 27
+そろそろじぶんだけのオリジナルにしてみてはどうかな？
+
+<M-CEF0>  ; fenêtres 78:0, largeur 26
+いや　このしあいをかつには
+
+<M-CEFE>  ; fenêtres 78:1, largeur 26
+ぜひとも　かれのちからが　ひつようだ。
+
+<M-CF12>  ; fenêtres 78:2, largeur 26
+かれは　ぜったいにつかうぞ。
+
+<M-CF21>  ; fenêtres 4D:3 4E:2 4F:2 5C:2 5E:1 8C:2, largeur 20
+YES
+
+<M-CF25>  ; fenêtres 4D:4 4E:3 4F:3 5C:3 5E:2 8C:3, largeur 11
+NO
+
+<M-CF28>  ; fenêtres 4D:0, largeur 27
+バスコにかてるなら　じょうできだ。
+
+<M-CF3A>  ; fenêtres 4D:1, largeur 27
+らいげつにせまった　ラテンアメリカカップに
+
+<M-CF50>  ; fenêtres 4D:2, largeur 27
+でてみるか？
+
+<M-CF57>  ; fenêtres 4E:0, largeur 27
+うーん　いまいっぽだな・・・
+
+<M-CF66>  ; fenêtres 4E:1, largeur 27
+ヨーロッパにえんせいして　きたえるか？
+
+<M-CF7A>  ; fenêtres 50:0, largeur 27
+きょうのまけは　ざんねんだったな。
+
+<M-CF8C>  ; fenêtres 50:1, largeur 27
+だが　またひとつ　まなんだな。
+
+<M-CF9C>  ; fenêtres 50:2, largeur 27
+もう　おまえはりっぱなプロだ。
+
+<M-CFAC>  ; fenêtres 50:3, largeur 27
+にほんにかえっても　はずかしくないぞ。
+
+<M-CFC0>  ; fenêtres 5C:0, largeur 27
+だが　そのまえに　ヨーロッパにいって
+
+<M-CFD3>  ; fenêtres 5C:1, largeur 27
+クラブチームと　しんぜんしあいをしてみようか？
+
+<M-CFEB>  ; fenêtres 5D:0, largeur 27
+どうだ　つばさ。　いいべんきょうになっただろう。
+
+<M-D004>  ; fenêtres 5D:1, largeur 27
+ミランにかったおまえが　つぎにすることは
+
+<M-D019>  ; fenêtres 5D:2, largeur 27
+おまえのちからを　にほんで　はっきすることだ。
+
+<M-D031>  ; fenêtres 5E:0, largeur 27
+にほんで　プレイしてみよう　つばさ！
+
+<M-D044>  ; fenêtres 5F:0, largeur 27
+ミランにまけたことは　たしかにざんねんだ。
+
+<M-D05A>  ; fenêtres 5F:1, largeur 27
+だが　そのつよさをしることはできた。
+
+<M-D06D>  ; fenêtres 8C:0, largeur 27
+このけいけんを　いかすためにも
+
+<M-D07D>  ; fenêtres 8C:1, largeur 27
+ブラジルリーグの　オープンせんにでよう
+
+<M-D091>  ; fenêtres 8D:0, largeur 27
+ジャイロカップにでることに　いぞんはないな。
+
+<M-D0A8>  ; fenêtres 8D:1, largeur 27
+せかいじゅうから　きょうごうたちがくる。
+
+<M-D0BD>  ; fenêtres 8D:2, largeur 27
+これに　かって　ワールドカップへ　はずみをつけよう！
+
+<M-D0D8>  ; fenêtres 8E:0, largeur 27
+つばさ　これからのプロじんせいに
+
+<M-D0E9>  ; fenêtres 8E:1, largeur 27
+ふあんはつきものだ。
+
+<M-D0F4>  ; fenêtres 8E:2, largeur 27
+だが　ふあんにまけて　プレイがにぶってはだめだぞ。
+
+<M-D10E>  ; fenêtres 8F:0, largeur 27
+おまえが　サイクロンをうみだすきっかけとなった
+
+<M-D126>  ; fenêtres 8F:1, largeur 27
+ジャイロをきねんした　たいかいがひらかれる。
+
+<M-D13D>  ; fenêtres 8F:2, largeur 27
+ぜひ　しゅつじょうしよう。
+
+<M-D14B>  ; fenêtres BE:0, largeur 27
+つばさ　プロとして　ここまだきて
+
+<M-D15C>  ; fenêtres BE:1, largeur 27
+かんしょくは　つかめたか？
+
+<M-D16A>  ; fenêtres BE:2, largeur 27
+にほんで　プロリーグほっそくきねんの
+
+<M-D17D>  ; fenêtres BE:3, largeur 27
+サッカーグランプリが　おこなわれる。
+
+<M-D190>  ; fenêtres BF:0, largeur 27
+せかいのくにぐにの　だいひょうが
+
+<M-D1A1>  ; fenêtres BF:1, largeur 27
+ナンバーワンをかけて　あらそうんだ。
+
+<M-D1B4>  ; fenêtres BF:2, largeur 27
+これまでの　けいけんと　こんごをうらなうためにも
+
+<M-D1CD>  ; fenêtres BF:3, largeur 27
+これにでるぞ！
+
+<M-D1D5>  ; fenêtres 4F:0, largeur 27
+つばさ　けっしんはついたか？
+
+<M-D1E4>  ; fenêtres 4F:1, largeur 27
+にほんに　かえるか？
+
+<M-D1EF>  ; fenêtres 9D:5 9E:5 9F:5, largeur 18
+[M_EC:0004]
+
+<M-D1F3>  ; fenêtres 9E:9 9F:9, largeur 18
+[M_EC:0104]
+
+<M-D1F7>  ; fenêtres 9F:13, largeur 18
+[M_EC:0204]
+
+<M-D1FB>  ; fenêtres 9D:6 9E:6 9F:6, largeur 12
+[M_EC:0005]
+
+<M-D1FF>  ; fenêtres 9E:10 9F:10, largeur 12
+[M_EC:0105]
+
+<M-D203>  ; fenêtres 9F:14, largeur 12
+[M_EC:0205]
+
+<M-D207>  ; fenêtres 9D:7 9E:7 9F:7, largeur 6
+[M_EC:0003]
+
+<M-D20B>  ; fenêtres 9E:11 9F:11, largeur 6
+[M_EC:0103]
+
+<M-D20F>  ; fenêtres 9F:15, largeur 6
+[M_EC:0203]
+
+<M-D213>  ; fenêtres A1:4, largeur 12
+[M_EC:000B]
+
+<M-D21F>  ; fenêtres A1:5 A5:5, largeur 6
+[M_EC:000D]
+
+<M-D22B>  ; fenêtres 9B:2 A5:4 AB:3, largeur 4
+[M_EC:000C]
+
+<M-D237>  ; fenêtres B9:2 BA:2 BB:2, largeur 28
+[M_E0:01]い
+
+<M-D23B>  ; fenêtres B9:3 BA:3 BB:3, largeur 21
+[M_E0:01]う
+
+<M-D23F>  ; fenêtres C9:0 CA:0, largeur 17
+どこにパス？
+
+<M-D246>  ; fenêtres 44:11, largeur 19
+[M_EB:050000][M_E6:0B00]　[M_D4:0A]　
+
+<M-D252>  ; fenêtres 44:10, largeur 19
+[M_EB:050100][M_E6:0B01]　[M_D3:0120]　[M_D3:0121]　[M_D3:0122]
+
+<M-D266>  ; fenêtres 44:9, largeur 19
+[M_EB:050200][M_E6:0B02]　[M_D3:0220]　[M_D3:0221]　[M_D3:0222]
+
+<M-D27A>  ; fenêtres 44:8, largeur 19
+[M_EB:050300][M_E6:0B03]　[M_D3:0320]　[M_D3:0321]　[M_D3:0322]
+
+<M-D28E>  ; fenêtres 44:7, largeur 19
+[M_EB:050400][M_E6:0B04]　[M_D3:0420]　[M_D3:0421]　[M_D3:0422]
+
+<M-D2A2>  ; fenêtres 44:6, largeur 19
+[M_EB:050500][M_E6:0B05]　[M_D3:0520]　[M_D3:0521]　[M_D3:0522]
+
+<M-D2B6>  ; fenêtres 44:5, largeur 19
+[M_EB:050600][M_E6:0B06]　[M_D3:0620]　[M_D3:0621]　[M_D3:0622]
+
+<M-D2CA>  ; fenêtres 44:4, largeur 19
+[M_EB:050700][M_E6:0B07]　[M_D3:0720]　[M_D3:0721]　[M_D3:0722]
+
+<M-D2DE>  ; fenêtres 44:3, largeur 19
+[M_EB:050800][M_E6:0B08]　[M_D3:0820]　[M_D3:0821]　[M_D3:0822]
+
+<M-D2F2>  ; fenêtres 44:2, largeur 19
+[M_EB:050900][M_E6:0B09]　[M_D3:0920]　[M_D3:0921]　[M_D3:0922]
+
+<M-D306>  ; fenêtres 44:1, largeur 19
+[M_EB:050A00][M_E6:0B0A]　[M_D3:0A20]　[M_D3:0A21]　[M_D3:0A22]
+
+<M-D31A>  ; fenêtres 47:11, largeur 19
+[M_EB:050B00]　　　　[M_D4:0A]さ
+
+<M-D326>  ; fenêtres 47:10, largeur 19
+[M_EB:050C00]　　　　[M_D3:0C20]　[M_D3:0C21]　[M_D3:0C22]
+
+<M-D33A>  ; fenêtres 47:9, largeur 19
+[M_EB:050D00]　　　　[M_D3:0D20]　[M_D3:0D21]　[M_D3:0D22]
+
+<M-D34E>  ; fenêtres 47:8, largeur 19
+[M_EB:050E00]　　　　[M_D3:0E20]　[M_D3:0E21]　[M_D3:0E22]
+
+<M-D362>  ; fenêtres 47:7, largeur 19
+[M_EB:050F00]　　　　[M_D3:0F20]　[M_D3:0F21]　[M_D3:0F22]
+
+<M-D376>  ; fenêtres 47:6, largeur 19
+[M_EB:051000]　　　　[M_D3:1020]　[M_D3:1021]　[M_D3:1022]
+
+<M-D38A>  ; fenêtres 47:5, largeur 19
+[M_EB:051100]　　　　[M_D3:1120]　[M_D3:1121]　[M_D3:1122]
+
+<M-D39E>  ; fenêtres 47:4, largeur 19
+[M_EB:051200]　　　　[M_D3:1220]　[M_D3:1221]　[M_D3:1222]
+
+<M-D3B2>  ; fenêtres 47:3, largeur 19
+[M_EB:051300]　　　　[M_D3:1320]　[M_D3:1321]　[M_D3:1322]
+
+<M-D3C6>  ; fenêtres 47:2, largeur 19
+[M_EB:051400]　　　　[M_D3:1420]　[M_D3:1421]　[M_D3:1422]
+
+<M-D3DA>  ; fenêtres 47:1, largeur 19
+[M_EB:051500]　　　　[M_D3:1520]　[M_D3:1521]　[M_D3:1522]
+
+<M-D3EE>  ; fenêtres EB:1, largeur 19
+[M_EB:051600][M_F7:16]　[M_D4:0A]に
+
+<M-D3F9>  ; fenêtres EB:2, largeur 19
+[M_EB:051700][M_F7:17]　[M_D4:0A]ぬ
+
+<M-D404>  ; fenêtres EB:3, largeur 19
+[M_EB:051800][M_F7:18]　[M_D4:0A]ね
+
+<M-D40F>  ; fenêtres E9:1, largeur 19
+[M_EB:051900][M_F7:19]　[M_D3:1920]　[M_D3:1921]　[M_D3:1922]
+
+<M-D422>  ; fenêtres E9:2, largeur 19
+[M_EB:051A00][M_F7:1A]　[M_D3:1A20]　[M_D3:1A21]　[M_D3:1A22]
+
+<M-D435>  ; fenêtres E9:3, largeur 19
+[M_EB:051B00][M_F7:1B]　[M_D3:1B20]　[M_D3:1B21]　[M_D3:1B22]
+
+<M-D448>  ; fenêtres E9:4, largeur 19
+[M_EB:051C00][M_F7:1C]　[M_D3:1C20]　[M_D3:1C21]　[M_D3:1C22]
+
+<M-D45B>  ; fenêtres E9:5, largeur 19
+[M_EB:051D00][M_F7:1D]　[M_D3:1D20]　[M_D3:1D21]　[M_D3:1D22]
+
+<M-D46E>  ; fenêtres E9:6, largeur 19
+[M_EB:051E00][M_F7:1E]　[M_D3:1E20]　[M_D3:1E21]　[M_D3:1E22]
+
+<M-D481>  ; fenêtres E9:7, largeur 19
+[M_EB:051F00][M_F7:1F]　[M_D3:1F20]　[M_D3:1F21]　[M_D3:1F22]
+
+<M-D494>  ; fenêtres E9:8, largeur 19
+[M_EB:052000][M_F7:20]　[M_D3:2020]　[M_D3:2021]　[M_D3:2022]
+
+<M-D4A7>  ; fenêtres E9:9, largeur 19
+[M_EB:052100][M_F7:21]　[M_D3:2120]　[M_D3:2121]　[M_D3:2122]
+
+<M-D4BA>  ; fenêtres E9:10, largeur 19
+[M_EB:052200][M_F7:22]　[M_D3:2220]　[M_D3:2221]　[M_D3:2222]
+
+<M-D4CD>  ; fenêtres 45:11, largeur 19
+[M_D3:0123]　[M_D3:0124]　[M_D3:0125]　[M_D3:0126]
+
+<M-D4DD>  ; fenêtres 45:10, largeur 19
+[M_D3:0223]　[M_D3:0224]　[M_D3:0225]　[M_D3:0226]
+
+<M-D4ED>  ; fenêtres 45:9, largeur 19
+[M_D3:0323]　[M_D3:0324]　[M_D3:0325]　[M_D3:0326]
+
+<M-D4FD>  ; fenêtres 45:8, largeur 19
+[M_D3:0423]　[M_D3:0424]　[M_D3:0425]　[M_D3:0426]
+
+<M-D50D>  ; fenêtres 45:7, largeur 19
+[M_D3:0523]　[M_D3:0524]　[M_D3:0525]　[M_D3:0526]
+
+<M-D51D>  ; fenêtres 45:6, largeur 19
+[M_D3:0623]　[M_D3:0624]　[M_D3:0625]　[M_D3:0626]
+
+<M-D52D>  ; fenêtres 45:5, largeur 19
+[M_D3:0723]　[M_D3:0724]　[M_D3:0725]　[M_D3:0726]
+
+<M-D53D>  ; fenêtres 45:4, largeur 19
+[M_D3:0823]　[M_D3:0824]　[M_D3:0825]　[M_D3:0826]
+
+<M-D54D>  ; fenêtres 45:3, largeur 19
+[M_D3:0923]　[M_D3:0924]　[M_D3:0925]　[M_D3:0926]
+
+<M-D55D>  ; fenêtres 45:2, largeur 19
+[M_D3:0A23]　[M_D3:0A24]　[M_D3:0A25]　[M_D3:0A26]
+
+<M-D57D>  ; fenêtres 48:11, largeur 19
+[M_D3:0C23]　[M_D3:0C24]　[M_D3:0C25]　[M_D3:0C26]
+
+<M-D58D>  ; fenêtres 48:10, largeur 19
+[M_D3:0D23]　[M_D3:0D24]　[M_D3:0D25]　[M_D3:0D26]
+
+<M-D59D>  ; fenêtres 48:9, largeur 19
+[M_D3:0E23]　[M_D3:0E24]　[M_D3:0E25]　[M_D3:0E26]
+
+<M-D5AD>  ; fenêtres 48:8, largeur 19
+[M_D3:0F23]　[M_D3:0F24]　[M_D3:0F25]　[M_D3:0F26]
+
+<M-D5BD>  ; fenêtres 48:7, largeur 19
+[M_D3:1023]　[M_D3:1024]　[M_D3:1025]　[M_D3:1026]
+
+<M-D5CD>  ; fenêtres 48:6, largeur 19
+[M_D3:1123]　[M_D3:1124]　[M_D3:1125]　[M_D3:1126]
+
+<M-D5DD>  ; fenêtres 48:5, largeur 19
+[M_D3:1223]　[M_D3:1224]　[M_D3:1225]　[M_D3:1226]
+
+<M-D5ED>  ; fenêtres 48:4, largeur 19
+[M_D3:1323]　[M_D3:1324]　[M_D3:1325]　[M_D3:1326]
+
+<M-D5FD>  ; fenêtres 48:3, largeur 19
+[M_D3:1423]　[M_D3:1424]　[M_D3:1425]　[M_D3:1426]
+
+<M-D60D>  ; fenêtres 48:2, largeur 19
+[M_D3:1523]　[M_D3:1524]　[M_D3:1525]　[M_D3:1526]
+
+<M-D64D>  ; fenêtres EA:2, largeur 19
+[M_D3:1923]　[M_D3:1924]　[M_D3:1925]　[M_D3:1926]
+
+<M-D65D>  ; fenêtres EA:3, largeur 19
+[M_D3:1A23]　[M_D3:1A24]　[M_D3:1A25]　[M_D3:1A26]
+
+<M-D66D>  ; fenêtres EA:4, largeur 19
+[M_D3:1B23]　[M_D3:1B24]　[M_D3:1B25]　[M_D3:1B26]
+
+<M-D67D>  ; fenêtres EA:5, largeur 19
+[M_D3:1C23]　[M_D3:1C24]　[M_D3:1C25]　[M_D3:1C26]
+
+<M-D68D>  ; fenêtres EA:6, largeur 19
+[M_D3:1D23]　[M_D3:1D24]　[M_D3:1D25]　[M_D3:1D26]
+
+<M-D69D>  ; fenêtres EA:7, largeur 19
+[M_D3:1E23]　[M_D3:1E24]　[M_D3:1E25]　[M_D3:1E26]
+
+<M-D6AD>  ; fenêtres EA:8, largeur 19
+[M_D3:1F23]　[M_D3:1F24]　[M_D3:1F25]　[M_D3:1F26]
+
+<M-D6BD>  ; fenêtres EA:9, largeur 19
+[M_D3:2023]　[M_D3:2024]　[M_D3:2025]　[M_D3:2026]
+
+<M-D6CD>  ; fenêtres EA:10, largeur 19
+[M_D3:2123]　[M_D3:2124]　[M_D3:2125]　[M_D3:2126]
+
+<M-D6DD>  ; fenêtres EA:11, largeur 19
+[M_D3:2223]　[M_D3:2224]　[M_D3:2225]　[M_D3:2226]
+
+<M-D6ED>  ; fenêtres CE:1, largeur 13
+こうげきのイメージは？
+
+<M-D6F9>  ; fenêtres CE:3, largeur 11
+こじんぎ　しゅたい
+
+<M-D703>  ; fenêtres CE:4, largeur 26
+パスワーク　しゅたい
+
+<M-D70E>  ; fenêtres CF:1, largeur 14
+ひっさつわざのつかいかたは？
+
+<M-D71D>  ; fenêtres CF:3, largeur 11
+せっきょくプレイ
+
+<M-D726>  ; fenêtres CF:4, largeur 26
+しんちょうプレイ
+
+<M-D72F>  ; fenêtres 47:0, largeur 18
+LV　　　　　キック　まもり　はしり
+
+<M-D792>  ; fenêtres 80:0, largeur 1
+[M_FF]

@@ -42,7 +42,7 @@ for c in codes_fr:
 wid[0] = 4
 # Réserves de tuiles de la VWF : uniquement des tuiles de la police dont le code est inutilisé en français
 # (les tuiles $100-$17F contiennent des graphismes permanents : portrait du commentateur, ATH du match)
-POOLB = list(range(0x26,0x33)) + list(range(0x3F,0x6E))   # match : le jeu recharge 33-3E et 6F-9A ; 6E = « / »
+POOLB = list(range(0x26,0x33)) + list(range(0x3F,0x6D))   # match : le jeu recharge 33-3E et 6F-9A ; 6D = « ; », 6E = « / »
 POOLA = POOLB + [c for c in list(range(0x6F,0x78)) + [0x80] if c not in codes_fr]
 dbl = lambda d: '\n'.join('        db ' + ','.join('$%02X'%b for b in d[i:i+16]) for i in range(0,len(d),16))
 dwl = lambda d: '\n'.join('        dw ' + ','.join('$%04X'%b for b in d[i:i+8]) for i in range(0,len(d),8))
@@ -60,7 +60,7 @@ POOLA:
 {dwl(POOLA)}
 """
 
-# --- textes de test (optionnels)
+# --- textes de test (optionnels) ; les textes de menus sont maintenant dans scripts\menus_fr.txt (outils\script\menus.py)
 if '--sans-textes' not in sys.argv:
     def e(s): return bytes(enc[c] for c in s)
     def put(off, s, n):
@@ -71,20 +71,13 @@ if '--sans-textes' not in sys.argv:
     for s,ptrs,p in (('Chilavert',[0x3798],0x41BC),('Sao Paulo',[0x3E28,0x3E2A,0x3E2C,0x3E2E,0x3E30],0x4228),('Testa',[0x308A],0x44CD),('Kaltz',[0x308E],0x44D3)):
         b = e(s)+b'\xfc'; rom[p:p+len(b)] = b
         for po in ptrs: setptr(po, p+0x8000)
-    put(0xC05D,'Infos',5); put(0xC063,'Equipe',6); put(0xC06A,'Plan',4); put(0xC06F,'Match',5); put(0xC636,'Top',3)
-    put(0xC63A,'Début réunion.',14)
     put(0x9365B,':',1); put(0x9365D,'engage.',7); put(0x93665,'En jeu !',8)
-    put(0xCC2A,'Quoi?',5); put(0xCD9A,'Attaq.',6); put(0xCDA1,'Défen.',6)
     pools = [[0x45C7,0x45EC],[0x45F8,0x4630],[0x4638,0x4660],[0x4703,0x474B]]
     for s,ptrs in (('Falcao',[0x3088]),('Strat',[0x3066]),('Jiu',[0x308C]),('Tsubasa',[0x3030]),('Rivelino',[0x3086]),
                    ('Bernardo',[0x3084]),('Oscar',[0x3082]),('Junière',[0x3080]),('Cerezo',[0x307E]),('Renato',[0x307A]),('Ishizaki',[0x3038])):
         b = e(s)+b'\xfc'; pl = next(p for p in pools if p[1]-p[0] >= len(b))
         a = pl[0]; rom[a:a+len(b)] = b; pl[0] += len(b)
         for po in ptrs: setptr(po, a+0x8000)
-    a = 0xC6C9; tp = 0xA63E
-    for s in ('Schéma','Défense','Rempl.','Niveau','Marque','Fin'):
-        b = e(s)+b'\xfc'; rom[a:a+len(b)] = b; setptr(tp, a); a += len(b); tp += 4
-    put(0xC67D,'Onze',4); put(0xC6AE,'Banc',6)
 
 # --- mise en page : textes collés au cadre descendus d'une rangée (la moitié haute des lettres VWF doit avoir de la place)
 # écran-titre avec sauvegarde ($01:AD74, CONTINUE / KICK OFF / ALL STAR) : fenêtre plus haute d'une rangée, choix en rangées 2, 4, 6
@@ -150,13 +143,17 @@ titre.soustitre(rom, chemin('blocs', 'titre_soustitre_edit_fr.bmp'))
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'script'))
 import script
 enc['\u3000'] = 0                                # espace japonaise = espace
+enc['⚽'] = 0x9F                                  # ballon des titres de menus (dessin d'origine de la police, pas dans ct4_fr.tbl)
 script.inserer(rom, enc)
 import noms
 noms.inserer(rom, enc)                          # noms (joueurs, équipes, techniques) en banque $3E
+import menus
+menus.inserer(rom, enc)                         # textes des menus en banque $3D
 
 src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read() \
       + open(os.path.join(os.path.dirname(ICI),'script','textes.asm'),encoding='utf-8').read() \
-      + open(os.path.join(os.path.dirname(ICI),'script','noms.asm'),encoding='utf-8').read()
+      + open(os.path.join(os.path.dirname(ICI),'script','noms.asm'),encoding='utf-8').read() \
+      + open(os.path.join(os.path.dirname(ICI),'script','menus.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
     rom[off:off+len(data)] = data

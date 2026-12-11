@@ -11,6 +11,21 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Textes des menus extraits et relogés, menu ALL STAR en français provisoire** (`HASHMEN`)
+
+- Les textes des menus sont extraits : 728 textes répartis dans 252 fenêtres, dans `scripts/menus_jp.txt` et `scripts/menus_fr.txt`, au même format que le reste. Chaque bloc indique les fenêtres qui l'utilisent et la largeur disponible ; la police des menus est à largeur fixe. (Claude)
+- Plus de limite de place pour les menus : un texte modifié est relogé, et les fenêtres sont repointées. (Claude)
+- Menu du mode ALL STAR en français **provisoire** (« Choix du mode », « Joueurs », « Equipe », « Choix », « Durée »…), à remplacer par la traduction de Hiei-. Les anciens textes de menus écrits directement dans la ROM (Infos, Equipe, Plan, Match, Schéma…) passent dans `menus_fr.txt`. Testé dans l'émulateur par Claude. (signalé par Hiei- ; Claude)
+- Le ballon des titres de menus est de retour : le « ; » ajouté à la police l'avait remplacé. Il s'écrit `⚽` dans les fichiers. (Claude)
+
+![Menu ALL STAR en français provisoire](captures/menu_allstar.png)
+
+- *Technique* :
+  - Fenêtres en `$01:A000` : largeur, hauteur, 00, 00, largeur, hauteur, nombre de choix, puis pour chaque choix : rangée, colonne et pointeur 16 bits vers un texte terminé par `FC`. Tous ces textes sont lus octet par octet par `$04:EBB7` (`LDA ($04),Y`).
+  - La banque `$01` est pleine. Crochet `outils/script/menus.asm` (`$04:EBB7` → `$30:F080`) : un pointeur sous `$C000` est lu en banque `$3D`, sinon en `$01`. Les textes japonais sont tous à `$C05D` ou plus loin.
+  - Les codes de menus n'ont pas les mêmes paramètres que les scripts. Les comptes ont été ajustés sur les données, et les 729 textes sont bien formés. `E6` = sous-code puis 1 paramètre (aucun pour `05` = minutes du match, `16`, `17`, `1A`, `1B` et `1C`). Format `[M_E6:05]`.
+  - Police : `9F` = ballon (38 fois dans les menus), donc le « ; » passe de `9F` à `6D`, retiré des réserves de la VWF.
+
 **Ménage dans les scripts** (`b7a04f9`)
 
 - Fichiers supprimés car devenus inutiles :
