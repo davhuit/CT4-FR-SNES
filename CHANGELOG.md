@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Outil des scripts, intro relogée, grille du nom réordonnée, nouveaux signes** (`HASHTXT`)
+**Outil des scripts, intro relogée, grille du nom réordonnée, nouveaux signes** (`4653a63`)
 
 - Nouvel outil pour les textes : `outils/script/script.py extraire` sort les scripts 01, 02 et 03 en japonais dans `scripts/scriptNN_jp.txt`, une entrée par bloc avec ses codes de contrôle. La réinsertion lit `scripts/scriptNN_fr.txt` à chaque construction de la ROM. Adresses des scripts fournies par Hiei-. (Hiei- ; Claude)
 - Plus de limite de longueur : le texte français va dans la place libre de la ROM étendue, et le jeu y est redirigé par un saut. (Claude)
