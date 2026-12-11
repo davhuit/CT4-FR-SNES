@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Écran de saisie du nom en français, et correction de la relecture des tuiles** (`XXXXXXX`)
+**Écran de saisie du nom en français, et correction de la relecture des tuiles** (`d64594b`)
 
 - L'écran de saisie du nom est traduit. Le titre devient « Ton nom ? », et la grille contient les minuscules, les majuscules, les lettres accentuées, les chiffres, la ponctuation et une case « Fin ». La première rangée reste vide, parce que, collée au cadre, elle coupait le haut des lettres ; on peut y sélectionner une case pour insérer une espace. Le nom reste limité à 6 caractères, comme en japonais. (signalé par Hiei- ; Claude)
 - Correction d'un bug du moteur VWF qui touchait tout le jeu : quand le moteur relisait l'écran pour récupérer des tuiles libres, toute sa carte était décalée d'une case. Il en résultait des lettres abîmées, des tuiles données à deux lettres à la fois et une barre noire au passage du curseur. Les autres écrans chargés en texte peuvent en avoir profité. (signalé par Hiei- ; Claude)
