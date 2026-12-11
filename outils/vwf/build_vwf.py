@@ -92,13 +92,13 @@ rom[0xAD6C] = 0x02                               # écran-titre ($01:AD6A : 06, 
 
 # --- écran de saisie du nom (permanent) : grille 9 x 10, table des codes $06:94B9 (2 pages de 90, ordre colonne par colonne,
 #     index = colonne*10 + rangée ; index $57 = « fin »), textes affichés $01:C3FD+ (fenêtres $01:A470 et $01:A47F / $01:A4AC)
-GRILLE = ["_ _ _ _ _ _ _ _ _",          # rangée 0 : collée au cadre (haut des lettres coupé) -> cases vides (espace)
+GRILLE = ["- . , _ _ _ _ _ _",          # rangée 0 : collée au cadre (haut coupé) -> signes bas seulement ; le curseur démarre sur « - »
           "a b c d e f g h i",
           "j k l m n o p q r",
-          "s t u v w x y z -",
+          "s t u v w x y z _",
           "A B C D E F G H I",
           "J K L M N O P Q R",
-          "S T U V W X Y Z .",
+          "S T U V W X Y Z _",
           "é è ê à â ç ù û _",           # _ en colonne 8, rangée 7 = case « Fin » (index $57)
           "ô î ï ' ! ? 0 1 2",
           "3 4 5 6 7 8 9 _ _"]           # _ ailleurs = case vide (insère une espace)
@@ -122,6 +122,10 @@ for base in (0xA486, 0xA4B5):                    # 10 entrées (rangée, colonne
     for r in range(10):
         e = base + r*4
         rom[e] = 1 + 2*r; rom[e+1] = 2; rom[e+2] = ptrs[r] & 0xFF; rom[e+3] = (ptrs[r] >> 8) | 0x80
+
+# 6e lettre saisie : le jeu redessine toute la grille avant d'envoyer le curseur sur « Fin » ($06:8F60) -> balayage visible
+# avec la VWF ; on saute ce redessin (le curseur est replacé par $07:D018 juste après)
+assert rom[0x30F60:0x30F64] == bytes([0x22,0x00,0xD0,0x04]); rom[0x30F60:0x30F64] = b'\xea' * 4
 
 # --- écran-titre : logo et sous-titre français (outils\titre\titre.py)
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'titre'))

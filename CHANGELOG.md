@@ -11,6 +11,17 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Saisie du nom : retouches, puis changement de méthode pour la VWF** (`XXXXXXX`)
+
+- Le curseur démarre maintenant sur une case visible. La rangée du haut, collée au cadre, contient des signes sans moitié haute (« - », « . », « , »), entièrement visibles, au lieu de cases vides. (signalé par Hiei- ; Claude)
+- À la 6ᵉ lettre, le jeu redessinait toute la grille, ce qui faisait un balayage visible avec la VWF. Ce redessin est supprimé, mais du coup l'ancienne case reste surlignée en même temps que « Fin ». (signalé par Hiei- ; Claude)
+- En suspens : le haut des lettres du titre « Ton nom ? » disparaît quelques images à chaque saisie, parce que le jeu vide la rangée du dessus avant de renvoyer le texte. La solution sera peut-être de passer cet écran en police 8×8 sans VWF. (décision de Hiei-)
+- **Changement de méthode (décision de Hiei-).** Le moteur VWF actuel reconvertit après coup tous les textes envoyés à l'écran. Il marche, mais il est lent dès que le jeu redessine de grandes fenêtres de menu : balayage visible sur la saisie du nom et sur l'écran de sauvegarde, et il faut corriger les écrans un par un. Il est mis de côté au profit d'une **VWF simple**, sur le modèle de celle de DBZ : branchée sur l'écriture de chaque caractère des dialogues (`$03:8BC0`), elle dessine la lettre et n'envoie que les tuiles modifiées. Les menus passeront en police à largeur fixe. (décision de Hiei- ; Claude)
+- *Technique* :
+  - `build_vwf.py` : rangée 0 de la grille = « - . , » ; l'appel `JSL $04D000` en `$06:8F60` (redessin de la grille avant de placer le curseur sur « Fin ») est remplacé par 4 `NOP`.
+  - L'essai de crochet du curseur (`$06:8E77`) a été retiré.
+  - Le moteur actuel (`outils/vwf/vwf.asm`) reste dans le dépôt pour référence, ainsi que tout ce qui sera repris : police VWF, largeurs, outils, écran-titre.
+
 **Écran de saisie du nom en français, et correction de la relecture des tuiles** (`d64594b`)
 
 - L'écran de saisie du nom est traduit. Le titre devient « Ton nom ? », et la grille contient les minuscules, les majuscules, les lettres accentuées, les chiffres, la ponctuation et une case « Fin ». La première rangée reste vide, parce que, collée au cadre, elle coupait le haut des lettres ; on peut y sélectionner une case pour insérer une espace. Le nom reste limité à 6 caractères, comme en japonais. (signalé par Hiei- ; Claude)
