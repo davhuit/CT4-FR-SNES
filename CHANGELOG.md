@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Ménage dans les scripts** (`HASHM`)
+**Ménage dans les scripts** (`b7a04f9`)
 
 - Fichiers supprimés car devenus inutiles :
   - `scripts/dictionnaire_jp.txt` : ancienne extraction des 23 tables de noms, remplacée par `noms_jp.txt` ;
