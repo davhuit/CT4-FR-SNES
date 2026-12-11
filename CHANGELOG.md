@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**VWF simple 8×8 pour les dialogues, menus en police fixe** (`HASHVWF`)
+**VWF simple 8×8 pour les dialogues, menus en police fixe** (`5ebd3fa`)
 
 - Nouvelle VWF, plus simple : à chaque ligne de dialogue que le jeu écrit, elle dessine les lettres au pixel près dans une police 8×8 et n'envoie à l'écran que les tuiles touchées. Plus de balayage sur les grands menus : la saisie du nom est de nouveau rapide, et son redessin à la 6ᵉ lettre est rétabli. (décision de Hiei- ; Claude)
 - Les menus (écran-titre, saisie du nom…) utilisent maintenant une police à largeur fixe, accents compris. (Claude)
