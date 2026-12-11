@@ -11,6 +11,26 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**VWF simple 8×8 pour les dialogues, menus en police fixe** (`HASHVWF`)
+
+- Nouvelle VWF, plus simple : à chaque ligne de dialogue que le jeu écrit, elle dessine les lettres au pixel près dans une police 8×8 et n'envoie à l'écran que les tuiles touchées. Plus de balayage sur les grands menus : la saisie du nom est de nouveau rapide, et son redessin à la 6ᵉ lettre est rétabli. (décision de Hiei- ; Claude)
+- Les menus (écran-titre, saisie du nom…) utilisent maintenant une police à largeur fixe, accents compris. (Claude)
+- Police provisoire, « juste pour bosser » : lettres et accents repris de la police de dialogues de DBZ de Hiei-, chiffres, « ? » et « ! » repris de la police japonaise de CT4. Hiei- la remplacera plus tard. (Hiei- ; Claude)
+- Le portrait du commentateur « ON AIR » disparaissait en match : la VWF écrivait dans des tuiles qui lui appartiennent. Elle n'utilise plus que des tuiles de caractères japonais inutiles en français. (signalé par Hiei- ; Claude)
+- Plantage aléatoire au lancement sous Mesen-S : corrigé. (signalé par Hiei- ; Claude)
+- Vérifié dans l'émulateur par Claude : intro, écran-titre, saisie du nom, avant-match et match. Le texte du commentateur est encore du japonais non traduit, d'où les lettres au hasard.
+
+![Intro, avant-match et match avec la VWF 8×8](captures/vwf8_intro_match.png)
+
+![Intro et saisie du nom en police fixe](captures/vwf8_intro_nom.png)
+
+- *Technique* :
+  - `outils/vwf/vwf8.asm` : `$03:8B4F` → `JML vwf_batch` (dessine les `$15` caractères de `$1116` à partir de `V_PIX`, nouvelle ligne si `$14` = 0 ou si `$0D` change, écrit un seul sous-paquet pour la rangée du bas, puis `JML $038BA3`). `$00:8141` → `JML vwf_nmi` (lit le mode menu/dialogue sur la tuile `$FF`, DMA canal 5 des tuiles en attente, 32 au plus par image, puis code d'origine). Variables en `$7F:8000`, tuiles en RAM en `$7F:9000`.
+  - Les tuiles `$100`-`$17F` ne sont pas libres : elles font partie du bloc police chargé au démarrage (portrait ON AIR, ATH du match). Réserves de tuiles = codes inutilisés en français : POOLA hors match (71 tuiles : `26`-`32`, `3F`-`77`, `80`), POOLB en match (`$7E102C` = 1, 61 tuiles : `26`-`32`, `3F`-`6E`).
+  - Plantage : la RAM de départ est aléatoire, et avec un `MAGIC` sur 8 bits le NMI pouvait croire le moteur initialisé (1 chance sur 256) et envoyer n'importe quoi. `MAGIC` passe à `$A85E` (16 bits).
+  - `build_vwf.py` : tables INK8 / WID8 / POOLA / POOLB en `$31:8000`, police fixe des menus écrite dans la police de base (ROM `0x1E400`). Le `NOP` de `$06:8F60` est retiré. L'ancien moteur (`vwf.asm`) n'est plus assemblé et reste pour référence.
+  - `blocs/police8_fr.bin` / `.bmp` : 256 codes × 8 octets d'encre.
+
 **Saisie du nom : retouches, puis changement de méthode pour la VWF** (`cf49a64`)
 
 - Le curseur démarre maintenant sur une case visible. La rangée du haut, collée au cadre, contient des signes sans moitié haute (« - », « . », « , »), entièrement visibles, au lieu de cases vides. (signalé par Hiei- ; Claude)

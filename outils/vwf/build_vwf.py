@@ -1,11 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-CT4-FR : construit une ROM de test avec le moteur VWF.
+CT4-FR : construit une ROM de test avec la VWF 8x8 des dialogues (outils\\vwf\\vwf8.asm).
 A lancer depuis C:\\CT4-Claude :   python outils\\vwf\\build_vwf.py
 Entrées : rom\\Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc
-          blocs\\police_vwf_fr.bin           (police VWF : 512 glyphes 8x12 2bpp, 24 o, index = code CT4 ; +256 = moitié droite)
-          blocs\\largeurs_vwf_fr.bin         (256 o largeurs + 256 o drapeau « moitié droite »)
-          blocs\\police_fr_1E400.bin          (police 8x8 de base, lettres/chiffres)
+          blocs\\police8_fr.bin              (police 8x8 : 256 codes x 8 octets d'encre ; menus en largeur fixe + VWF des dialogues)
           outils\\vwf\\ct4_fr.tbl             (encodage français)
           blocs\\titre_logo_edit_fr.bmp, blocs\\titre_soustitre_edit_fr.bmp (écran-titre, via outils\\titre\\titre.py)
 Sortie  : rom\\CT4_FR_vwf_test.sfc  (+ outils\\vwf\\vwf_full.asm)
@@ -26,37 +24,40 @@ for l in open(os.path.join(ICI,'ct4_fr.tbl'),encoding='utf-8'):
 enc[' '] = 0
 rom += b'\xff' * (0x200000 - len(rom))          # ROM étendue à 2 Mo (banques $30-$3F libres)
 
-# --- police 8x8 de base (routines qui recopient les glyphes, ex. titre d'équipe)
-old = open(chemin('blocs','police_fr_1E400.bin'),'rb').read()
-for t in list(range(0x01,0x1B)) + list(range(0x33,0x3D)) + list(range(0x81,0x9B)) + [0x78,0x79]:
-    rom[0x1E400+t*16:0x1E400+t*16+16] = old[t*16:t*16+16]
-
-# --- police VWF : glyphes 8x12 2bpp (index = code CT4, moitiés droites à +256) + largeurs
-font = open(chemin('blocs','police_vwf_fr.bin'),'rb').read()
-lw = open(chemin('blocs','largeurs_vwf_fr.bin'),'rb').read()
-widths, wide = lw[:256], lw[256:512]
-# réservoir de tuiles : en match, 01-32 et 3F-6E seulement ; hors match, tout
-pool = list(range(0x01,0x33)) + list(range(0x3F,0x6F)) + list(range(0x6F,0x9B)) + list(range(0x100,0x180))   # 33-3E (chiffres) exclus : le jeu les recharge (saisie du nom)
-NSLOTS1 = 0x32 + 0x30
-t2s = [0xFFFF]*0x180
-for i,t in enumerate(pool): t2s[t] = i
+# --- police 8x8 (blocs\\police8_fr.bin : 256 codes x 8 octets d'encre, cellule 8x8)
+P8 = open(chemin('blocs','police8_fr.bin'),'rb').read()
+codes_fr = sorted(set(enc.values()) - {0})
+# police de base (menus, largeur fixe) : plan 0 plein, plan 1 = encre (format d'origine en ROM 0x1E400)
+for c in codes_fr:
+    rom[0x1E400+c*16:0x1E400+c*16+16] = bytes(v for r in range(8) for v in (0xFF, P8[c*8+r]))
+# police VWF (dialogues) : encre calée à gauche + largeur (dessin + 1 pixel)
+ink = bytearray(256*8); wid = bytearray(256)
+for c in codes_fr:
+    rows = P8[c*8:c*8+8]; m = 0
+    for r in rows: m |= r
+    if not m: wid[c] = 4; continue
+    g = next(x for x in range(8) if m & (0x80 >> x)); d = max(x for x in range(8) if m & (0x80 >> x))
+    for r in range(8): ink[c*8+r] = (rows[r] << g) & 0xFF
+    wid[c] = d - g + 2
+wid[0] = 4
+# Réserves de tuiles de la VWF : uniquement des tuiles de la police dont le code est inutilisé en français
+# (les tuiles $100-$17F contiennent des graphismes permanents : portrait du commentateur, ATH du match)
+POOLB = list(range(0x26,0x33)) + list(range(0x3F,0x6F))   # match : le jeu recharge 33-3E et 6F-9A
+POOLA = POOLB + [c for c in list(range(0x6F,0x78)) + [0x80] if c not in codes_fr]
 dbl = lambda d: '\n'.join('        db ' + ','.join('$%02X'%b for b in d[i:i+16]) for i in range(0,len(d),16))
 dwl = lambda d: '\n'.join('        dw ' + ','.join('$%04X'%b for b in d[i:i+8]) for i in range(0,len(d),8))
 tables = f"""
-NSLOTS = {len(pool)}
-NSLOTS1 = {NSLOTS1}
-NSLOTSX2 = {2*len(pool)}
+POOLBN = {len(POOLB)}
+POOLAN = {len(POOLA)}
 org $318000
-FONT:
-{dbl(font)}
-WIDTHS:
-{dbl(widths)}
-WIDE:
-{dbl(wide)}
-SLOTTILE:
-{dwl(pool)}
-TILE2SLOT:
-{dwl(t2s)}
+INK8:
+{dbl(ink)}
+WID8:
+{dbl(wid)}
+POOLB:
+{dwl(POOLB)}
+POOLA:
+{dwl(POOLA)}
 """
 
 # --- textes de test (optionnels)
@@ -123,17 +124,13 @@ for base in (0xA486, 0xA4B5):                    # 10 entrées (rangée, colonne
         e = base + r*4
         rom[e] = 1 + 2*r; rom[e+1] = 2; rom[e+2] = ptrs[r] & 0xFF; rom[e+3] = (ptrs[r] >> 8) | 0x80
 
-# 6e lettre saisie : le jeu redessine toute la grille avant d'envoyer le curseur sur « Fin » ($06:8F60) -> balayage visible
-# avec la VWF ; on saute ce redessin (le curseur est replacé par $07:D018 juste après)
-assert rom[0x30F60:0x30F64] == bytes([0x22,0x00,0xD0,0x04]); rom[0x30F60:0x30F64] = b'\xea' * 4
-
 # --- écran-titre : logo et sous-titre français (outils\titre\titre.py)
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'titre'))
 import titre
 titre.logo(rom, chemin('blocs', 'titre_logo_edit_fr.bmp'))
 titre.soustitre(rom, chemin('blocs', 'titre_soustitre_edit_fr.bmp'))
 
-src = tables + open(os.path.join(ICI,'vwf.asm'),encoding='utf-8').read()
+src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
     rom[off:off+len(data)] = data
