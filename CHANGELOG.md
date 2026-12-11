@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Textes des menus extraits et relogés, menu ALL STAR en français provisoire** (`HASHMEN`)
+**Textes des menus extraits et relogés, menu ALL STAR en français provisoire** (`5c95530`)
 
 - Les textes des menus sont extraits : 728 textes répartis dans 252 fenêtres, dans `scripts/menus_jp.txt` et `scripts/menus_fr.txt`, au même format que le reste. Chaque bloc indique les fenêtres qui l'utilisent et la largeur disponible ; la police des menus est à largeur fixe. (Claude)
 - Plus de limite de place pour les menus : un texte modifié est relogé, et les fenêtres sont repointées. (Claude)
