@@ -11,6 +11,19 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Script 01 en français provisoire, export des textes seuls, vérificateur** (`HASHS01`)
+
+- Script 01 entièrement en français **provisoire** : traduction automatique fournie par Hiei-, adaptée pour passer. Les lignes trop longues sont coupées net à la largeur de la fenêtre, quitte à finir en milieu de mot, et 12 lignes manquantes sont remplacées par « Texte provisoire ». Testé dans l'émulateur par Claude : la première scène de l'histoire s'affiche en français. La vraie traduction viendra plus tard. (Hiei- ; Claude)
+- Export des textes seuls pour traduire hors des codes : `script.py textes` sort une phrase par ligne (`02-75.07|…`) dans `scripts/scriptNN_textes_jp.txt`, et `script.py fusionner` remet les phrases traduites entre les codes japonais. Testé sur l'intro : le résultat est identique au fichier fait à la main. (demandé par Hiei- ; Claude)
+- Liste des caractères utilisables : `scripts/caracteres_fr.txt`. (demandé par Hiei- ; Claude)
+- Nouvel outil `outils/script/verifier.py` : il contrôle qu'aucune entrée ne manque, que les codes sont identiques au japonais, que les caractères existent dans la police, et mesure la largeur de chaque ligne en pixels. Avec `--corriger`, il remplace les caractères absents, `"` → « », et remet les `[LIGNE]` manquants. Avec `--couper`, il coupe net les lignes trop longues (pour tester seulement). (Claude)
+
+![Première scène du script 01 en français provisoire](captures/script01_test.png)
+
+- *Technique* :
+  - Largeur d'une ligne : 176 pixels au plus. Dans le script 01, les lignes japonaises font 22 caractères au maximum, et à l'écran le texte part de x = 56. La traduction automatique dépassait sur environ 750 lignes sur 1 800, souvent du double. La plupart des scènes défilent toutes seules, comme l'intro, donc on ne peut pas ajouter de pages qui attendent un appui sur A : il faudra retraduire court, environ 28 caractères par ligne.
+  - Les noms variables `<…>` sont comptés à 64 pixels dans le calcul de largeur.
+
 **Outil des scripts, intro relogée, grille du nom réordonnée, nouveaux signes** (`4653a63`)
 
 - Nouvel outil pour les textes : `outils/script/script.py extraire` sort les scripts 01, 02 et 03 en japonais dans `scripts/scriptNN_jp.txt`, une entrée par bloc avec ses codes de contrôle. La réinsertion lit `scripts/scriptNN_fr.txt` à chaque construction de la ROM. Adresses des scripts fournies par Hiei-. (Hiei- ; Claude)

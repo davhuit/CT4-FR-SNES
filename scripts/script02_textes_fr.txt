@@ -1,0 +1,10 @@
+; Script 02 : textes traduits (test de l'intro)
+02-75.01|    GENZO WAKABAYASHI
+02-75.02|     HIKARU MATSUYAMA
+02-75.03|         JUN MISUGI
+02-75.04|       KOJIRO HYUGA
+02-75.05|         TARO MISAKI
+02-75.06|       TSUBASA OHZORA
+02-75.07| En quête de nouveaux rivaux…
+02-75.08| Et maintenant…
+02-75.09| Un combat brûlant commence !!

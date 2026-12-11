@@ -1,0 +1,48 @@
+CARACTÈRES UTILISABLES DANS LA TRADUCTION (police 8x8 provisoire, outils\vwf\ct4_fr.tbl)
+
+Minuscules : a b c d e f g h i j k l m n o p q r s t u v w x y z
+Majuscules : A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+Accents    : à â ç è é ê î ï ô ù û   (minuscules seulement)
+Chiffres   : 0 1 2 3 4 5 6 7 8 9
+Signes     : espace  . , ' - ! ? : ; … ( ) « » + % /
+
+PAS DISPONIBLES (à éviter ou à demander) :
+  - majuscules accentuées (É È À Ç Ê…) : écrire E, A, C…
+  - guillemets " et apostrophe typographique ’ : utiliser « » et '
+  - le « … » existe en un seul caractère ; « ... » (trois points) marche aussi mais prend plus de place.
+  - œ, æ, ë, ü, ÿ, &, @, #, *, =, _, [ ], { }, < > ne sont pas dans la police.
+    ([ ] { } < > servent aux codes et ne doivent pas apparaître dans le texte.)
+
+NOMS VARIABLES (à garder tels quels dans la phrase, le jeu les remplace) :
+  <NOM_SAISI_2>
+  <NOM_SAISI_1>
+  <TECH_ATT>
+  <TECH_DEF>
+  <TECH_ATT_2>
+  <TECH_DEF_2>
+  <JOUEUR_1>
+  <JOUEUR_2>
+  <EQUIPE_ADV>
+  <EQUIPE>
+  <JOUEUR_3>
+  <ACTION_GARDIEN>
+  <JOUEUR_ADV>
+  <～>
+  <EQUIPE_1>
+  <EQUIPE_2>
+  <JOUEUR_E6>
+  <JOUEUR_E7>
+  <MOT_BALLON>
+  <MOT_BUT>
+  <MOT_TAI>
+  <CHIFFRE>
+  <JOUEUR_5>
+  <JOUEUR_6>
+  <JOUEUR_7>
+
+RAPPELS
+  - Un segment (NN-EE.SS) = en général une ligne de la fenêtre. Dans le japonais, une ligne fait 23 caractères au plus ;
+    la VWF permet environ 30 à 40 % de plus en français, selon les lettres (i, l, ' sont étroits ; m, w larges).
+  - Fichiers : scripts\scriptNN_textes_jp.txt -> copier en scriptNN_textes_fr.txt, traduire après « | »,
+    puis : python outils\script\script.py fusionner   (et reconstruire avec build_vwf.py).
+  - Liste brute de la table : abcdefghijklmnopqrstuvwxyzèéêàùâîçïûô0123456789:…/?!,.+-%'ABCDEFGHIJKLMNOPQRSTUVWXYZ()«»;

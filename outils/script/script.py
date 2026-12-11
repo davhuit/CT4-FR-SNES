@@ -3,6 +3,10 @@
 CT4-FR : extraction et réinsertion des scripts de dialogue.
 
   python outils\\script\\script.py extraire      -> scripts\\scriptNN_jp.txt (japonais, une entrée par bloc)
+  python outils\\script\\script.py textes        -> scripts\\scriptNN_textes_jp.txt (phrases seules, numérotées)
+  python outils\\script\\script.py fusionner     scripts\\scriptNN_textes_fr.txt -> scripts\\scriptNN_fr.txt (phrases remises entre les codes)
+  python outils\\script\\script.py textes        -> scripts\\scriptNN_textes_jp.txt (phrases seules, numérotées)
+  python outils\\script\\script.py fusionner     scripts\\scriptNN_textes_fr.txt -> scripts\\scriptNN_fr.txt
   La réinsertion est appelée par outils\\vwf\\build_vwf.py (fonction inserer) : elle lit scripts\\scriptNN_fr.txt.
 
 Format des fichiers :
@@ -137,6 +141,63 @@ def inserer(rom, enc):
             pos += len(b); n += 1
     print('textes réinsérés :', n, 'entrées, %d octets' % (pos - DEBUT_FR))
 
+# ---------------------------------------------------------------------------
+#  Textes seuls (pour traduire hors des codes) et fusion
+#  scripts\scriptNN_textes_jp.txt : une ligne par segment de texte, « 02-75.03|texte »
+#  Un segment = texte entre deux codes de contrôle [..] ; les noms variables <..> restent dans le texte.
+#  Pour traduire : copier en scriptNN_textes_fr.txt et remplacer le texte après « | » (garder l'identifiant).
+# ---------------------------------------------------------------------------
+SEG = re.compile(r'(\[[^\]]*\]|\{[0-9A-Fa-f]{2}\}|\n)')
+
+def segments(txt):
+    """Découpe un texte décodé : [(est_texte, morceau)]."""
+    return [(not SEG.fullmatch(m) , m) for m in SEG.split(txt) if m != '']
+
+def _vide(m): return m.strip(' \u3000') == ''
+
+def textes():
+    rom = open(chemin('rom', 'Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc'), 'rb').read()
+    for s in SCRIPTS:
+        out = ['; Script %s : textes seuls. Garder « NN-EE.SS| » ; traduire après la barre. Lignes vides = non traduites.' % s[0]]
+        for i, a, f, brut in entrees(rom, s):
+            if brut: continue
+            k = 0; bloc = []
+            for est, m in segments(decoder(rom[a:f], TBL_JP)):
+                if est and not _vide(m):
+                    k += 1; bloc.append('%s-%02d.%02d|%s' % (s[0], i, k, m))
+            if bloc: out.append(''); out += bloc
+        p = chemin('scripts', 'script%s_textes_jp.txt' % s[0])
+        open(p, 'w', encoding='utf-8').write('\n'.join(out) + '\n'); print('écrit', p)
+
+def fusionner():
+    rom = open(chemin('rom', 'Captain Tsubasa IV - Pro no Rival-tachi (Japan).sfc'), 'rb').read()
+    for s in SCRIPTS:
+        p = chemin('scripts', 'script%s_textes_fr.txt' % s[0])
+        if not os.path.exists(p): continue
+        tr = {}
+        for l in open(p, encoding='utf-8'):
+            l = l.rstrip('\r\n'); m = re.match(r'^(\d\d)-(\d+)\.(\d+)\|(.*)$', l)
+            if m and m.group(4).strip(): tr[(int(m.group(2)), int(m.group(3)))] = m.group(4)
+        out = ['; Script %s - français, généré par « script.py fusionner » depuis %s' % (s[0], os.path.basename(p))]
+        manque = []; n = 0
+        for i, a, f, brut in entrees(rom, s):
+            if brut or not any(e == i for e, _ in tr): continue
+            k = 0; morceaux = []
+            for est, m in segments(decoder(rom[a:f], TBL_JP)):
+                if est and not _vide(m):
+                    k += 1
+                    if (i, k) in tr: morceaux.append(tr[(i, k)])
+                    else: manque.append('%s-%02d.%02d' % (s[0], i, k)); morceaux.append(m)
+                elif est: morceaux.append(' ' * len(m))
+                else: morceaux.append(m)
+            out += ['', '<%s-%02d>' % (s[0], i), ''.join(morceaux).rstrip('\n')]; n += 1
+        if manque: print('script %s : segments non traduits (entrées ignorées à la réinsertion si japonais) :' % s[0], ' '.join(manque[:20]), '...' if len(manque) > 20 else '')
+        q = chemin('scripts', 'script%s_fr.txt' % s[0])
+        open(q, 'w', encoding='utf-8').write('\n'.join(out) + '\n'); print('écrit', q, '(%d entrées)' % n)
+
 if __name__ == '__main__':
-    if sys.argv[1:] == ['extraire']: extraire()
+    cmd = sys.argv[1:2]
+    if cmd == ['extraire']: extraire()
+    elif cmd == ['textes']: textes()
+    elif cmd == ['fusionner']: fusionner()
     else: print(__doc__)
