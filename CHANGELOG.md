@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
-**Formation avant match : cadres élargis, noms sur 8 lettres** (`HASHF`)
+**Formation avant match : cadres élargis, noms sur 8 lettres** (`f3d5042`)
 
 - Les noms de la formation étaient coupés à 7 lettres (« Rivelin », « Chilave »). Les deux cadres passent de 11 à 12 tuiles de large, et celui de gauche est décalé d'une tuile vers la gauche pour laisser de la place au cadre du milieu. Les noms s'affichent maintenant sur 8 lettres des deux côtés. (demandé par Hiei- ; Claude)
 
