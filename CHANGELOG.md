@@ -19,7 +19,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 - Tous les fichiers français ont le même format que les extractions et contiennent **toutes** les entrées ; une entrée non traduite garde le japonais d'origine. Les entrées à branchements sont marquées `BRUT`. (demandé par Hiei- ; Claude)
 - Saisie du nom : le curseur sautait q, H, é, ù, û, ô, ?, 0, 6, 7, 8, % et /. Ce sont les cases qui étaient vides dans la grille japonaise. (signalé par Hiei- ; Claude)
 - Saisie du nom : « Fin » est maintenant surligné en entier. (signalé par Hiei- ; Claude)
-- Saisie du nom : le nom par défaut « トルネード » devient « Tornad ». (choix de Hiei- ; Claude)
+- Saisie du nom : nom par défaut « トルネード » (Tornado) traduit en « Tornad ». Le jeu le met quand on valide « Fin » sans nom dans la **seconde** routine de saisie (`$06:907B`), sans doute celle du 2ᵉ nom (`<NOM_SAISI_2>`). L'écran qui l'utilise n'est pas encore identifié. Sur l'écran de départ, valider « Fin » sans nom ne fait rien, comme en japonais. (choix de Hiei- ; Claude)
 
 ![Match avec le commentaire du script 03](captures/script03_match.png)
 
