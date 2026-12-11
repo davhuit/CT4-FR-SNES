@@ -42,7 +42,7 @@ for c in codes_fr:
 wid[0] = 4
 # Réserves de tuiles de la VWF : uniquement des tuiles de la police dont le code est inutilisé en français
 # (les tuiles $100-$17F contiennent des graphismes permanents : portrait du commentateur, ATH du match)
-POOLB = list(range(0x26,0x33)) + list(range(0x3F,0x6F))   # match : le jeu recharge 33-3E et 6F-9A
+POOLB = list(range(0x26,0x33)) + list(range(0x3F,0x6E))   # match : le jeu recharge 33-3E et 6F-9A ; 6E = « / »
 POOLA = POOLB + [c for c in list(range(0x6F,0x78)) + [0x80] if c not in codes_fr]
 dbl = lambda d: '\n'.join('        db ' + ','.join('$%02X'%b for b in d[i:i+16]) for i in range(0,len(d),16))
 dwl = lambda d: '\n'.join('        dw ' + ','.join('$%04X'%b for b in d[i:i+8]) for i in range(0,len(d),8))
@@ -93,16 +93,16 @@ rom[0xAD6C] = 0x02                               # écran-titre ($01:AD6A : 06, 
 
 # --- écran de saisie du nom (permanent) : grille 9 x 10, table des codes $06:94B9 (2 pages de 90, ordre colonne par colonne,
 #     index = colonne*10 + rangée ; index $57 = « fin »), textes affichés $01:C3FD+ (fenêtres $01:A470 et $01:A47F / $01:A4AC)
-GRILLE = ["- . , _ _ _ _ _ _",          # rangée 0 : collée au cadre (haut coupé) -> signes bas seulement ; le curseur démarre sur « - »
-          "a b c d e f g h i",
+GRILLE = ["a b c d e f g h i",          # le curseur démarre en haut à gauche (« a »)
           "j k l m n o p q r",
           "s t u v w x y z _",
           "A B C D E F G H I",
           "J K L M N O P Q R",
           "S T U V W X Y Z _",
-          "é è ê à â ç ù û _",           # _ en colonne 8, rangée 7 = case « Fin » (index $57)
-          "ô î ï ' ! ? 0 1 2",
-          "3 4 5 6 7 8 9 _ _"]           # _ ailleurs = case vide (insère une espace)
+          "é è ê à â ç ù û ô",
+          "î ï - . , ' ! ? _",           # _ en colonne 8, rangée 7 = case « Fin » (index $57)
+          "0 1 2 3 4 5 6 7 8",
+          "9 ( ) « » ; + % /"]           # _ ailleurs = case vide (insère une espace)
 def _code(c): return 0 if c == '_' else enc[c]
 cells = [r.split(' ') for r in GRILLE]
 assert all(len(r) == 9 for r in cells)
@@ -130,7 +130,14 @@ import titre
 titre.logo(rom, chemin('blocs', 'titre_logo_edit_fr.bmp'))
 titre.soustitre(rom, chemin('blocs', 'titre_soustitre_edit_fr.bmp'))
 
-src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read()
+# --- scripts de dialogue français (scripts\scriptNN_fr.txt, outils\script\script.py) + crochet du saut long
+sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'script'))
+import script
+enc['\u3000'] = 0                                # espace japonaise = espace
+script.inserer(rom, enc)
+
+src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read() \
+      + open(os.path.join(os.path.dirname(ICI),'script','textes.asm'),encoding='utf-8').read()
 open(os.path.join(ICI,'vwf_full.asm'),'w',encoding='utf-8').write(src)
 for off, data in asm65816.Asm().assemble(src):
     rom[off:off+len(data)] = data

@@ -11,6 +11,24 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Outil des scripts, intro relogée, grille du nom réordonnée, nouveaux signes** (`HASHTXT`)
+
+- Nouvel outil pour les textes : `outils/script/script.py extraire` sort les scripts 01, 02 et 03 en japonais dans `scripts/scriptNN_jp.txt`, une entrée par bloc avec ses codes de contrôle. La réinsertion lit `scripts/scriptNN_fr.txt` à chaque construction de la ROM. Adresses des scripts fournies par Hiei-. (Hiei- ; Claude)
+- Plus de limite de longueur : le texte français va dans la place libre de la ROM étendue, et le jeu y est redirigé par un saut. (Claude)
+- Intro (entrée 02-75) en français provisoire, vérifiée dans l'émulateur par Claude du début à la fin. Elle sera remplacée par la traduction de Hiei-.
+
+![Fin de l'intro avec le texte français relogé](captures/intro_fr_relogee.png)
+
+- Saisie du nom remise dans l'ordre : minuscules, majuscules, accents, ponctuation, chiffres. Le curseur démarre sur « a ». Avec la police 8×8, les signes n'ont plus besoin d'être sur la première rangée. (demandé par Hiei- ; Claude)
+- Signes ajoutés à la police et à la grille : ( ) « » ; + % /, repris de la police DBZ. (signalé par Hiei- ; Claude)
+
+![Saisie du nom réordonnée avec les nouveaux signes](captures/nom_grille_8x8.png)
+
+- *Technique* :
+  - Codes de contrôle, d'après leurs routines (table `$03:80FB`) : 1 octet de paramètre pour D4 D5 EA F1 F2 F3 F6 FA, 2 pour F4 F5 FB ; FF = branchement conditionnel (type + adresses 16 bits) ; fin = F8 ou FE. Format du fichier : `[PAUSE:3C]`, `<NOM_SAISI_1>`, `{A3}` pour un octet brut. Aller-retour vérifié sur les 535 entrées sans branchement. Les 23 entrées avec FB/FF (scripts 02 et 03) sont marquées BRUT et pas encore réinsérables.
+  - Saut long (`outils/script/textes.asm`) : crochets sur `$03:8DC3`, `$8DE0`, `$8DFD` (`STA $07 ; JMP $8E18` des scripts 01 à 03). Si l'entrée commence par `FD`, code jamais utilisé par le jeu, `$07`-`$09` prend l'adresse longue qui suit. Texte français en banques `$32` et suivantes, routine en `$30:F000`. Les banques `$03` et `$10`-`$12` n'ont pas de place libre sûre.
+  - Police : `9B`=( `9C`=) `9D`=« `9E`=» `9F`=; `7C`=+ `7E`=% `6E`=/ (`6E` retiré des réserves de la VWF : 60/70 tuiles). Les codes `A0` et plus sont inutilisables : le jeu les traite comme des kana voisés et dessine un dakuten dans la rangée du dessus.
+
 **Lettre parasite devant les noms sous bsnes, checksum de la ROM** (`96fec7d`)
 
 - Sous bsnes, un « Y » apparaissait parfois devant les noms de l'intro (« YGENZO WAKABAYASHI »), pas sous Mesen. Cause probable : quand le jeu envoyait des espaces seules ou en fin de ligne, la VWF les affichait sans effacer leurs colonnes, qui montraient alors ce qui traînait en mémoire. Mesen démarre avec une mémoire à zéro, ce qui cachait le défaut. Plus revu en 5 lancements sous bsnes, à surveiller sur la vraie console. (signalé et testé par Hiei- ; Claude)

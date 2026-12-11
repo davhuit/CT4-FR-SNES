@@ -1,0 +1,16 @@
+; Script 02 - français. Seules les entrées présentes et non vides sont réinsérées (voir outils\script\script.py).
+; Texte PROVISOIRE de l'intro (Claude), à remplacer par la traduction de Hiei-.
+
+<02-75>  ; intro
+[EFFACER:00]
+[ATTENTE][VITESSE:06][PAUSE:00][PORTRAIT:05]    GENZO WAKABAYASHI[LIGNE]
+[ATTENTE][PORTRAIT:05]     HIKARU MATSUYAMA[LIGNE]
+[ATTENTE][PORTRAIT:05]         JUN MISUGI[LIGNE]
+[ATTENTE][PORTRAIT:05]       KOJIRO HYUGA[LIGNE]
+[ATTENTE][PORTRAIT:05]         TARO MISAKI[LIGNE]
+[ATTENTE][PORTRAIT:05]       TSUBASA OHZORA[LIGNE]
+[ATTENTE][PORTRAIT:05] En quête de nouveaux rivaux…[LIGNE]
+[EFFACER:FF]
+[PAUSE:3C] Et maintenant…[LIGNE]
+[PAUSE:3C][ATTENTE][PORTRAIT:05] Un combat brûlant commence !![LIGNE]
+[FIN]
