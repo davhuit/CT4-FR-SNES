@@ -11,6 +11,19 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 11 décembre 2026
 
+**Écran de saisie du nom en français, et correction de la relecture des tuiles** (`XXXXXXX`)
+
+- L'écran de saisie du nom est traduit. Le titre devient « Ton nom ? », et la grille contient les minuscules, les majuscules, les lettres accentuées, les chiffres, la ponctuation et une case « Fin ». La première rangée reste vide, parce que, collée au cadre, elle coupait le haut des lettres ; on peut y sélectionner une case pour insérer une espace. Le nom reste limité à 6 caractères, comme en japonais. (signalé par Hiei- ; Claude)
+- Correction d'un bug du moteur VWF qui touchait tout le jeu : quand le moteur relisait l'écran pour récupérer des tuiles libres, toute sa carte était décalée d'une case. Il en résultait des lettres abîmées, des tuiles données à deux lettres à la fois et une barre noire au passage du curseur. Les autres écrans chargés en texte peuvent en avoir profité. (signalé par Hiei- ; Claude)
+- Tout est vérifié dans l'émulateur par Claude : saisie de « abB », déplacement du curseur, cases intactes. (Claude)
+
+![Saisie du nom : japonais, français avant, français après](captures/saisie_nom_jp_avant_apres.png)
+
+- *Technique* :
+  - Saisie du nom : table des codes en `$06:94B9`, 2 pages de 90 cases rangées colonne par colonne (index = colonne × 10 + rangée), case « Fin » en index `$57`. Limite de 6 caractères en `$06:8F05`, nom en `$7E9200`. Textes en `$01:C3FD` et suivants ; fenêtres en `$01:A470` (titre, et nom en colonne 17) et `$01:A47F` / `$01:A4AE` (grille, entrées rangée / colonne / pointeur). `build_vwf.py` écrit la grille (les deux pages identiques), les textes et les pointeurs.
+  - Relecture de la tilemap (GC) : le premier mot lu par le DMA est l'ancien contenu du tampon de lecture VRAM, ce qui décalait `GCBUF` d'un mot. Le DMA lit maintenant `$802` octets et `gc` commence à `GCBUF+2`.
+  - Grille trop gourmande : avec 2 blancs ou plus suivis d'un saut de colonne, la suite de texte se termine (`.brk`) au lieu de préparer toutes les colonnes vides (la grille épuisait le réservoir de tuiles). La relecture se fait dès qu'il reste moins de 128 tuiles libres (au lieu de 48). Les tuiles `$33`-`$3E` sont retirées du réservoir, car le jeu y recharge les chiffres. `MAGIC` = `$5E`.
+
 **Ménage : « latin » devient « français », fichiers intermédiaires retirés** (`3123a64`)
 
 - Les fichiers et les textes disent maintenant « français » au lieu de « latin » : `blocs/titre_logo_edit_fr.bmp`, `blocs/titre_soustitre_edit_fr.bmp`, et les captures du CHANGELOG. (demandé par Hiei- ; Claude)

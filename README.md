@@ -36,5 +36,6 @@ Projet de traduction française mené par **Hiei-**, avec l'aide de **Claude** (
 - [ ] Table des pointeurs des dialogues
 - [ ] Script d'extraction / réinsertion
 - [x] Police française à largeur variable (VWF), avec accents
-- [ ] Titres collés au cadre, noms de la formation limités à 7 lettres, petite police 8×8 sans accents, écran de saisie du nom
+- [x] Écran de saisie du nom
+- [ ] Titres collés au cadre, noms de la formation limités à 7 lettres, petite police 8×8 sans accents
 - [ ] Traduction

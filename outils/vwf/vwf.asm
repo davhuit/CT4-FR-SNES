@@ -118,7 +118,7 @@ L_CUR   = $7F807E
 L_TMPN  = $7F806C
 L_JOBS  = $7FA000
 
-MAGIC   = $5D      ; à changer quand la disposition mémoire change
+MAGIC   = $5E      ; à changer quand la disposition mémoire change
 OFFY    = 4       ; décalage vertical du glyphe 8x12 dans la cellule 8x16
 SPACEW  = 4       ; largeur d'une espace
 
@@ -417,7 +417,7 @@ convert:
 .noinv:
         rep #$30
         lda FREECNT
-        cmp.w #48
+        cmp.w #128             ; écran de saisie du nom : ~170 tuiles d un coup -> relecture plus tôt
         bcs .nogc
         jsr gc
 .nogc:
@@ -945,6 +945,16 @@ dorun:
         beq .nosp
         cmp.w #1
         beq .onesp
+        jsr cellcol8            ; 2 blancs ou plus : si la case visée est au-delà de la colonne suivante,
+        lsr                     ; on termine la suite ici (sinon toutes les colonnes vides entre les deux
+        lsr                     ; seraient préparées -> tuiles gaspillées, ex. grille de la saisie du nom)
+        lsr
+        dec
+        cmp HP
+        beq .near
+        bcc .near
+        jmp .brk
+.near:
         lda PX
         clc
         adc.w #SPACEW
@@ -984,6 +994,18 @@ dorun:
         sta LASTEND
         lda PX
         sta LASTPX
+        lda HP
+        clc
+        adc ROWBASE
+        sta LASTCP
+        rts
+.brk:
+        lda LASTI
+        inc
+        sta IDX
+        jsr emitrun
+        lda.w #$FFFF            ; pas de continuité : la suite suivante repart sur la grille
+        sta LASTEND
         lda HP
         clc
         adc ROWBASE
@@ -1652,7 +1674,7 @@ gc:                     ; relecture de la tilemap BG3 et reconstruction
         jsr reset_alloc
         ldx.w #$0000
 .g:
-        lda GCBUF,x
+        lda GCBUF+2,x
         and.w #$03FF
         cmp.w #$0180
         bcs .n
@@ -1755,8 +1777,8 @@ vwf_nmi:
         rep #$20
         lda.w #GCBUF
         sta $4352
-        lda.w #$0800
-        sta $4355
+        lda.w #$0802            ; le 1er mot lu est l'ancien contenu du tampon de lecture VRAM (décalage d'un mot) :
+        sta $4355               ; on lit un mot de plus et gc saute le premier
         sep #$20
         lda #$7F
         sta $4354

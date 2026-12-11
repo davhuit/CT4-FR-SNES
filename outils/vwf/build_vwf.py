@@ -36,7 +36,7 @@ font = open(chemin('blocs','police_vwf_fr.bin'),'rb').read()
 lw = open(chemin('blocs','largeurs_vwf_fr.bin'),'rb').read()
 widths, wide = lw[:256], lw[256:512]
 # réservoir de tuiles : en match, 01-32 et 3F-6E seulement ; hors match, tout
-pool = list(range(0x01,0x33)) + list(range(0x3F,0x6F)) + list(range(0x33,0x3F)) + list(range(0x6F,0x9B)) + list(range(0x100,0x180))
+pool = list(range(0x01,0x33)) + list(range(0x3F,0x6F)) + list(range(0x6F,0x9B)) + list(range(0x100,0x180))   # 33-3E (chiffres) exclus : le jeu les recharge (saisie du nom)
 NSLOTS1 = 0x32 + 0x30
 t2s = [0xFFFF]*0x180
 for i,t in enumerate(pool): t2s[t] = i
@@ -89,6 +89,39 @@ if '--sans-textes' not in sys.argv:
 # écran-titre avec sauvegarde ($01:AD74, CONTINUE / KICK OFF / ALL STAR) : fenêtre plus haute d'une rangée, choix en rangées 2, 4, 6
 for o, b in ((0xAD75, 7), (0xAD79, 7), (0xAD7B, 2), (0xAD7F, 4), (0xAD83, 6)): rom[o] = b
 rom[0xAD6C] = 0x02                               # écran-titre ($01:AD6A : 06, nb de choix, puis rangée/colonne/pointeur) : « KICK OFF » rangée 1 -> 2
+
+# --- écran de saisie du nom (permanent) : grille 9 x 10, table des codes $06:94B9 (2 pages de 90, ordre colonne par colonne,
+#     index = colonne*10 + rangée ; index $57 = « fin »), textes affichés $01:C3FD+ (fenêtres $01:A470 et $01:A47F / $01:A4AC)
+GRILLE = ["_ _ _ _ _ _ _ _ _",          # rangée 0 : collée au cadre (haut des lettres coupé) -> cases vides (espace)
+          "a b c d e f g h i",
+          "j k l m n o p q r",
+          "s t u v w x y z -",
+          "A B C D E F G H I",
+          "J K L M N O P Q R",
+          "S T U V W X Y Z .",
+          "é è ê à â ç ù û _",           # _ en colonne 8, rangée 7 = case « Fin » (index $57)
+          "ô î ï ' ! ? 0 1 2",
+          "3 4 5 6 7 8 9 _ _"]           # _ ailleurs = case vide (insère une espace)
+def _code(c): return 0 if c == '_' else enc[c]
+cells = [r.split(' ') for r in GRILLE]
+assert all(len(r) == 9 for r in cells)
+tab = bytes(_code(cells[r][c]) for c in range(9) for r in range(10))
+rom[0x314B9:0x314B9+90] = tab; rom[0x314B9+90:0x314B9+180] = tab       # les deux pages identiques
+titre_nom = bytes(enc[c] for c in 'Ton nom ?') + b'\xfc'
+assert len(titre_nom) <= 15; rom[0xC3FD:0xC3FD+len(titre_nom)] = titre_nom
+a = 0xC40C; ptrs = []
+for r in range(10):
+    b = bytearray()
+    for c in range(9):
+        if r == 7 and c == 8: b += bytes(enc[x] for x in 'Fin'); break
+        b += bytes([_code(cells[r][c])]) + (b'\x00\x00' if c < 8 else b'')
+    b = bytes(b).rstrip(b'\x00') + b'\xfc'
+    rom[a:a+len(b)] = b; ptrs.append(a); a += len(b)
+assert a <= 0xC5F2, 'textes de la saisie du nom trop longs'
+for base in (0xA486, 0xA4B5):                    # 10 entrées (rangée, colonne, pointeur) par page
+    for r in range(10):
+        e = base + r*4
+        rom[e] = 1 + 2*r; rom[e+1] = 2; rom[e+2] = ptrs[r] & 0xFF; rom[e+3] = (ptrs[r] >> 8) | 0x80
 
 # --- écran-titre : logo et sous-titre français (outils\titre\titre.py)
 sys.path.insert(0, os.path.join(os.path.dirname(ICI), 'titre'))
