@@ -11,7 +11,7 @@ La ROM n'est jamais stockée dans ce dépôt.
 
 ## 12 décembre 2026
 
-**Textes isolés traduits sur place, balayage de la ROM terminé** (`HASH`)
+**Textes isolés traduits sur place, balayage de la ROM terminé** (`2afdc2c`)
 
 - Balayage complet de la ROM pour trouver les textes pas encore extraits. Les banques `$19` à `$27` ne contiennent que des graphismes. Les 3 fenêtres hors de la table des menus n'apportent aucun texte nouveau. (demandé par Hiei- ; Claude)
 - Il restait 8 textes isolés. Ils sont maintenant dans `scripts/divers_jp.txt` / `divers_fr.txt`, traduits en **provisoire** par Claude :
