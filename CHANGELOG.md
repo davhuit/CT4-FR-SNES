@@ -9,6 +9,22 @@ Qui fait quoi :
 
 La ROM n'est jamais stockée dans ce dépôt.
 
+## 12 décembre 2026
+
+**Textes isolés traduits sur place, balayage de la ROM terminé** (`HASH`)
+
+- Balayage complet de la ROM pour trouver les textes pas encore extraits. Les banques `$19` à `$27` ne contiennent que des graphismes. Les 3 fenêtres hors de la table des menus n'apportent aucun texte nouveau. (demandé par Hiei- ; Claude)
+- Il restait 8 textes isolés. Ils sont maintenant dans `scripts/divers_jp.txt` / `divers_fr.txt`, traduits en **provisoire** par Claude :
+  - les écrans de sélection : « Choix équipe », « Choix joueur », « Equipe adverse », « Joueur adverse » ;
+  - les tactiques : « Attaque! », « Assaut », « Contre » ;
+  - les options : « Mode son ».
+  Pas encore vus en jeu. (Claude)
+- **Reporté** : les choix des coups francs (côté du tir, position du mur…). Hiei- essaiera de provoquer un coup franc en jeu pour les voir à l'écran. (Hiei- ; Claude)
+- *Technique* :
+  - `outils/script/divers.py` écrit ces textes à leur adresse d'origine, sans dépasser la longueur japonaise, et complète avec des espaces. Le code du jeu n'est pas modifié. Il est appelé par `build_vwf.py` après les menus.
+  - Adresses : sélections `$04:DBF9/DC06/DC14/DC23` ; tactiques `$04:DD16/DD1F/DD28` (champs de 8) ; mode son `$01:C3B8`.
+  - Coups francs : textes en `$04:D680-D720`, lus 2 octets par 2 via `LDA $04D653/D661/D66D/D67A/D703,X`. Non traités.
+
 ## 11 décembre 2026
 
 **Entrées à branchements réinsérables et traduites, noms complétés** (`5813632`)

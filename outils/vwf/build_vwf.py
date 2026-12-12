@@ -149,6 +149,8 @@ import noms
 noms.inserer(rom, enc)                          # noms (joueurs, équipes, techniques) en banque $3E
 import menus
 menus.inserer(rom, enc)                         # textes des menus en banque $3D
+import divers
+divers.inserer(rom, enc)                        # textes isolés, traduits sur place
 
 src = tables + open(os.path.join(ICI,'vwf8.asm'),encoding='utf-8').read() \
       + open(os.path.join(os.path.dirname(ICI),'script','textes.asm'),encoding='utf-8').read() \

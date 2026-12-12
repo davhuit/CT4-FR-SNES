@@ -1,0 +1,25 @@
+; Textes isolés - japonais. Traduits sur place : ne pas dépasser la longueur indiquée (police à largeur fixe).
+
+<D-025BF9>  ; sélection : choisir une équipe ($04:DBF9, LDA #$DBF9) ; longueur 12
+チームをえらんでください
+
+<D-025C06>  ; sélection : choisir un joueur ($04:DC06) ; longueur 13
+せんしゅをえらんでください
+
+<D-025C14>  ; sélection : choisir l'équipe adverse ($04:DC14) ; longueur 14
+てきチームをえらんでください
+
+<D-025C23>  ; sélection : choisir un joueur adverse ($04:DC23) ; longueur 15
+てきせんしゅをえらんでください
+
+<D-025D16>  ; tactique ($04:DD16, champ de 8) ; longueur 8
+みんなあがれ　　
+
+<D-025D1F>  ; tactique ($04:DD1F, champ de 8) ; longueur 8
+なだれこうげき　
+
+<D-025D28>  ; tactique ($04:DD28, champ de 8) ; longueur 8
+ファストブレイク
+
+<D-00C3B8>  ; options : mode son ($01:C3B8) ; longueur 8
+サウンド　モード
